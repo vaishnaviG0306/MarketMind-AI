@@ -1,0 +1,486 @@
+
+.anomaly-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: #e5edf8;
+  min-width: 0;
+}
+
+.anomaly-welcome {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 4px 0 8px;
+}
+
+.anomaly-welcome h2 {
+  margin: 7px 0 8px;
+  color: #f8fafc;
+  font-size: clamp(24px, 3vw, 30px);
+  font-weight: 700;
+  letter-spacing: -0.7px;
+}
+
+.anomaly-welcome p {
+  margin: 0;
+  max-width: 680px;
+  color: #9caec4;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.anomaly-eyebrow {
+  color: #38bdf8;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.25px;
+}
+
+.anomaly-connected {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 11px;
+  border: 1px solid #245346;
+  border-radius: 7px;
+  color: #86efac;
+  background: rgba(22, 101, 52, 0.12);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  white-space: nowrap;
+}
+
+.anomaly-connected-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #4ade80;
+  box-shadow: 0 0 9px rgba(74, 222, 128, 0.55);
+}
+
+.anomaly-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.anomaly-metric-card {
+  min-width: 0;
+  padding: 17px;
+  border: 1px solid #26354a;
+  border-radius: 11px;
+  background: linear-gradient(145deg, #151f30, #111a29);
+}
+
+.anomaly-metric-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  margin-bottom: 14px;
+  border-radius: 9px;
+}
+
+.anomaly-metric-icon.violet {
+  color: #c4b5fd;
+  background: rgba(139, 92, 246, 0.15);
+}
+
+.anomaly-metric-icon.orange {
+  color: #fbbf24;
+  background: rgba(245, 158, 11, 0.14);
+}
+
+.anomaly-metric-icon.blue {
+  color: #7dd3fc;
+  background: rgba(56, 189, 248, 0.13);
+}
+
+.anomaly-metric-icon.teal {
+  color: #5eead4;
+  background: rgba(20, 184, 166, 0.13);
+}
+
+.anomaly-metric-label {
+  color: #9caec4;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.anomaly-metric-value {
+  margin-top: 7px;
+  color: #f8fafc;
+  font-size: clamp(22px, 2.4vw, 29px);
+  font-weight: 750;
+  letter-spacing: -0.7px;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.anomaly-metric-description {
+  margin-top: 6px;
+  color: #71839b;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.anomaly-panel {
+  min-width: 0;
+  padding: 19px;
+  border: 1px solid #26354a;
+  border-radius: 11px;
+  background: #121c2b;
+}
+
+.anomaly-panel-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 17px;
+}
+
+.anomaly-panel-heading h3 {
+  margin: 5px 0 5px;
+  color: #f1f5f9;
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.anomaly-panel-heading p {
+  margin: 0;
+  color: #8293a9;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.anomaly-count {
+  padding: 6px 9px;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  color: #a9bad0;
+  background: #172438;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.anomaly-chart {
+  width: 100%;
+  min-width: 0;
+  min-height: 250px;
+}
+
+.anomaly-chart-note {
+  margin: 5px 0 0;
+  color: #71839b;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.anomaly-two-column {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+
+.anomaly-two-column > .anomaly-panel {
+  min-width: 0;
+}
+
+.anomaly-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #26354a;
+  border-radius: 8px;
+}
+
+.anomaly-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+  font-size: 11px;
+}
+
+.anomaly-table th {
+  padding: 12px 13px;
+  color: #9aacc2;
+  background: #172438;
+  border-bottom: 1px solid #2b3b50;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.anomaly-table td {
+  padding: 12px 13px;
+  color: #c4d0df;
+  border-bottom: 1px solid #223147;
+  font-variant-numeric: tabular-nums;
+}
+
+.anomaly-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.anomaly-table tbody tr:hover {
+  background: rgba(51, 65, 85, 0.2);
+}
+
+.anomaly-product-id {
+  color: #e2e8f0 !important;
+  font-weight: 650;
+}
+
+.anomaly-positive {
+  color: #fbbf24 !important;
+}
+
+.anomaly-negative {
+  color: #7dd3fc !important;
+}
+
+.anomaly-validation-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.anomaly-validation-summary > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px;
+  border: 1px solid #29394e;
+  border-radius: 8px;
+  background: #172438;
+}
+
+.anomaly-validation-summary svg {
+  color: #5eead4;
+  flex-shrink: 0;
+}
+
+.anomaly-validation-summary > div:nth-child(2) svg {
+  color: #fbbf24;
+}
+
+.anomaly-validation-summary strong {
+  color: #f8fafc;
+  font-size: 19px;
+  font-variant-numeric: tabular-nums;
+}
+
+.anomaly-validation-summary span {
+  color: #9aacc2;
+  font-size: 10px;
+}
+
+.anomaly-validation-list {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #29394e;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.anomaly-validation-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 13px;
+  border-bottom: 1px solid #26354a;
+}
+
+.anomaly-validation-row:last-child {
+  border-bottom: none;
+}
+
+.anomaly-validation-row > div {
+  min-width: 0;
+}
+
+.anomaly-validation-row strong {
+  color: #dce6f2;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.anomaly-validation-row p {
+  margin: 5px 0 0;
+  color: #8395ab;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.anomaly-status-pass,
+.anomaly-status-fail {
+  min-width: 48px;
+  padding: 4px 6px;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+}
+
+.anomaly-status-pass {
+  color: #86efac;
+  background: rgba(22, 163, 74, 0.13);
+}
+
+.anomaly-status-fail {
+  color: #fca5a5;
+  background: rgba(220, 38, 38, 0.14);
+}
+
+.anomaly-methodology {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 20px;
+  border: 1px solid #29435a;
+  border-radius: 11px;
+  background: linear-gradient(120deg, #142438, #121d2c);
+}
+
+.anomaly-method-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 9px;
+  color: #7dd3fc;
+  background: rgba(56, 189, 248, 0.13);
+}
+
+.anomaly-methodology h3 {
+  margin: 6px 0 9px;
+  color: #f1f5f9;
+  font-size: 15px;
+}
+
+.anomaly-methodology p {
+  margin: 0 0 9px;
+  color: #9aacc2;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.anomaly-provenance {
+  margin-top: 12px;
+  padding-top: 11px;
+  border-top: 1px solid #304258;
+  color: #7dd3fc;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.anomaly-empty-state,
+.anomaly-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 130px;
+  color: #8496ad;
+  font-size: 12px;
+}
+
+.anomaly-state {
+  min-height: 300px;
+}
+
+.anomaly-spin {
+  animation: anomaly-rotate 1.2s linear infinite;
+}
+
+@keyframes anomaly-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.anomaly-section-error,
+.anomaly-partial-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 12px;
+  border: 1px solid #674c2a;
+  border-radius: 7px;
+  color: #fcd38d;
+  background: rgba(146, 94, 23, 0.12);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.anomaly-section-error svg,
+.anomaly-partial-warning svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+@media (max-width: 1100px) {
+  .anomaly-metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .anomaly-two-column {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .anomaly-page {
+    gap: 14px;
+  }
+
+  .anomaly-welcome {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .anomaly-metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .anomaly-metric-card {
+    padding: 13px;
+  }
+
+  .anomaly-metric-value {
+    font-size: 22px;
+  }
+
+  .anomaly-panel {
+    padding: 13px;
+  }
+
+  .anomaly-panel-heading {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .anomaly-validation-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .anomaly-methodology {
+    padding: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anomaly-spin {
+    animation: none;
+  }
+}

@@ -1,0 +1,509 @@
+
+/* =========================================
+   MARKETMIND AI — PRODUCT ANALYTICS
+========================================= */
+
+.product-analytics {
+  width: 100%;
+  min-width: 0;
+  color: #e8eef7;
+  animation: pa-fade-in 0.35s ease;
+}
+
+@keyframes pa-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* PAGE HEADER */
+
+.pa-page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 26px;
+}
+
+.pa-eyebrow {
+  color: #27c6c1;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+  margin-bottom: 9px;
+}
+
+.pa-page-header h1 {
+  margin: 0;
+  color: #f4f7fb;
+  font-size: clamp(25px, 3vw, 32px);
+  font-weight: 750;
+  letter-spacing: -0.8px;
+}
+
+.pa-page-header p {
+  margin: 9px 0 0;
+  color: #91a2b7;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.pa-refresh-button,
+.pa-error button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-shrink: 0;
+  padding: 10px 15px;
+  border: 1px solid #2c5261;
+  border-radius: 9px;
+  background: #142a39;
+  color: #43d5ce;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.pa-refresh-button:hover,
+.pa-error button:hover {
+  background: #1b3b4c;
+  border-color: #27c6c1;
+  transform: translateY(-1px);
+}
+
+/* METRIC CARDS */
+
+.pa-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.pa-metric-card {
+  min-width: 0;
+  padding: 19px;
+  border: 1px solid #24364b;
+  border-radius: 13px;
+  background: linear-gradient(145deg, #152437, #101c2b);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.pa-metric-card:hover {
+  border-color: #287d83;
+  transform: translateY(-2px);
+}
+
+.pa-metric-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: #9aacc0;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.pa-metric-top svg {
+  flex-shrink: 0;
+  color: #31c9c4;
+}
+
+.pa-metric-value {
+  margin-top: 17px;
+  color: #f5f8fc;
+  font-size: clamp(23px, 2.5vw, 29px);
+  font-weight: 750;
+  letter-spacing: -0.7px;
+  overflow-wrap: anywhere;
+}
+
+.pa-metric-subtitle {
+  margin-top: 8px;
+  color: #788ba2;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+/* PANELS */
+
+.pa-panel {
+  min-width: 0;
+  padding: 21px;
+  margin-bottom: 20px;
+  border: 1px solid #24364b;
+  border-radius: 13px;
+  background: #111e2e;
+}
+
+.pa-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 19px;
+}
+
+.pa-section-heading h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  color: #edf3fa;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.pa-section-heading h2 svg {
+  flex-shrink: 0;
+  color: #35c9c4;
+}
+
+.pa-section-heading p {
+  margin: 7px 0 0;
+  color: #8294aa;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* TWO-COLUMN LAYOUT */
+
+.pa-two-column {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 18px;
+  align-items: stretch;
+}
+
+.pa-two-column > .pa-panel {
+  min-width: 0;
+}
+
+/* TABLES */
+
+.pa-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #26384c;
+  border-radius: 9px;
+  scrollbar-width: thin;
+  scrollbar-color: #36536a #111e2e;
+}
+
+.pa-table {
+  width: 100%;
+  min-width: 490px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.pa-table th {
+  padding: 12px 13px;
+  background: #17283b;
+  color: #9eb2c8;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.45px;
+  white-space: nowrap;
+  border-bottom: 1px solid #304359;
+}
+
+.pa-table td {
+  padding: 12px 13px;
+  color: #d1dce9;
+  font-size: 11px;
+  line-height: 1.5;
+  border-bottom: 1px solid #223247;
+}
+
+.pa-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.pa-table tbody tr {
+  transition: background 0.15s ease;
+}
+
+.pa-table tbody tr:hover {
+  background: #192b3e;
+}
+
+.pa-table td:first-child {
+  color: #e5edf6;
+  font-weight: 550;
+}
+
+.pa-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 90px;
+  padding: 20px;
+  border: 1px dashed #30445a;
+  border-radius: 9px;
+  color: #8093a9;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* DEPARTMENT CHART */
+
+.pa-chart {
+  width: 100%;
+  min-width: 0;
+  height: 310px;
+}
+
+.pa-chart .recharts-wrapper {
+  max-width: 100%;
+}
+
+.pa-chart .recharts-cartesian-axis-tick-value {
+  fill: #91a2b7;
+  font-size: 10px;
+}
+
+.pa-chart .recharts-tooltip-label {
+  color: #e8eef7;
+}
+
+/* PRODUCT FILTER */
+
+.pa-filter {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 13px;
+  margin-bottom: 18px;
+  border: 1px solid #263a50;
+  border-radius: 9px;
+  background: #142235;
+}
+
+.pa-filter label {
+  color: #aabbd0;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.pa-filter select {
+  min-width: 220px;
+  max-width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #344b63;
+  border-radius: 7px;
+  outline: none;
+  background: #0e1a29;
+  color: #e5edf6;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.pa-filter select:focus {
+  border-color: #27c6c1;
+  box-shadow: 0 0 0 2px rgb(39 198 193 / 12%);
+}
+
+.pa-filter button {
+  padding: 8px 12px;
+  border: 1px solid #365268;
+  border-radius: 7px;
+  background: #1a3044;
+  color: #42d0ca;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pa-filter button:hover {
+  border-color: #27c6c1;
+  background: #204052;
+}
+
+/* RECOMMENDATION CARDS */
+
+.pa-recommendation-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+
+.pa-recommendation-card {
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid #2a3e54;
+  border-radius: 10px;
+  background: #142235;
+}
+
+.pa-recommendation-card h3 {
+  margin: 0;
+  color: #e9f1fa;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.pa-recommendation-card > p {
+  margin: 7px 0 13px;
+  color: #8396ac;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.pa-recommendation-card .pa-table {
+  min-width: 390px;
+}
+
+.pa-recommendation-card .pa-table th,
+.pa-recommendation-card .pa-table td {
+  padding: 10px 9px;
+  font-size: 10px;
+}
+
+.pa-note {
+  margin: 16px 0 0;
+  padding: 12px 14px;
+  border-left: 3px solid #27aaa9;
+  border-radius: 0 7px 7px 0;
+  background: #172a3b;
+  color: #9aadc1;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* LOADING AND ERROR STATES */
+
+.pa-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 300px;
+  color: #a5b8cb;
+  font-size: 13px;
+}
+
+.pa-loading svg {
+  color: #35c9c4;
+}
+
+.pa-spin {
+  animation: pa-spin 1s linear infinite;
+}
+
+@keyframes pa-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.pa-error {
+  padding: 30px;
+  border: 1px solid #663d4a;
+  border-radius: 12px;
+  background: #281d2b;
+  color: #f0c6ce;
+}
+
+.pa-error h3 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+.pa-error p {
+  margin: 0 0 18px;
+  color: #c5a5ae;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.pa-error button {
+  border-color: #80505e;
+  background: #3a2732;
+  color: #ffc1ce;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1200px) {
+  .pa-metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pa-recommendation-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 850px) {
+  .pa-two-column {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .pa-recommendation-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .pa-page-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .pa-refresh-button {
+    align-self: flex-start;
+  }
+
+  .pa-metrics-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .pa-metric-card {
+    padding: 14px;
+  }
+
+  .pa-metric-value {
+    font-size: 22px;
+  }
+
+  .pa-panel {
+    padding: 14px;
+  }
+
+  .pa-section-heading h2 {
+    font-size: 13px;
+  }
+
+  .pa-filter {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .pa-filter select {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .pa-filter button {
+    align-self: flex-start;
+  }
+}
+
+@media (max-width: 380px) {
+  .pa-metrics-grid {
+    grid-template-columns: 1fr;
+  }
+}
