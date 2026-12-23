@@ -1,7 +1,7 @@
-from pathlib import Path
-
-from fastapi import APIRouter, HTTPException
+﻿from fastapi import APIRouter, HTTPException
 from fastapi.responses import FileResponse
+
+from app.core.config import REPORTS_DIR
 
 
 router = APIRouter(
@@ -9,14 +9,7 @@ router = APIRouter(
     tags=["Business Reports"]
 )
 
-PROJECT_ROOT = Path(__file__).resolve().parents[4]
-
-REPORTS_DIRECTORY = (
-    PROJECT_ROOT
-    / "reports"
-    / "generated"
-    / "business_reports"
-)
+REPORTS_DIRECTORY = REPORTS_DIR / "business_reports"
 
 REPORT_FILES = {
     "executive-pdf": {
