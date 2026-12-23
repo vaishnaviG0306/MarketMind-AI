@@ -1,0 +1,2001 @@
+input_product,recommended_product,recommendation_rank,pair_order_count,support,confidence,lift
+0% Greek Strained Yogurt,Clementines,1,78,0.00078,0.205263,20.5058
+0% Greek Strained Yogurt,Soda,2,66,0.00066,0.173684,15.3839
+0% Greek Strained Yogurt,Trail Mix,3,44,0.00044,0.115789,30.6321
+0% Greek Strained Yogurt,Apples,4,43,0.00043,0.113158,29.4682
+0% Greek Strained Yogurt,Extra Fancy Unsalted Mixed Nuts,5,42,0.00042,0.110526,33.3916
+0% Greek Strained Yogurt,Mozzarella String Cheese,6,31,0.00031,0.081579,24.8716
+0% Greek Strained Yogurt,Cherrios Honey Nut,7,28,0.00028,0.073684,30.7018
+0% Greek Strained Yogurt,Dried Mangos,8,27,0.00027,0.071053,59.7081
+0% Greek Strained Yogurt,Crunchy Oats 'n Honey Granola Bars,9,26,0.00026,0.068421,28.1568
+0% Greek Strained Yogurt,Organic Simply Naked Pita Chips,10,24,0.00024,0.063158,23.9234
+0% Greek Strained Yogurt,Reduced Fat 2% Milk,11,24,0.00024,0.063158,12.5562
+0% Greek Strained Yogurt,Pub Mix,12,22,0.00022,0.057895,39.6539
+0% Greek Strained Yogurt,Original Beef Jerky,13,22,0.00022,0.057895,28.2413
+0% Greek Strained Yogurt,Sparkling Mineral Water,14,22,0.00022,0.057895,10.4503
+0% Greek Strained Yogurt,with Crispy Almonds Cereal,15,21,0.00021,0.055263,43.8596
+0% Greek Strained Yogurt,Cheez-It Cheddar Cracker,16,21,0.00021,0.055263,37.34
+0% Greek Strained Yogurt,Mineral Water,17,21,0.00021,0.055263,30.8733
+0% Greek Strained Yogurt,Chocolate Chip Cookies,18,21,0.00021,0.055263,12.8221
+100% Recycled Bath Tissue Rolls,100% Recycled Paper Towels,1,39,0.00039,0.254902,28.6085
+100% Recycled Bathroom Tissue,2-Ply Right Size 100% Recycled Paper Towels,1,20,0.0002,0.075758,64.2013
+100% Recycled Paper Towels,Sustainably Soft Bath Tissue,1,91,0.00091,0.102132,16.9937
+100% Recycled Paper Towels,100% Recycled Bath Tissue Rolls,2,39,0.00039,0.043771,28.6085
+2% Reduced Fat DHA Omega-3 Reduced Fat Milk,Organic Whole Milk with DHA Omega-3,1,26,0.00026,0.056034,12.7641
+2% Reduced Fat Milk,Fresh CA Grown Eggs,1,50,0.0005,0.040683,11.2697
+2% Reduced Fat Milk,Mandarins Bag,2,22,0.00022,0.017901,10.4074
+2% Reduced Fat Milk,Non-Fat Greek Yogurt With Strawberries on the Bottom,3,21,0.00021,0.017087,10.9532
+2-Ply Right Size 100% Recycled Paper Towels,100% Recycled Bathroom Tissue,1,20,0.0002,0.169492,64.2013
+Acai Berry Chia Bar,Coconut Chia Bar,1,49,0.00049,0.475728,308.9144
+Acai Berry Chia Bar,Chocolate Peanut Butter,2,37,0.00037,0.359223,252.9742
+Aged White Cheddar Baked Rice & Corn Puffs Gluten Free Lunch Packs,Crackers Cheddar Bunnies Snack Packs,1,34,0.00034,0.084367,20.3295
+Aged White Cheddar Baked Rice & Corn Puffs Gluten Free Lunch Packs,Organic AppleApple,2,32,0.00032,0.079404,14.5429
+Aged White Cheddar Baked Rice & Corn Puffs Gluten Free Lunch Packs,Organic Bunny Fruit Snacks Berry Patch,3,21,0.00021,0.052109,11.2304
+All Natural Apricot Sparkling Water,Sparkling Water Grapefruit,1,68,0.00068,0.334975,13.4745
+All Natural Apricot Sparkling Water,Lime Sparkling Water,2,36,0.00036,0.17734,11.3172
+All Natural Apricot Sparkling Water,Peach Pear Flavored Sparkling Water,3,28,0.00028,0.137931,20.8986
+All Natural Apricot Sparkling Water,Sparkling Lemon Water,4,26,0.00026,0.128079,11.8045
+All Natural Apricot Sparkling Water,Sparkling Water Berry,5,21,0.00021,0.103448,17.991
+Almond Butter,Peanut Butter Bar,1,34,0.00034,0.361702,244.3933
+Almond Milk Blueberry Yogurt,Almond Milk Strawberry Yogurt,1,105,0.00105,0.677419,324.1241
+Almond Milk Blueberry Yogurt,Almond Milk Peach Yogurt,2,68,0.00068,0.43871,264.2829
+Almond Milk Blueberry Yogurt,Vanilla Almond Milk Yogurt,3,46,0.00046,0.296774,163.0627
+Almond Milk Peach Yogurt,Almond Milk Strawberry Yogurt,1,93,0.00093,0.560241,268.0579
+Almond Milk Peach Yogurt,Almond Milk Blueberry Yogurt,2,68,0.00068,0.409639,264.2829
+Almond Milk Peach Yogurt,Vanilla Almond Milk Yogurt,3,43,0.00043,0.259036,142.3276
+Almond Milk Strawberry Yogurt,Almond Milk Blueberry Yogurt,1,105,0.00105,0.502392,324.1241
+Almond Milk Strawberry Yogurt,Almond Milk Peach Yogurt,2,93,0.00093,0.444976,268.0579
+Almond Milk Strawberry Yogurt,Vanilla Almond Milk Yogurt,3,62,0.00062,0.296651,162.9949
+Almond Milk Strawberry Yogurt,Plain Almond Milk Yogurt,4,23,0.00023,0.110048,85.9749
+Almonds,Soda,1,27,0.00027,0.171975,15.2325
+Almonds,Trail Mix,2,25,0.00025,0.159236,42.1258
+Almonds,Clementines,3,23,0.00023,0.146497,14.635
+Almonds & Sea Salt in Dark Chocolate,"Bar, Toffee & Almonds in Milk Chocolate",1,24,0.00024,0.05985,37.4065
+Apple Blueberry Fruit Yogurt Smoothie,Organic Fruit Yogurt Smoothie Mixed Berry,1,22,0.00022,0.536585,975.6098
+Apple Blueberry Fruit Yogurt Smoothie,Organic Strawberry Banana Fruit Yogurt Smoothie,2,20,0.0002,0.487805,381.0976
+Apple Juice,Original Orange Juice,1,27,0.00027,0.098901,12.631
+Apple Pie Fruit & Nut Food Bar,Cherry Pie Fruit & Nut Bar,1,72,0.00072,0.270677,145.5251
+Apple Pie Fruit & Nut Food Bar,Blueberry Muffin Bar,2,64,0.00064,0.240602,122.7559
+Apple Pie Fruit & Nut Food Bar,Coconut Cream Pie,3,41,0.00041,0.154135,101.4048
+Apple Pie Fruit & Nut Food Bar,Lemon Fruit & Nut Food Bar,4,39,0.00039,0.146617,110.238
+Apple Pie Fruit & Nut Food Bar,Peanut Butter Chocolate Chip Fruit & Nut Food Bar,5,29,0.00029,0.109023,46.5908
+Apple Pie Fruit & Nut Food Bar,Banana Bread Fruit & Nut Bar,6,25,0.00025,0.093985,151.5886
+Apple Pie Fruit & Nut Food Bar,Peanut Butter Cookie,7,25,0.00025,0.093985,62.2417
+Apple Pie Fruit & Nut Food Bar,Peanut Butter & Jelly Fruit & Nut Food Bar,8,22,0.00022,0.082707,96.1707
+Apple and Carrot Stage 2 Baby Food,Baby Food Stage 2 Blueberry Pear & Purple Carrot,1,47,0.00047,0.38843,125.7054
+Apple and Carrot Stage 2 Baby Food,Broccoli & Apple Stage 2 Baby Food,2,44,0.00044,0.363636,146.6276
+Apple and Carrot Stage 2 Baby Food,Baby Food Stage 2 Pumpkin Banana,3,36,0.00036,0.297521,201.0275
+Apple and Carrot Stage 2 Baby Food,Pear & Mango Stage 2 Baby Food,4,30,0.0003,0.247934,198.3471
+Apple and Carrot Stage 2 Baby Food,"Peach,  Apricot & Banana Stage 2 Baby Food",5,29,0.00029,0.239669,154.6254
+Apple and Carrot Stage 2 Baby Food,Spinach Peas & Pear Stage 2 Baby Food,6,28,0.00028,0.231405,93.6862
+Apple and Carrot Stage 2 Baby Food,Stage 2 Sweet Potato Corn & Apple Baby Food,7,20,0.0002,0.165289,162.0483
+Apples,Clementines,1,128,0.00128,0.333333,33.3
+Apples,Soda,2,49,0.00049,0.127604,11.3024
+Apples,0% Greek Strained Yogurt,3,43,0.00043,0.111979,29.4682
+Apples,Packaged Grape Tomatoes,4,33,0.00033,0.085938,18.7228
+Apples,Trail Mix,5,31,0.00031,0.080729,21.3569
+Apples,Reduced Fat 2% Milk,6,31,0.00031,0.080729,16.0495
+Apples,Baby Cucumbers,7,29,0.00029,0.075521,15.4756
+Apples,Extra Fancy Unsalted Mixed Nuts,8,27,0.00027,0.070313,21.2424
+Apples,Organic Low Fat Milk,9,25,0.00025,0.065104,23.005
+Apples,Milk Chocolate Almonds,10,24,0.00024,0.0625,36.9822
+Apples,Mixed Fruit Fruit Snacks,11,24,0.00024,0.0625,19.9045
+Apples,Half And Half Cream,12,23,0.00023,0.059896,29.7989
+Apples,Cinnamon Brown Sugar Breakfast Biscuits,13,22,0.00022,0.057292,45.4696
+Apples,Zero Calorie Cola,14,21,0.00021,0.054688,21.0337
+Apples,Oranges,15,20,0.0002,0.052083,47.7829
+Apples,Crunchy Oats 'n Honey Granola Bars,16,20,0.0002,0.052083,21.4335
+Apples,Seedless Cucumbers,17,20,0.0002,0.052083,11.5484
+Apples + Strawberries Organic Nibbly Fingers,Organic Atage 3 Nibbly Fingers Mangoes Carrots,1,29,0.00029,0.241667,271.5356
+"Apples, Guavas & Beets Organic Baby Food","Pears, Kale & Spinach Organic Baby Food",1,21,0.00021,0.362069,517.2414
+"Apples, Guavas & Beets Organic Baby Food","Apples, Kale & Avocados Organic Baby Food",2,21,0.00021,0.362069,397.878
+"Apples, Kale & Avocados Organic Baby Food","Pears, Kale & Spinach Organic Baby Food",1,32,0.00032,0.351648,502.3548
+"Apples, Kale & Avocados Organic Baby Food","Apples, Pumpkin & Carrots Organic Baby Food",2,25,0.00025,0.274725,549.4505
+"Apples, Kale & Avocados Organic Baby Food","Apples, Guavas & Beets Organic Baby Food",3,21,0.00021,0.230769,397.878
+"Apples, Kale & Avocados Organic Baby Food","Bananas, Raspberries & Oats Organic Baby Food",4,21,0.00021,0.230769,366.3004
+"Apples, Kale & Avocados Organic Baby Food",Stage 2 Pear Pumpkin Baby Food,5,20,0.0002,0.21978,610.5006
+"Apples, Pumpkin & Carrots Organic Baby Food","Pears, Kale & Spinach Organic Baby Food",1,25,0.00025,0.5,714.2857
+"Apples, Pumpkin & Carrots Organic Baby Food","Apples, Kale & Avocados Organic Baby Food",2,25,0.00025,0.5,549.4505
+Arancita Rossa,Canned Aranciata Orange,1,34,0.00034,0.147826,69.0776
+Arancita Rossa,Sparkling Orange Juice & Prickly Pear Beverage,2,20,0.0002,0.086957,124.2236
+Authentic Red Curry Paste,Organic Coconut Milk,1,25,0.00025,0.193798,20.5513
+Baby Cucumbers,Hass Avocados,1,111,0.00111,0.227459,13.6941
+Baby Cucumbers,Packaged Grape Tomatoes,2,108,0.00108,0.221311,48.216
+Baby Cucumbers,Rainbow Bell Peppers,3,67,0.00067,0.137295,34.5831
+Baby Cucumbers,Clementines,4,58,0.00058,0.118852,11.8734
+Baby Cucumbers,Sinfully Sweet Campari Tomatoes,5,52,0.00052,0.106557,21.3542
+Baby Cucumbers,Sweet Kale Salad Mix,6,42,0.00042,0.086066,22.3547
+Baby Cucumbers,Broccoli Florettes,7,39,0.00039,0.079918,34.153
+Baby Cucumbers,Fresh Asparagus,8,33,0.00033,0.067623,32.6681
+Baby Cucumbers,Gourmet Tomato Medley,9,30,0.0003,0.061475,25.2985
+Baby Cucumbers,Roasted Pine Nut Hummus,10,30,0.0003,0.061475,16.4373
+Baby Cucumbers,Apples,11,29,0.00029,0.059426,15.4756
+Baby Cucumbers,Green Seedless Grapes,12,27,0.00027,0.055328,13.832
+Baby Cucumbers,Fully Husked & Trimmed Super Sweet Corn,13,26,0.00026,0.053279,42.623
+Baby Cucumbers,Organic Low Fat Milk,14,26,0.00026,0.053279,18.8264
+Baby Cucumbers,Bag of Jumbo Yellow Onions,15,24,0.00024,0.04918,44.3066
+Baby Cucumbers,Mini Seedless Watermelon Pack,16,23,0.00023,0.047131,28.3923
+Baby Cucumbers,Organic Green Beans,17,23,0.00023,0.047131,20.3151
+Baby Cucumbers,Golden Pineapple,18,21,0.00021,0.043033,27.4094
+Baby Cucumbers,Bunny-Luv Organic Carrots,19,20,0.0002,0.040984,35.6379
+Baby Cucumbers,Sparkling Water,20,20,0.0002,0.040984,10.3233
+"Baby Food Pouch - Butternut Squash, Carrot & Chickpea",Baby Food Pouch - Roasted Carrot Spinach & Beans,1,20,0.0002,0.434783,869.5652
+Baby Food Pouch - Roasted Carrot Spinach & Beans,"Baby Food Pouch - Butternut Squash, Carrot & Chickpea",1,20,0.0002,0.4,869.5652
+Baby Food Stage 2 Blueberry Pear & Purple Carrot,Broccoli & Apple Stage 2 Baby Food,1,86,0.00086,0.278317,112.2247
+Baby Food Stage 2 Blueberry Pear & Purple Carrot,Spinach Peas & Pear Stage 2 Baby Food,2,79,0.00079,0.255663,103.5075
+Baby Food Stage 2 Blueberry Pear & Purple Carrot,"Peach,  Apricot & Banana Stage 2 Baby Food",3,57,0.00057,0.184466,119.0103
+Baby Food Stage 2 Blueberry Pear & Purple Carrot,Baby Food Stage 2 Pumpkin Banana,4,51,0.00051,0.165049,111.5193
+Baby Food Stage 2 Blueberry Pear & Purple Carrot,Apple and Carrot Stage 2 Baby Food,5,47,0.00047,0.152104,125.7054
+Baby Food Stage 2 Blueberry Pear & Purple Carrot,Stage 2 Sweet Potato Corn & Apple Baby Food,6,40,0.0004,0.12945,126.9116
+Baby Food Stage 2 Blueberry Pear & Purple Carrot,Pear & Mango Stage 2 Baby Food,7,35,0.00035,0.113269,90.6149
+Baby Food Stage 2 Blueberry Pear & Purple Carrot,Organic Stage 3 Pear Carrot Apricot Baby Food,8,26,0.00026,0.084142,85.8596
+Baby Food Stage 2 Blueberry Pear & Purple Carrot,Stage 1 Apples Sweet Potatoes Pumpkin & Blueberries Organic Pureed Baby Food,9,23,0.00023,0.074434,38.3679
+Baby Food Stage 2 Blueberry Pear & Purple Carrot,"Happy Baby Spinach, Mango, and Pear Baby Food",10,22,0.00022,0.071197,47.7835
+Baby Food Stage 2 Pumpkin Banana,Baby Food Stage 2 Blueberry Pear & Purple Carrot,1,51,0.00051,0.344595,111.5193
+Baby Food Stage 2 Pumpkin Banana,Spinach Peas & Pear Stage 2 Baby Food,2,46,0.00046,0.310811,125.8343
+Baby Food Stage 2 Pumpkin Banana,"Peach,  Apricot & Banana Stage 2 Baby Food",3,43,0.00043,0.290541,187.4455
+Baby Food Stage 2 Pumpkin Banana,Apple and Carrot Stage 2 Baby Food,4,36,0.00036,0.243243,201.0275
+Baby Food Stage 2 Pumpkin Banana,Stage 2 Sweet Potato Corn & Apple Baby Food,5,35,0.00035,0.236486,231.8495
+Baby Food Stage 2 Pumpkin Banana,Broccoli & Apple Stage 2 Baby Food,6,33,0.00033,0.222973,89.9085
+Baby Food Stage 2 Pumpkin Banana,Pear & Mango Stage 2 Baby Food,7,30,0.0003,0.202703,162.1622
+Backyard Barbeque Potato Chips,Sea Salt & Vinegar Potato Chips,1,36,0.00036,0.14876,32.6946
+Bag of Jumbo Yellow Onions,Baby Cucumbers,1,24,0.00024,0.216216,44.3066
+Bag of Jumbo Yellow Onions,Hass Avocados,2,21,0.00021,0.189189,11.3901
+Baking Powder,Organic Vanilla Extract,1,21,0.00021,0.162791,52.3443
+Banana & Mango Organic Yogurt & Fruit Snacks ,Organic Mixed Berry Yogurt & Fruit Snack,1,42,0.00042,0.451613,249.5099
+Banana & Mango Organic Yogurt & Fruit Snacks ,Organic Strawberry Yogurt & Fruit Snack,2,35,0.00035,0.376344,268.8172
+Banana Bread Fruit & Nut Bar,Blueberry Muffin Bar,1,30,0.0003,0.483871,246.8729
+Banana Bread Fruit & Nut Bar,Apple Pie Fruit & Nut Food Bar,2,25,0.00025,0.403226,151.5886
+Banana Bread Fruit & Nut Bar,Lemon Fruit & Nut Food Bar,3,22,0.00022,0.354839,266.796
+"Bananas, Raspberries & Oats Organic Baby Food","Apples, Kale & Avocados Organic Baby Food",1,21,0.00021,0.333333,366.3004
+"Bar, Toffee & Almonds in Milk Chocolate",Almonds & Sea Salt in Dark Chocolate,1,24,0.00024,0.15,37.4065
+Beef Franks,Hot Dog Buns,1,38,0.00038,0.172727,83.8482
+Beefsteak Tomatoes,Hass Avocados,1,22,0.00022,0.268293,16.1525
+Beer,India Pale Ale,1,32,0.00032,0.184971,158.095
+Beet Apple Carrot Lemon Ginger Organic Cold Pressed Juice Beverage,"Juice Beverage, Cold Pressed, Kale Apple Ginger Romaine Spinach Cucumber Celery Parsley Lemon",1,43,0.00043,0.313869,121.1848
+Beet Apple Carrot Lemon Ginger Organic Cold Pressed Juice Beverage,Lemon Cayenne Agave Cold Pressed Juice Beverage,2,23,0.00023,0.167883,171.3094
+Berry Berry Good Lemonade Organic Juice Drink,Organic Super Fruit Punch Juice Drink,1,20,0.0002,0.149254,77.3335
+Berry Medley,Mango Chunks,1,49,0.00049,0.111111,19.459
+Bing Cherries,Large Yellow Flesh Nectarine,1,31,0.00031,0.065263,12.8471
+Bing Cherries,Organic Nectarine,2,23,0.00023,0.048421,12.3523
+Birthday Cake Light Ice Cream,Mint Chip,1,42,0.00042,0.25,126.9036
+Birthday Cake Light Ice Cream,Chocolate Ice Cream,2,29,0.00029,0.172619,40.6162
+Birthday Cake Light Ice Cream,Lemon Cake Ice Cream,3,26,0.00026,0.154762,156.3252
+Birthday Cake Light Ice Cream,Vanilla Bean Light Ice Cream,4,22,0.00022,0.130952,100.7326
+Black Bean Vegetables Burrito,Organic Beans & Rice Cheddar Cheese Burrito,1,20,0.0002,0.212766,72.1241
+Black Beans,Fresh Cut Golden Sweet Whole Kernel Corn,1,32,0.00032,0.070175,35.0877
+Black Plum,Large Yellow Flesh Nectarine,1,42,0.00042,0.132492,26.0811
+Black Plum,Red Plums,2,33,0.00033,0.104101,36.5266
+Blackberries,Raspberries,1,172,0.00172,0.248196,12.9404
+Blackberries,Packaged Grape Tomatoes,2,46,0.00046,0.066378,14.4615
+Blackberries,Seedless Cucumbers,3,35,0.00035,0.050505,11.1985
+Blackberries,Fresh Asparagus,4,20,0.0002,0.02886,13.942
+Blackberry Cucumber Sparkling Water,Kiwi Sandia Sparkling Water,1,103,0.00103,0.271768,85.7312
+Blackberry Cucumber Sparkling Water,Curate Melon Pomelo Sparking Water,2,77,0.00077,0.203166,87.5716
+Blackberry Cucumber Sparkling Water,Peach Pear Flavored Sparkling Water,3,48,0.00048,0.126649,19.1893
+Blackberry Cucumber Sparkling Water,Curate Cherry Lime Sparkling Water,4,40,0.0004,0.105541,36.6461
+Blackberry Cucumber Sparkling Water,Passionfruit Sparkling Water,5,31,0.00031,0.081794,31.2192
+Blackberry Cucumber Sparkling Water,Sparkling Water Berry,6,31,0.00031,0.081794,14.2251
+Blackberry Cucumber Sparkling Water,Curate Pomme Baya-Apple Berry Sparkling Water,7,23,0.00023,0.060686,76.8177
+Blackberry Cucumber Sparkling Water,Orange Sparkling Water,8,23,0.00023,0.060686,12.8845
+Blackberry Cucumber Sparkling Water,Grapefruit Sparkling Water,9,21,0.00021,0.055409,11.1263
+Blackberry Yogurt,Total 2% with Strawberry Lowfat Greek Strained Yogurt,1,42,0.00042,0.371681,39.1244
+Blackberry Yogurt,Total 2% Lowfat Greek Strained Yogurt with Peach,2,39,0.00039,0.345133,54.4373
+Blackberry Yogurt,Total 2% Lowfat Greek Strained Yogurt With Blueberry,3,39,0.00039,0.345133,53.509
+Blackberry Yogurt,Total 2% with Raspberry Pomegranate Lowfat Greek Strained Yogurt,4,30,0.0003,0.265487,319.8635
+Blackberry Yogurt,Total 2% Greek Strained Yogurt with Cherry 5.3 oz,5,28,0.00028,0.247788,42.722
+Blackberry Yogurt,Total 0% Raspberry Yogurt,6,24,0.00024,0.212389,51.426
+Blackberry Yogurt,Total 2% All Natural Greek Strained Yogurt with Honey,7,23,0.00023,0.20354,26.3995
+Blackberry Yogurt,Fat Free Strawberry Yogurt,8,22,0.00022,0.19469,58.6416
+Blackberry Yogurt,Cherry Pomegranate Greek Yogurt,9,21,0.00021,0.185841,84.473
+Blackberry Yogurt,Total 0% Blueberry Acai Greek Yogurt,10,20,0.0002,0.176991,98.8777
+Blueberry Muffin Bar,Apple Pie Fruit & Nut Food Bar,1,64,0.00064,0.326531,122.7559
+Blueberry Muffin Bar,Cherry Pie Fruit & Nut Bar,2,45,0.00045,0.229592,123.4365
+Blueberry Muffin Bar,Lemon Fruit & Nut Food Bar,3,40,0.0004,0.204082,153.4448
+Blueberry Muffin Bar,Coconut Cream Pie,4,39,0.00039,0.19898,130.9076
+Blueberry Muffin Bar,Banana Bread Fruit & Nut Bar,5,30,0.0003,0.153061,246.8729
+Blueberry Muffin Bar,Peanut Butter Cookie,6,29,0.00029,0.147959,97.9862
+Blueberry Muffin Bar,Peanut Butter Chocolate Chip Fruit & Nut Food Bar,7,25,0.00025,0.127551,54.509
+Blueberry Muffin Bar,Peanut Butter & Jelly Fruit & Nut Food Bar,8,23,0.00023,0.117347,136.4499
+Blueberry Whole Milk Yogurt Pouch,Organic Whole Milk Strawberry Beet Berry Yogurt Pouch,1,65,0.00065,0.411392,206.7299
+Blueberry Whole Milk Yogurt Pouch,Yotoddler Organic Pear Spinach Mango Yogurt,2,57,0.00057,0.360759,195.0051
+Blueberry Whole Milk Yogurt Pouch,Yo Baby Organic Vanilla Yogurt,3,32,0.00032,0.202532,174.5962
+Blueberry Yoghurt,Raspberry Yoghurt,1,114,0.00114,0.341317,112.646
+Blueberry Yoghurt,Strawberry Rhubarb Yoghurt,2,97,0.00097,0.290419,94.5991
+Blueberry Yoghurt,Lemon Yogurt,3,60,0.0006,0.179641,59.4837
+Blueberry Yoghurt,Honey Yoghurt,4,53,0.00053,0.158683,54.3434
+Blueberry Yoghurt,Mango Yoghurt,5,43,0.00043,0.128743,112.932
+Blueberry Yoghurt,Peach Yoghurt,6,42,0.00042,0.125749,103.0725
+Blueberry Yoghurt,Coconut Yoghurt,7,30,0.0003,0.08982,47.0264
+Blueberry Yoghurt,Tart Cherry Yoghurt,8,29,0.00029,0.086826,48.5063
+Blueberry on the Bottom Nonfat Greek Yogurt,Strawberry on the Bottom Nonfat Greek Yogurt,1,82,0.00082,0.4,165.9751
+Blueberry on the Bottom Nonfat Greek Yogurt,Peach on the Bottom Nonfat Greek Yogurt,2,77,0.00077,0.37561,132.7243
+Blueberry on the Bottom Nonfat Greek Yogurt,Raspberry on the Bottom Nonfat Greek Yogurt,3,55,0.00055,0.268293,162.6016
+Blueberry on the Bottom Nonfat Greek Yogurt,Non Fat Black Cherry on the Bottom Greek Yogurt,4,47,0.00047,0.229268,171.0957
+Blueberry on the Bottom Nonfat Greek Yogurt,Low-Fat Strawberry Banana on the Bottom Greek Yogurt,5,31,0.00031,0.15122,108.791
+Blueberry on the Bottom Nonfat Greek Yogurt,Low-Fat Mango on the Bottom Greek Yogurt,6,27,0.00027,0.131707,107.9568
+Boneless Skinless Chicken Breast,Fresh CA Grown Eggs,1,27,0.00027,0.039301,10.8868
+Broccoli & Apple Stage 2 Baby Food,Baby Food Stage 2 Blueberry Pear & Purple Carrot,1,86,0.00086,0.346774,112.2247
+Broccoli & Apple Stage 2 Baby Food,Spinach Peas & Pear Stage 2 Baby Food,2,68,0.00068,0.274194,111.0095
+Broccoli & Apple Stage 2 Baby Food,Apple and Carrot Stage 2 Baby Food,3,44,0.00044,0.177419,146.6276
+Broccoli & Apple Stage 2 Baby Food,Baby Food Stage 2 Pumpkin Banana,4,33,0.00033,0.133065,89.9085
+Broccoli & Apple Stage 2 Baby Food,Stage 2 Sweet Potato Corn & Apple Baby Food,5,30,0.0003,0.120968,118.5958
+Broccoli & Apple Stage 2 Baby Food,"Peach,  Apricot & Banana Stage 2 Baby Food",6,28,0.00028,0.112903,72.8408
+Broccoli & Apple Stage 2 Baby Food,Pear & Mango Stage 2 Baby Food,7,24,0.00024,0.096774,77.4194
+Broccoli & Cheddar Bake Meal Bowl,Pesto Tortellini  Bowls,1,37,0.00037,0.15678,54.062
+Broccoli & Cheddar Bake Meal Bowl,Country Cheddar Bowl,2,30,0.0003,0.127119,123.4162
+Broccoli & Cheddar Bake Meal Bowl,Macaroni & Cheese,3,24,0.00024,0.101695,16.6168
+Broccoli Florettes,Baby Cucumbers,1,39,0.00039,0.166667,34.153
+Broccoli Florettes,Fresh Asparagus,2,32,0.00032,0.136752,66.0638
+Broccoli Florettes,Rainbow Bell Peppers,3,31,0.00031,0.132479,33.3699
+Broccoli Florettes,Seedless Cucumbers,4,23,0.00023,0.098291,21.7939
+Broccoli Florettes,Packaged Grape Tomatoes,5,23,0.00023,0.098291,21.4141
+Broccoli Florettes,Cauliflower Florets,6,22,0.00022,0.094017,36.0219
+Broccoli Florettes,Brussels Sprouts,7,22,0.00022,0.094017,12.6028
+Broccoli Florettes,Sweet Kale Salad Mix,8,21,0.00021,0.089744,23.31
+Brussels Sprouts,Fresh Asparagus,1,24,0.00024,0.032172,15.5418
+Brussels Sprouts,Broccoli Florettes,2,22,0.00022,0.029491,12.6028
+Brussels Sprouts,Cauliflower Florets,3,20,0.0002,0.02681,10.2719
+Builder's Chocolate Peanut Butter Bar,Chocolate Mint Builder's Bar,1,23,0.00023,0.310811,357.2538
+Bunched Cilantro,Serrano Chile Peppers,1,47,0.00047,0.031396,10.1935
+Bunny Pasta with Yummy Cheese Macaroni & Cheese,Shells & Real Aged Cheddar Macaroni & Cheese,1,21,0.00021,0.074468,28.7522
+Bunny-Luv Organic Carrots,Hass Avocados,1,23,0.00023,0.2,12.0409
+Bunny-Luv Organic Carrots,Baby Cucumbers,2,20,0.0002,0.173913,35.6379
+Cabernet Sauvignon,Sauvignon Blanc,1,31,0.00031,0.151961,58.6721
+Cabernet Sauvignon,Chardonnay,2,21,0.00021,0.102941,46.5797
+Cane Sugar,Light Brown Sugar,1,20,0.0002,0.07326,16.28
+Canned Aranciata Orange,Arancita Rossa,1,34,0.00034,0.158879,69.0776
+Cantaloupe,Honeydew Melon,1,31,0.00031,0.040629,16.1227
+Cauliflower Florets,Broccoli Florettes,1,22,0.00022,0.084291,36.0219
+Cauliflower Florets,Packaged Grape Tomatoes,2,20,0.0002,0.076628,16.6946
+Cauliflower Florets,Brussels Sprouts,3,20,0.0002,0.076628,10.2719
+Celery,Fresh CA Grown Eggs,1,23,0.00023,0.095833,26.5466
+Celery Sticks,Packaged Grape Tomatoes,1,20,0.0002,0.089286,19.4522
+Cereal,Cherrios Honey Nut,1,23,0.00023,0.052874,22.0307
+Chardonnay,Sauvignon Blanc,1,23,0.00023,0.104072,40.1824
+Chardonnay,Cabernet Sauvignon,2,21,0.00021,0.095023,46.5797
+Cheerios Cereal,Organic Large Brown Grade AA Cage Free Eggs,1,27,0.00027,0.104247,10.1605
+Cheese Pizza Snacks,Organic Cheese Frozen Pizza,1,22,0.00022,0.081181,16.7729
+Cheese Ravioli with Sauce Bowls,Pesto Tortellini  Bowls,1,23,0.00023,0.198276,68.371
+Cheez-It Baked Snack Crackers,Soda,1,31,0.00031,0.295238,26.1504
+Cheez-It Baked Snack Crackers,Mixed Fruit Fruit Snacks,2,20,0.0002,0.190476,60.6612
+Cheez-It Cheddar Cracker,Clementines,1,33,0.00033,0.222973,22.275
+Cheez-It Cheddar Cracker,Trail Mix,2,24,0.00024,0.162162,42.9
+Cheez-It Cheddar Cracker,Whole Grain Cheddar Baked Snack Crackers,3,22,0.00022,0.148649,66.0661
+Cheez-It Cheddar Cracker,Soda,4,22,0.00022,0.148649,13.1664
+Cheez-It Cheddar Cracker,Organic Simply Naked Pita Chips,5,21,0.00021,0.141892,53.7469
+Cheez-It Cheddar Cracker,0% Greek Strained Yogurt,6,21,0.00021,0.141892,37.34
+Cheez-It Cheddar Cracker,Pub Mix,7,20,0.0002,0.135135,92.5583
+Cherrios Honey Nut,Clementines,1,38,0.00038,0.158333,15.8175
+Cherrios Honey Nut,with Crispy Almonds Cereal,2,28,0.00028,0.116667,92.5926
+Cherrios Honey Nut,0% Greek Strained Yogurt,3,28,0.00028,0.116667,30.7018
+Cherrios Honey Nut,Trail Mix,4,26,0.00026,0.108333,28.6596
+Cherrios Honey Nut,Reduced Fat 2% Milk,5,26,0.00026,0.108333,21.5374
+Cherrios Honey Nut,Cereal,6,23,0.00023,0.095833,22.0307
+Cherry Pie Fruit & Nut Bar,Apple Pie Fruit & Nut Food Bar,1,72,0.00072,0.387097,145.5251
+Cherry Pie Fruit & Nut Bar,Blueberry Muffin Bar,2,45,0.00045,0.241935,123.4365
+Cherry Pie Fruit & Nut Bar,Lemon Fruit & Nut Food Bar,3,37,0.00037,0.198925,149.5675
+Cherry Pie Fruit & Nut Bar,Coconut Cream Pie,4,29,0.00029,0.155914,102.575
+Cherry Pie Fruit & Nut Bar,Peanut Butter Chocolate Chip Fruit & Nut Food Bar,5,22,0.00022,0.11828,50.5468
+Cherry Pie Fruit & Nut Bar,Peanut Butter Cookie,6,21,0.00021,0.112903,74.7703
+Cherry Pomegranate Greek Yogurt,Fat Free Strawberry Yogurt,1,52,0.00052,0.236364,71.1939
+Cherry Pomegranate Greek Yogurt,Total 0% Raspberry Yogurt,2,50,0.0005,0.227273,55.0297
+Cherry Pomegranate Greek Yogurt,Total 0% Blueberry Acai Greek Yogurt,3,40,0.0004,0.181818,101.5744
+Cherry Pomegranate Greek Yogurt,Total 2% Lowfat Greek Strained Yogurt With Blueberry,4,40,0.0004,0.181818,28.1889
+Cherry Pomegranate Greek Yogurt,Total 0% with Honey Nonfat Greek Strained Yogurt,5,38,0.00038,0.172727,42.967
+Cherry Pomegranate Greek Yogurt,Total 2% Greek Strained Yogurt with Cherry 5.3 oz,6,38,0.00038,0.172727,29.7806
+Cherry Pomegranate Greek Yogurt,Total 2% Lowfat Greek Strained Yogurt with Peach,7,37,0.00037,0.168182,26.5271
+Cherry Pomegranate Greek Yogurt,Fat Free Blueberry Yogurt,8,35,0.00035,0.159091,64.1496
+Cherry Pomegranate Greek Yogurt,Total 2% with Strawberry Lowfat Greek Strained Yogurt,9,33,0.00033,0.15,15.7895
+Cherry Pomegranate Greek Yogurt,Total 0% Peach Yogurt,10,32,0.00032,0.145455,114.5311
+Cherry Pomegranate Greek Yogurt,Total 0% Nonfat Greek Yogurt,11,28,0.00028,0.127273,14.6966
+Cherry Pomegranate Greek Yogurt,Blackberry Yogurt,12,21,0.00021,0.095455,84.473
+Cherry Pomegranate Greek Yogurt,Total 2% All Natural Greek Strained Yogurt with Honey,13,20,0.0002,0.090909,11.7911
+Chicken Apple Sausage,Hass Avocados,1,21,0.00021,0.192661,11.5991
+Chicken Pad Thai With Rice Noodles,World Cuisine Certified Halal Chicken Tikka Masala With Basmati Rice,1,20,0.0002,0.25,233.6449
+Chocolate Brownie Energy Bar,Crunchy Peanut Butter Energy Bar,1,22,0.00022,0.241758,146.5201
+Chocolate Chip,Crunchy Peanut Butter Energy Bar,1,23,0.00023,0.188525,114.2573
+Chocolate Chip Cookies,Original Rice Krispies Treats,1,24,0.00024,0.055684,38.4031
+Chocolate Chip Cookies,0% Greek Strained Yogurt,2,21,0.00021,0.048724,12.8221
+Chocolate Ice Cream,Vanilla Bean Light Ice Cream,1,36,0.00036,0.084706,65.1584
+Chocolate Ice Cream,Strawberry Ice Cream,2,33,0.00033,0.077647,43.6219
+Chocolate Ice Cream,Vanilla Ice Cream,3,32,0.00032,0.075294,18.5911
+Chocolate Ice Cream,Birthday Cake Light Ice Cream,4,29,0.00029,0.068235,40.6162
+Chocolate Ice Cream,Mint Chip,5,21,0.00021,0.049412,25.0821
+Chocolate Mint Builder's Bar,Builder's Chocolate Peanut Butter Bar,1,23,0.00023,0.264368,357.2538
+Chocolate Peanut Butter,Coconut Chia Bar,1,59,0.00059,0.415493,269.8006
+Chocolate Peanut Butter,Acai Berry Chia Bar,2,37,0.00037,0.260563,252.9742
+Chocolate Sea Salt,Coconut  Chocolate Bar,1,44,0.00044,0.295302,283.9442
+Chocolate Sea Salt,Peanut Butter Egg White Protein Bar,2,32,0.00032,0.214765,271.8546
+Chocolate Sea Salt,Coffee Chocolate Bar,3,24,0.00024,0.161074,350.1605
+Chunky Guacamole,Organic Tortilla Chips,1,25,0.00025,0.308642,63.901
+Cinnamon Brown Sugar Breakfast Biscuits,Soda,1,26,0.00026,0.206349,18.2772
+Cinnamon Brown Sugar Breakfast Biscuits,Apples,2,22,0.00022,0.174603,45.4696
+Cinnamon Brown Sugar Breakfast Biscuits,Clementines,3,21,0.00021,0.166667,16.65
+Cinnamon Raisin Swirl Pre-Sliced Bagels,Presliced Everything Bagels,1,23,0.00023,0.196581,76.1943
+Cinnamon Rolls with Icing,Crescent Rolls,1,32,0.00032,0.077859,29.0518
+Cinnamon Rolls with Icing,Flaky Biscuits,2,29,0.00029,0.07056,29.0369
+Cinnamon Rolls with Icing,Organic Cinnamon Crunch Cereal,3,22,0.00022,0.053528,18.5218
+Clementines,Apples,1,128,0.00128,0.127872,33.3
+Clementines,0% Greek Strained Yogurt,2,78,0.00078,0.077922,20.5058
+Clementines,Trail Mix,3,76,0.00076,0.075924,20.0857
+Clementines,Extra Fancy Unsalted Mixed Nuts,4,71,0.00071,0.070929,21.4287
+Clementines,Packaged Grape Tomatoes,5,62,0.00062,0.061938,13.4941
+Clementines,Mozzarella String Cheese,6,60,0.0006,0.05994,18.2744
+Clementines,Organic Tortilla Chips,7,60,0.0006,0.05994,12.41
+Clementines,Baby Cucumbers,8,58,0.00058,0.057942,11.8734
+Clementines,Crunchy Oats 'n Honey Granola Bars,9,57,0.00057,0.056943,23.4334
+Clementines,Reduced Fat 2% Milk,10,53,0.00053,0.052947,10.5263
+Clementines,Pink Lady Apples,11,51,0.00051,0.050949,33.7411
+Clementines,Fuji Apples,12,51,0.00051,0.050949,28.1486
+Clementines,Organic Fuji Apples,13,49,0.00049,0.048951,26.177
+Clementines,Milk Chocolate Almonds,14,47,0.00047,0.046953,27.7829
+Clementines,Green Seedless Grapes,15,47,0.00047,0.046953,11.7383
+Clementines,Organic Simply Naked Pita Chips,16,41,0.00041,0.040959,15.5148
+Clementines,Organic Low Fat Milk,17,41,0.00041,0.040959,14.4732
+Clementines,Roasted Pine Nut Hummus,18,39,0.00039,0.038961,10.4174
+Clementines,Cherrios Honey Nut,19,38,0.00038,0.037962,15.8175
+Clementines,Popcorn,20,37,0.00037,0.036963,19.4542
+Clementines,Mixed Fruit Fruit Snacks,21,36,0.00036,0.035964,11.4535
+Clementines,Cheez-It Cheddar Cracker,22,33,0.00033,0.032967,22.275
+Clementines,Half And Half Cream,23,33,0.00033,0.032967,16.4015
+Clementines,Zero Calorie Cola,24,33,0.00033,0.032967,12.6796
+Clementines,Organic Coconut Water,25,32,0.00032,0.031968,21.4551
+Clementines,Original Beef Jerky,26,32,0.00032,0.031968,15.5942
+Clementines,Sweet & Salty Nut Granola Bars Peanut,27,29,0.00029,0.028971,24.7616
+Clementines,Pub Mix,28,29,0.00029,0.028971,19.8432
+Clementines,Dried Mangos,29,27,0.00027,0.026973,22.6664
+Clementines,Whole Grain Cheddar Baked Snack Crackers,30,26,0.00026,0.025974,11.544
+Clementines,Almonds,31,23,0.00023,0.022977,14.635
+Clementines,Pears,32,22,0.00022,0.021978,34.8857
+Clementines,Original Rice Krispies Treats,33,22,0.00022,0.021978,15.1573
+Clementines,Mineral Water,34,22,0.00022,0.021978,12.2782
+Clementines,Red Delicious Apples,35,21,0.00021,0.020979,27.2455
+Clementines,Dry Roasted Almonds,36,21,0.00021,0.020979,21.4072
+Clementines,with Crispy Almonds Cereal,37,21,0.00021,0.020979,16.65
+Clementines,Cinnamon Brown Sugar Breakfast Biscuits,38,21,0.00021,0.020979,16.65
+Clementines,English Muffins,39,20,0.0002,0.01998,14.9105
+Clementines,Hass Avocado Variety,40,20,0.0002,0.01998,13.875
+Coconut  Chocolate Bar,Chocolate Sea Salt,1,44,0.00044,0.423077,283.9442
+Coconut  Chocolate Bar,Peanut Butter Egg White Protein Bar,2,27,0.00027,0.259615,328.6271
+Coconut Chia Bar,Chocolate Peanut Butter,1,59,0.00059,0.383117,269.8006
+Coconut Chia Bar,Acai Berry Chia Bar,2,49,0.00049,0.318182,308.9144
+Coconut Cream Pie,Apple Pie Fruit & Nut Food Bar,1,41,0.00041,0.269737,101.4048
+Coconut Cream Pie,Blueberry Muffin Bar,2,39,0.00039,0.256579,130.9076
+Coconut Cream Pie,Cherry Pie Fruit & Nut Bar,3,29,0.00029,0.190789,102.575
+Coconut Cream Pie,Lemon Fruit & Nut Food Bar,4,26,0.00026,0.171053,128.611
+Coconut Cream Pie,Peanut Butter Cookie,5,26,0.00026,0.171053,113.2799
+Coconut Flavored Sparkling Water,Peach Pear Flavored Sparkling Water,1,24,0.00024,0.206897,31.348
+Coconut Sparkling Water,Grapefruit Sparkling Water,1,40,0.0004,0.3125,62.751
+Coconut Sparkling Water,Lemon Sparkling Water,2,32,0.00032,0.25,77.1605
+Coconut Yoghurt,Lemon Yogurt,1,47,0.00047,0.246073,81.4812
+Coconut Yoghurt,Raspberry Yoghurt,2,34,0.00034,0.17801,58.7493
+Coconut Yoghurt,Strawberry Rhubarb Yoghurt,3,31,0.00031,0.162304,52.8676
+Coconut Yoghurt,Blueberry Yoghurt,4,30,0.0003,0.157068,47.0264
+Coconut Yoghurt,Honey Yoghurt,5,29,0.00029,0.151832,51.9974
+Coconut Yoghurt,Mango Yoghurt,6,27,0.00027,0.141361,124.0011
+Coconut Yoghurt,Peach Yoghurt,7,24,0.00024,0.125654,102.9955
+Coconut Yoghurt,Tart Cherry Yoghurt,8,21,0.00021,0.109948,61.4233
+Coconut Yogurt,Mediterranee Strawberry Yogurt,1,23,0.00023,0.244681,313.6934
+Coffee Chocolate Bar,Chocolate Sea Salt,1,24,0.00024,0.521739,350.1605
+Coke,Diet Coke,1,26,0.00026,0.325,146.3964
+Coke Classic,Fridge Pack Cola,1,65,0.00065,0.189504,31.4791
+Coke Classic,Lemon-Lime Fridge Pack Soda,2,26,0.00026,0.075802,120.3202
+Cold Brew Coffee,New Orleans Iced Coffee,1,20,0.0002,0.071429,34.3407
+Collard Greens,Organic Red Chard Greens,1,25,0.00025,0.069061,17.7534
+Compostable Forks,Plastic Spoons,1,20,0.0002,0.4,555.5556
+Country Cheddar Bowl,Broccoli & Cheddar Bake Meal Bowl,1,30,0.0003,0.291262,123.4162
+Crackers Cheddar Bunnies Snack Packs,Aged White Cheddar Baked Rice & Corn Puffs Gluten Free Lunch Packs,1,34,0.00034,0.081928,20.3295
+Crackers Cheddar Bunnies Snack Packs,Organic Summer Strawberry Bunny Fruit Snacks,2,27,0.00027,0.06506,15.6772
+Crackers Cheddar Bunnies Snack Packs,Organic Bunny Fruit Snacks Berry Patch,3,22,0.00022,0.053012,11.425
+Cran Raspberry Sparkling Water,Sparkling Water Grapefruit,1,87,0.00087,0.255882,10.2929
+Cran Raspberry Sparkling Water,Lime Sparkling Water,2,67,0.00067,0.197059,12.5755
+Cran Raspberry Sparkling Water,Sparkling Lemon Water,3,44,0.00044,0.129412,11.9274
+Cran Raspberry Sparkling Water,Sparkling Water Berry,4,43,0.00043,0.126471,21.9949
+Cran Raspberry Sparkling Water,Peach Pear Flavored Sparkling Water,5,36,0.00036,0.105882,16.0428
+Cran Raspberry Sparkling Water,Orange Sparkling Water,6,34,0.00034,0.1,21.2314
+Cran Raspberry Sparkling Water,Pure Sparkling Water,7,34,0.00034,0.1,10.2987
+Cran-Raspberry Flavored Sparkling Water,Grapefruit Sparkling Water,1,37,0.00037,0.278195,55.8625
+Cran-Raspberry Flavored Sparkling Water,Lemon Sparkling Water,2,22,0.00022,0.165414,51.0536
+Cream Top Blueberry Yogurt,Cream Top Strawberry on the Bottom Yogurt,1,32,0.00032,0.516129,464.9811
+Cream Top Blueberry Yogurt,Cream Top Peach on the Bottom Yogurt,2,20,0.0002,0.322581,481.4636
+Cream Top Peach on the Bottom Yogurt,Cream Top Strawberry on the Bottom Yogurt,1,32,0.00032,0.477612,430.281
+Cream Top Peach on the Bottom Yogurt,Cream Top Blueberry Yogurt,2,20,0.0002,0.298507,481.4636
+Cream Top Strawberry on the Bottom Yogurt,Cream Top Blueberry Yogurt,1,32,0.00032,0.288288,464.9811
+Cream Top Strawberry on the Bottom Yogurt,Cream Top Peach on the Bottom Yogurt,2,32,0.00032,0.288288,430.281
+Cream Top Strawberry on the Bottom Yogurt,Raspberry On The Bottom Cream Top Yogurt,3,21,0.00021,0.189189,497.8663
+Crescent Rolls,Cinnamon Rolls with Icing,1,32,0.00032,0.119403,29.0518
+Crescent Rolls,Flaky Biscuits,2,30,0.0003,0.11194,46.066
+Crunchy Oats 'n Honey Granola Bars,Clementines,1,57,0.00057,0.234568,23.4334
+Crunchy Oats 'n Honey Granola Bars,Soda,2,39,0.00039,0.160494,14.2156
+Crunchy Oats 'n Honey Granola Bars,Trail Mix,3,31,0.00031,0.127572,33.7492
+Crunchy Oats 'n Honey Granola Bars,Sweet & Salty Nut Granola Bars Peanut,4,29,0.00029,0.119342,102.0013
+Crunchy Oats 'n Honey Granola Bars,0% Greek Strained Yogurt,5,26,0.00026,0.106996,28.1568
+Crunchy Oats 'n Honey Granola Bars,Mixed Fruit Fruit Snacks,6,23,0.00023,0.09465,30.1434
+Crunchy Oats 'n Honey Granola Bars,Nutri Grain Bars Multi Pack,7,20,0.0002,0.082305,68.0203
+Crunchy Oats 'n Honey Granola Bars,Original Rice Krispies Treats,8,20,0.0002,0.082305,56.7617
+Crunchy Oats 'n Honey Granola Bars,Pub Mix,9,20,0.0002,0.082305,56.373
+Crunchy Oats 'n Honey Granola Bars,Apples,10,20,0.0002,0.082305,21.4335
+Crunchy Peanut Butter Energy Bar,Chocolate Chip,1,23,0.00023,0.139394,114.2573
+Crunchy Peanut Butter Energy Bar,Chocolate Brownie Energy Bar,2,22,0.00022,0.133333,146.5201
+Crunchy Peanut Butter Energy Bar,Oatmeal Raisin Walnut Energy Bar,3,20,0.0002,0.121212,189.3939
+Crushed Tomatoes,Diced Tomatoes,1,21,0.00021,0.058659,12.5609
+Curate Cherry Lime Sparkling Water,Blackberry Cucumber Sparkling Water,1,40,0.0004,0.138889,36.6461
+Curate Cherry Lime Sparkling Water,Kiwi Sandia Sparkling Water,2,34,0.00034,0.118056,37.2415
+Curate Cherry Lime Sparkling Water,Pineapple Strawberry Sparkling Water,3,29,0.00029,0.100694,127.4613
+Curate Cherry Lime Sparkling Water,Grapefruit Sparkling Water,4,24,0.00024,0.083333,16.7336
+Curate Cherry Lime Sparkling Water,Curate Pomme Baya-Apple Berry Sparkling Water,5,22,0.00022,0.076389,96.6948
+Curate Cherry Lime Sparkling Water,Passionfruit Sparkling Water,6,20,0.0002,0.069444,26.5055
+Curate Melon Pomelo Sparking Water,Blackberry Cucumber Sparkling Water,1,77,0.00077,0.331897,87.5716
+Curate Melon Pomelo Sparking Water,Kiwi Sandia Sparkling Water,2,69,0.00069,0.297414,93.8214
+Curate Melon Pomelo Sparking Water,Peach Pear Flavored Sparkling Water,3,33,0.00033,0.142241,21.5517
+Curate Melon Pomelo Sparking Water,Sparkling Lemon Water,4,26,0.00026,0.112069,10.3289
+Curate Melon Pomelo Sparking Water,Sparkling Water Berry,5,24,0.00024,0.103448,17.991
+Curate Pomme Baya-Apple Berry Sparkling Water,Blackberry Cucumber Sparkling Water,1,23,0.00023,0.291139,76.8177
+Curate Pomme Baya-Apple Berry Sparkling Water,Curate Cherry Lime Sparkling Water,2,22,0.00022,0.278481,96.6948
+Dairy Free Coconut Milk Blueberry Yogurt Alternative,Dairy Free Coconut Milk Raspberry Yogurt Alternative,1,29,0.00029,0.432836,584.9133
+Dairy Free Coconut Milk Raspberry Yogurt Alternative,Dairy Free Coconut Milk Blueberry Yogurt Alternative,1,29,0.00029,0.391892,584.9133
+Dairy Free Mozarella Style Shreds,Dairy-Free Cheddar Style Shreds,1,26,0.00026,0.149425,102.3461
+Dairy-Free Cheddar Style Shreds,Dairy Free Mozarella Style Shreds,1,26,0.00026,0.178082,102.3461
+Dark Red Kidney Beans No Salt Added,No Salt Added Black Beans,1,32,0.00032,0.347826,38.6044
+Deluxe Plain Bagels,Original Whipped Cream Cheese,1,22,0.00022,0.152778,43.7759
+Dha Omega 3 Reduced Fat 2% Milk,Dha Omega 3 Vitamin D Milk,1,20,0.0002,0.063091,24.4541
+Dha Omega 3 Vitamin D Milk,Dha Omega 3 Reduced Fat 2% Milk,1,20,0.0002,0.077519,24.4541
+Diced Tomatoes,Tomato Sauce,1,26,0.00026,0.055675,13.4805
+Diced Tomatoes,Tomato Paste,2,21,0.00021,0.044968,12.9218
+Diced Tomatoes,Crushed Tomatoes,3,21,0.00021,0.044968,12.5609
+Diet,Soda,1,22,0.00022,0.192982,17.0932
+Diet Coke,Coke,1,26,0.00026,0.117117,146.3964
+Diet Dr.Pepper Soda Pack,Fridge Pack Cola,1,20,0.0002,0.150376,24.9794
+Dried Mangos,0% Greek Strained Yogurt,1,27,0.00027,0.226891,59.7081
+Dried Mangos,Clementines,2,27,0.00027,0.226891,22.6664
+Dried Mangos,Soda,3,25,0.00025,0.210084,18.608
+Dried Mangos,Extra Fancy Unsalted Mixed Nuts,4,22,0.00022,0.184874,55.8532
+Dried Mangos,Trail Mix,5,22,0.00022,0.184874,48.9085
+Drinking Water,Soda,1,32,0.00032,0.186047,16.4789
+Dry Roasted Almonds,Trail Mix,1,23,0.00023,0.234694,62.0883
+Dry Roasted Almonds,Clementines,2,21,0.00021,0.214286,21.4072
+Dry Roasted Almonds,Soda,3,20,0.0002,0.204082,18.0763
+Energy Drink,Soda,1,30,0.0003,0.149254,13.22
+English Muffins,Clementines,1,20,0.0002,0.149254,14.9105
+English Muffins,Soda,2,20,0.0002,0.149254,13.22
+Enlightened Organic Raw Kombucha,Organic Raw Kombucha Gingerade,1,61,0.00061,0.267544,38.9438
+Enlightened Organic Raw Kombucha,Trilogy Kombucha Drink,2,29,0.00029,0.127193,21.6315
+Enlightened Organic Raw Kombucha,Organic Raw Multigreen Kobmbucha,3,26,0.00026,0.114035,58.781
+Enlightened Organic Raw Kombucha,"Kombucha, Organic Raw, Citrus",4,22,0.00022,0.096491,70.4316
+Enlightened Organic Raw Kombucha,Synergy Organic Kombucha Gingerberry,5,21,0.00021,0.092105,28.2531
+Everything Bagels,Whipped Cream Cheese,1,28,0.00028,0.130233,12.9973
+Extra Fancy Unsalted Mixed Nuts,Clementines,1,71,0.00071,0.214502,21.4287
+Extra Fancy Unsalted Mixed Nuts,Soda,2,63,0.00063,0.190332,16.8585
+Extra Fancy Unsalted Mixed Nuts,Trail Mix,3,47,0.00047,0.141994,37.5645
+Extra Fancy Unsalted Mixed Nuts,0% Greek Strained Yogurt,4,42,0.00042,0.126888,33.3916
+Extra Fancy Unsalted Mixed Nuts,Milk Chocolate Almonds,5,34,0.00034,0.102719,60.7805
+Extra Fancy Unsalted Mixed Nuts,Zero Calorie Cola,6,32,0.00032,0.096677,37.1834
+Extra Fancy Unsalted Mixed Nuts,Apples,7,27,0.00027,0.081571,21.2424
+Extra Fancy Unsalted Mixed Nuts,Sparkling Mineral Water,8,25,0.00025,0.075529,13.6333
+Extra Fancy Unsalted Mixed Nuts,Dried Mangos,9,22,0.00022,0.066465,55.8532
+Extra Fancy Unsalted Mixed Nuts,Organic Simply Naked Pita Chips,10,21,0.00021,0.063444,24.0319
+Extra Fancy Unsalted Mixed Nuts,Mozzarella String Cheese,11,21,0.00021,0.063444,19.3427
+Extra Fancy Unsalted Mixed Nuts,Pub Mix,12,20,0.0002,0.060423,41.3856
+Ezekiel 4:9 Bread Organic Sprouted Whole Grain,Ezekiel 4:9 Sprouted Grain Tortillas,1,23,0.00023,0.039182,20.6223
+Ezekiel 4:9 Sprouted Grain Tortillas,Ezekiel 4:9 Bread Organic Sprouted Whole Grain,1,23,0.00023,0.121053,20.6223
+Fat Free Blueberry Yogurt,Total 0% Raspberry Yogurt,1,93,0.00093,0.375,90.799
+Fat Free Blueberry Yogurt,Fat Free Strawberry Yogurt,2,71,0.00071,0.28629,86.232
+Fat Free Blueberry Yogurt,Total 0% with Honey Nonfat Greek Strained Yogurt,3,54,0.00054,0.217742,54.1647
+Fat Free Blueberry Yogurt,Total 2% Greek Strained Yogurt with Cherry 5.3 oz,4,47,0.00047,0.189516,32.6752
+Fat Free Blueberry Yogurt,Total 2% with Strawberry Lowfat Greek Strained Yogurt,5,36,0.00036,0.145161,15.2801
+Fat Free Blueberry Yogurt,Cherry Pomegranate Greek Yogurt,6,35,0.00035,0.141129,64.1496
+Fat Free Blueberry Yogurt,Total 2% All Natural Greek Strained Yogurt with Honey,7,34,0.00034,0.137097,17.7817
+Fat Free Blueberry Yogurt,Total 0% Nonfat Greek Yogurt,8,32,0.00032,0.129032,14.8998
+Fat Free Blueberry Yogurt,Total 2% Lowfat Greek Strained Yogurt with Peach,9,31,0.00031,0.125,19.7161
+Fat Free Blueberry Yogurt,Total 0% Peach Yogurt,10,29,0.00029,0.116935,92.0752
+Fat Free Blueberry Yogurt,Total 2% Lowfat Greek Strained Yogurt With Blueberry,11,21,0.00021,0.084677,13.1283
+Fat Free Skim Milk,Packaged Grape Tomatoes,1,24,0.00024,0.088561,19.2943
+Fat Free Strawberry Yogurt,Total 0% Raspberry Yogurt,1,102,0.00102,0.307229,74.3896
+Fat Free Strawberry Yogurt,Fat Free Blueberry Yogurt,2,71,0.00071,0.213855,86.232
+Fat Free Strawberry Yogurt,Total 0% with Honey Nonfat Greek Strained Yogurt,3,70,0.0007,0.210843,52.4486
+Fat Free Strawberry Yogurt,Total 2% Greek Strained Yogurt with Cherry 5.3 oz,4,54,0.00054,0.162651,28.0432
+Fat Free Strawberry Yogurt,Cherry Pomegranate Greek Yogurt,5,52,0.00052,0.156627,71.1939
+Fat Free Strawberry Yogurt,Total 0% Peach Yogurt,6,50,0.0005,0.150602,118.5846
+Fat Free Strawberry Yogurt,Total 2% Lowfat Greek Strained Yogurt With Blueberry,7,48,0.00048,0.144578,22.4152
+Fat Free Strawberry Yogurt,Total 2% Lowfat Greek Strained Yogurt with Peach,8,44,0.00044,0.13253,20.9038
+Fat Free Strawberry Yogurt,Total 2% All Natural Greek Strained Yogurt with Honey,9,40,0.0004,0.120482,15.6267
+Fat Free Strawberry Yogurt,Total 0% Nonfat Greek Yogurt,10,36,0.00036,0.108434,12.5212
+Fat Free Strawberry Yogurt,Total 2% with Strawberry Lowfat Greek Strained Yogurt,11,33,0.00033,0.099398,10.4629
+Fat Free Strawberry Yogurt,Total 0% Blueberry Acai Greek Yogurt,12,28,0.00028,0.084337,47.1158
+Fat Free Strawberry Yogurt,Blackberry Yogurt,13,22,0.00022,0.066265,58.6416
+"Fiber & Protein Organic Pears, Raspberries, Butternut Squash & Carrots Snack",Organic Fiber & Protein Pear Blueberry & Spinach Baby Food,1,34,0.00034,0.472222,497.076
+"Fiber & Protein Organic Pears, Raspberries, Butternut Squash & Carrots Snack",Pear Kiwi & Kale Baby Food,2,22,0.00022,0.305556,462.963
+Fire Grilled Steak Bowl,Teriyaki Chicken Bowl,1,23,0.00023,0.223301,265.8345
+Flaky Biscuits,Crescent Rolls,1,30,0.0003,0.123457,46.066
+Flaky Biscuits,Cinnamon Rolls with Icing,2,29,0.00029,0.119342,29.0369
+Flip™ Low-Fat Key Lime Crumble Greek Yogurt,Nutty for 'Nana Low-Fat Greek Yogurt,1,20,0.0002,0.183486,295.9455
+Four Cheese Thin Crust Pizza,Thin Crust Pepperoni Pizza,1,26,0.00026,0.124402,36.2688
+French Onion Dip,Original Potato Chips,1,22,0.00022,0.198198,151.2963
+French Vanilla Creamer,Hazelnut Bromstad Design Liquid Coffee Creamer,1,25,0.00025,0.09058,68.105
+Fresh Asparagus,Hass Avocados,1,51,0.00051,0.246377,14.833
+Fresh Asparagus,Rainbow Bell Peppers,2,38,0.00038,0.183575,46.2405
+Fresh Asparagus,Seedless Cucumbers,3,35,0.00035,0.169082,37.4905
+Fresh Asparagus,Packaged Grape Tomatoes,4,34,0.00034,0.164251,35.7846
+Fresh Asparagus,Baby Cucumbers,5,33,0.00033,0.15942,32.6681
+Fresh Asparagus,Broccoli Florettes,6,32,0.00032,0.154589,66.0638
+Fresh Asparagus,Sweet Kale Salad Mix,7,24,0.00024,0.115942,30.1148
+Fresh Asparagus,Brussels Sprouts,8,24,0.00024,0.115942,15.5418
+Fresh Asparagus,Sinfully Sweet Campari Tomatoes,9,23,0.00023,0.111111,22.2668
+Fresh Asparagus,Blackberries,10,20,0.0002,0.096618,13.942
+Fresh CA Grown Eggs,Whole Milk,1,54,0.00054,0.149584,13.5862
+Fresh CA Grown Eggs,2% Reduced Fat Milk,2,50,0.0005,0.138504,11.2697
+Fresh CA Grown Eggs,Boneless Skinless Chicken Breast,3,27,0.00027,0.074792,10.8868
+Fresh CA Grown Eggs,Celery,4,23,0.00023,0.063712,26.5466
+Fresh CA Grown Eggs,White Onion,5,21,0.00021,0.058172,11.2518
+Fresh Cut Golden Sweet Whole Kernel Corn,Black Beans,1,32,0.00032,0.16,35.0877
+Fresh Mozzarella Ball,Organic Basil,1,31,0.00031,0.091445,10.8092
+Fresh Spinach,Small Hass Avocado,1,21,0.00021,0.25,15.1607
+Fridge Pack Cola,Coke Classic,1,65,0.00065,0.107973,31.4791
+Fridge Pack Cola,Diet Dr.Pepper Soda Pack,2,20,0.0002,0.033223,24.9794
+Frozen Broccoli Florets,Green Peas,1,25,0.00025,0.046992,12.0803
+Frozen Broccoli Florets,Petite Brussels Sprouts,2,24,0.00024,0.045113,30.0752
+Frozen Broccoli Florets,Organic Cut Green Beans,3,20,0.0002,0.037594,15.9297
+Frozen Organic Wild Blueberries,Organic Whole Strawberries,1,229,0.00229,0.23706,21.7088
+Frozen Organic Wild Blueberries,Organic Frozen Mango Chunks,2,67,0.00067,0.069358,19.5375
+Frozen Organic Wild Blueberries,Organic Sliced Peaches,3,64,0.00064,0.066253,19.0381
+Frozen Organic Wild Blueberries,Organic Dark Sweet Cherries,4,37,0.00037,0.038302,15.57
+Frozen Organic Wild Blueberries,Organic Berry Blend,5,32,0.00032,0.033126,16.2384
+Frozen Peaches,Mango Chunks,1,35,0.00035,0.19337,33.8652
+Frozen Peaches,Pineapple Chunks,2,33,0.00033,0.18232,23.8016
+Frozen Peaches,Organic Whole Strawberries,3,29,0.00029,0.160221,14.6723
+Fruit & Nut Bar Blueberry Vanilla & Cashew,Plus Cranberry Almond + Antioxidants with Macadamia Nuts Bar,1,21,0.00021,0.333333,370.3704
+Fruit Punch Sports Drink,Lemon Lime Thirst Quencher,1,22,0.00022,0.122222,128.655
+Fuji Apples,Clementines,1,51,0.00051,0.281768,28.1486
+Fuji Apples,Hass Avocados,2,33,0.00033,0.18232,10.9765
+Fully Husked & Trimmed Super Sweet Corn,Baby Cucumbers,1,26,0.00026,0.208,42.623
+Fully Husked & Trimmed Super Sweet Corn,Hass Avocados,2,23,0.00023,0.184,11.0777
+Fusilli No. 34,Penne Rigate #41 Pasta,1,20,0.0002,0.089686,42.1061
+Garlic,Shallot,1,82,0.00082,0.06839,11.2299
+Garlic Couscous,Rosemary & Olive Oil Quinoa Blend,1,23,0.00023,0.107981,99.9826
+Garlic Couscous,Parmesan Couscous Mix,2,20,0.0002,0.093897,78.2473
+Garlic Couscous,Original Rice Pilaf Mix,3,20,0.0002,0.093897,31.6151
+Garlic Powder,Onion Powder,1,30,0.0003,0.142857,128.7001
+Globe Eggplant,Organic Yellow Squash,1,26,0.00026,0.047882,12.7008
+Gluten Free Dark Chocolate Chunk Chewy with a Crunch Granola Bars,Oats & Honey Gluten Free Granola,1,64,0.00064,0.184438,66.3446
+Gluten Free Dark Chocolate Chunk Chewy with a Crunch Granola Bars,Gluten Free Peanut Butter Dark Chocolate Chewy With a Crunch Granola Bars,2,53,0.00053,0.152738,71.7079
+Gluten Free Dark Chocolate Chunk Chewy with a Crunch Granola Bars,Maple Pumpkin Seeds with Sea Salt Chewy with a Crunch Granola Bars,3,29,0.00029,0.083573,74.6192
+Gluten Free Peanut Butter Dark Chocolate Chewy With a Crunch Granola Bars,Gluten Free Dark Chocolate Chunk Chewy with a Crunch Granola Bars,1,53,0.00053,0.248826,71.7079
+Gluten Free Peanut Butter Dark Chocolate Chewy With a Crunch Granola Bars,Oats & Honey Gluten Free Granola,2,37,0.00037,0.173709,62.4852
+Gluten Free SpongeBob Spinach Littles,Kids Sensible Foods Broccoli Littles,1,39,0.00039,0.168831,91.7561
+Gold Potato,Organic Celery Hearts,1,20,0.0002,0.079051,10.2134
+Golden Pineapple,Raspberries,1,32,0.00032,0.203822,10.6268
+Golden Pineapple,Baby Cucumbers,2,21,0.00021,0.133758,27.4094
+Goo Berry Pie Probugs Kefir,Organic Strawana Probugs Kefir,1,43,0.00043,0.223958,114.2645
+Goo Berry Pie Probugs Kefir,"Kefir Cultured Milk Smoothie, Whole Milk, Sublime Slime Lime",2,20,0.0002,0.104167,157.8283
+Goo Berry Pie Probugs Kefir,ProBugs Whole Milk Kefir Orange Creamy Crawler,3,20,0.0002,0.104167,130.2083
+Goodness Grapeness Organic Juice Drink,Organic Super Fruit Punch Juice Drink,1,26,0.00026,0.164557,85.2627
+Gourmet Tomato Medley,Baby Cucumbers,1,30,0.0003,0.123457,25.2985
+Gourmet Tomato Medley,Organic Spring Mix,2,27,0.00027,0.111111,10.7666
+Gourmet Tomato Medley,Sweet Kale Salad Mix,3,20,0.0002,0.082305,21.3778
+Grade A Large Brown Eggs,Organic 2% Reduced Fat Milk,1,32,0.00032,0.148148,21.2857
+Grade A Large Brown Eggs,Organic Mexican Blend Finely Shredded Cheese,2,20,0.0002,0.092593,15.1543
+Grain Free Chicken Formula Cat Food,Grain Free Turkey & Salmon Formula Cat Food,1,25,0.00025,0.409836,871.9916
+Grain Free Turkey & Salmon Formula Cat Food,Grain Free Chicken Formula Cat Food,1,25,0.00025,0.531915,871.9916
+Grapefruit Sparkling Water,Lemon Sparkling Water,1,108,0.00108,0.216867,66.9344
+Grapefruit Sparkling Water,Coconut Sparkling Water,2,40,0.0004,0.080321,62.751
+Grapefruit Sparkling Water,Peach-Pear Sparkling Water,3,39,0.00039,0.078313,80.7353
+Grapefruit Sparkling Water,Passionfruit Sparkling Water,4,39,0.00039,0.078313,29.8906
+Grapefruit Sparkling Water,Cran-Raspberry Flavored Sparkling Water,5,37,0.00037,0.074297,55.8625
+Grapefruit Sparkling Water,Orange Sparkling Water,6,32,0.00032,0.064257,13.6427
+Grapefruit Sparkling Water,Natural Pure Sparkling Water,7,26,0.00026,0.052209,45.399
+Grapefruit Sparkling Water,Kiwi Sandia Sparkling Water,8,26,0.00026,0.052209,16.4697
+Grapefruit Sparkling Water,Natural Lemon Flavored Sparkling Water,9,24,0.00024,0.048193,92.6784
+Grapefruit Sparkling Water,Curate Cherry Lime Sparkling Water,10,24,0.00024,0.048193,16.7336
+Grapefruit Sparkling Water,Blackberry Cucumber Sparkling Water,11,21,0.00021,0.042169,11.1263
+Greek Whole Milk Blended Blueberry Yogurt,Organic Greek Whole Milk Blended Strawberry Yogurt,1,48,0.00048,0.48,375.0
+Greek Whole Milk Blended Blueberry Yogurt,Organic Blended Raspberry Whole Milk Greek Yogurt,2,45,0.00045,0.45,500.0
+Greek Whole Milk Blended Blueberry Yogurt,Whole Milk Greek Blended Vanilla Bean Yogurt,3,28,0.00028,0.28,164.7059
+Green Peas,Frozen Broccoli Florets,1,25,0.00025,0.064267,12.0803
+Green Seedless Grapes,Clementines,1,47,0.00047,0.1175,11.7383
+Green Seedless Grapes,Packaged Grape Tomatoes,2,30,0.0003,0.075,16.3399
+Green Seedless Grapes,Baby Cucumbers,3,27,0.00027,0.0675,13.832
+Green Tea With Ginseng and Honey,Roasted Turkey Breast,1,20,0.0002,0.055402,10.2406
+Half And Half Cream,Clementines,1,33,0.00033,0.164179,16.4015
+Half And Half Cream,Apples,2,23,0.00023,0.114428,29.7989
+"Happy Baby Spinach, Mango, and Pear Baby Food",Organic Stage 2 Broccoli Pears & Peas Baby Food,1,30,0.0003,0.201342,228.798
+"Happy Baby Spinach, Mango, and Pear Baby Food",Organic Baby Food Banana Beet & Blueberry,2,24,0.00024,0.161074,236.8733
+"Happy Baby Spinach, Mango, and Pear Baby Food",Baby Food Stage 2 Blueberry Pear & Purple Carrot,3,22,0.00022,0.147651,47.7835
+"Happy Baby Spinach, Mango, and Pear Baby Food",Spinach Peas & Pear Stage 2 Baby Food,4,21,0.00021,0.14094,57.0606
+Harvest Peach Yogurt,Original Strawberry Low Fat Yogurt,1,43,0.00043,0.443299,275.341
+Hass Avocado Bag,Roma Tomato,1,22,0.00022,0.139241,10.2458
+Hass Avocado Variety,Clementines,1,20,0.0002,0.138889,13.875
+Hass Avocados,Packaged Grape Tomatoes,1,116,0.00116,0.069837,15.2151
+Hass Avocados,Baby Cucumbers,2,111,0.00111,0.066827,13.6941
+Hass Avocados,Seedless Cucumbers,3,85,0.00085,0.051174,11.3468
+Hass Avocados,Rainbow Bell Peppers,4,74,0.00074,0.044551,11.222
+Hass Avocados,Fresh Asparagus,5,51,0.00051,0.030704,14.833
+Hass Avocados,Organic Fuji Apples,6,38,0.00038,0.022878,12.2341
+Hass Avocados,Fuji Apples,7,33,0.00033,0.019868,10.9765
+Hass Avocados,Organic Crimini Mushrooms,8,32,0.00032,0.019266,14.0624
+Hass Avocados,Leaf Spinach,9,27,0.00027,0.016255,11.6109
+Hass Avocados,Key Limes,10,25,0.00025,0.015051,15.0512
+Hass Avocados,Bunny-Luv Organic Carrots,11,23,0.00023,0.013847,12.0409
+Hass Avocados,Fully Husked & Trimmed Super Sweet Corn,12,23,0.00023,0.013847,11.0777
+Hass Avocados,Beefsteak Tomatoes,13,22,0.00022,0.013245,16.1525
+Hass Avocados,Chicken Apple Sausage,14,21,0.00021,0.012643,11.5991
+Hass Avocados,Bag of Jumbo Yellow Onions,15,21,0.00021,0.012643,11.3901
+Hass Avocados,Organic Multigrain Bread,16,20,0.0002,0.012041,11.4676
+Hass Avocados,Shredded Mexican Blend Cheese,17,20,0.0002,0.012041,10.2914
+Hazelnut Bromstad Design Liquid Coffee Creamer,French Vanilla Creamer,1,25,0.00025,0.18797,68.105
+Heavy Cream,Unsalted Butter,1,23,0.00023,0.134503,11.5255
+Hibiscus Organic Raw Kombucha,Organic Raw Kombucha Gingerade,1,20,0.0002,0.408163,59.4124
+Honey Yoghurt,Blueberry Yoghurt,1,53,0.00053,0.181507,54.3434
+Honey Yoghurt,Raspberry Yoghurt,2,46,0.00046,0.157534,51.9915
+Honey Yoghurt,Strawberry Rhubarb Yoghurt,3,45,0.00045,0.15411,50.1986
+Honey Yoghurt,Lemon Yogurt,4,41,0.00041,0.140411,46.4937
+Honey Yoghurt,Coconut Yoghurt,5,29,0.00029,0.099315,51.9974
+Honey Yoghurt,Mango Yoghurt,6,24,0.00024,0.082192,72.0981
+Honey Yoghurt,Peach Yoghurt,7,22,0.00022,0.075342,61.7561
+Honeydew Chunks,Watermelon Chunks,1,26,0.00026,0.181818,22.0386
+Honeydew Melon,Cantaloupe,1,31,0.00031,0.123016,16.1227
+Hot Dog Buns,Beef Franks,1,38,0.00038,0.184466,83.8482
+Iced Oatmeal Cookie Kid Z Bar,Kids Organic Chocolate Chip ZBars,1,32,0.00032,0.162437,46.5434
+Icelandic Style Fat Free Plain Yogurt,Vanilla Skyr Nonfat Yogurt,1,47,0.00047,0.17029,27.0301
+Icelandic Style Fat Free Plain Yogurt,Icelandic Style Skyr Blueberry Non-fat Yogurt,2,46,0.00046,0.166667,25.641
+Icelandic Style Fat Free Plain Yogurt,Non Fat Raspberry Yogurt,3,36,0.00036,0.130435,23.8455
+Icelandic Style Fat Free Plain Yogurt,"Yogurt, Strained Low-Fat, Coconut",4,29,0.00029,0.105072,25.3798
+Icelandic Style Fat Free Plain Yogurt,Nonfat Icelandic Style Strawberry Yogurt,5,27,0.00027,0.097826,27.1739
+Icelandic Style Fat Free Plain Yogurt,Non Fat Acai & Mixed Berries Yogurt,6,21,0.00021,0.076087,27.1739
+Icelandic Style Skyr Blueberry Non-fat Yogurt,Vanilla Skyr Nonfat Yogurt,1,243,0.00243,0.373846,59.3407
+Icelandic Style Skyr Blueberry Non-fat Yogurt,Non Fat Raspberry Yogurt,2,237,0.00237,0.364615,66.6573
+Icelandic Style Skyr Blueberry Non-fat Yogurt,Nonfat Icelandic Style Strawberry Yogurt,3,156,0.00156,0.24,66.6667
+Icelandic Style Skyr Blueberry Non-fat Yogurt,Non Fat Acai & Mixed Berries Yogurt,4,122,0.00122,0.187692,67.033
+Icelandic Style Skyr Blueberry Non-fat Yogurt,"Yogurt, Strained Low-Fat, Coconut",5,107,0.00107,0.164615,39.7622
+Icelandic Style Skyr Blueberry Non-fat Yogurt,Icelandic Style Fat Free Plain Yogurt,6,46,0.00046,0.070769,25.641
+Icelandic Style Skyr Blueberry Non-fat Yogurt,Mixed Berries Whole Milk Icelandic Style Skyr Yogurt,7,42,0.00042,0.064615,24.0206
+Icelandic Style Skyr Blueberry Non-fat Yogurt,Strawberry Rhubarb Yogurt,8,29,0.00029,0.044615,18.5897
+Icelandic Style Skyr Blueberry Non-fat Yogurt,Strained Non Fat Orange & Ginger Yogurt,9,28,0.00028,0.043077,51.8999
+Icelandic Style Skyr Blueberry Non-fat Yogurt,Vanilla Skyr Style Yogurt,10,25,0.00025,0.038462,12.9066
+India Pale Ale,Beer,1,32,0.00032,0.273504,158.095
+Jalapeno Peppers,Poblano Pepper,1,42,0.00042,0.031273,15.8748
+Jalapeno Peppers,Tomatillo,2,22,0.00022,0.016381,17.0638
+Jalapeno Potato Chips,Sea Salt & Vinegar Potato Chips,1,30,0.0003,0.153846,33.8123
+"Juice Beverage, Cold Pressed, Kale Apple Ginger Romaine Spinach Cucumber Celery Parsley Lemon",Beet Apple Carrot Lemon Ginger Organic Cold Pressed Juice Beverage,1,43,0.00043,0.166023,121.1848
+"Juice Beverage, Cold Pressed, Kale Apple Ginger Romaine Spinach Cucumber Celery Parsley Lemon",Lemon Cayenne Agave Cold Pressed Juice Beverage,2,25,0.00025,0.096525,98.495
+"Juice Beverage, Cold Pressed, Kale Apple Ginger Romaine Spinach Cucumber Celery Parsley Lemon",Pineapple Apple Mint Organic Cold Pressed Juicd,3,22,0.00022,0.084942,88.4813
+"Kefir Cultured Milk Smoothie, Whole Milk, Sublime Slime Lime",Goo Berry Pie Probugs Kefir,1,20,0.0002,0.30303,157.8283
+"Kefir Cultured Milk Smoothie, Whole Milk, Sublime Slime Lime",Organic Strawana Probugs Kefir,2,20,0.0002,0.30303,154.6073
+Key Limes,Hass Avocados,1,25,0.00025,0.25,15.0512
+Kids Organic Chocolate Chip ZBars,Iced Oatmeal Cookie Kid Z Bar,1,32,0.00032,0.091691,46.5434
+Kids Organic Chocolate Chip ZBars,ZBar Organic Chocolate Brownie Energy Snack,2,29,0.00029,0.083095,32.5861
+Kids Sensible Foods Broccoli Littles,Gluten Free SpongeBob Spinach Littles,1,39,0.00039,0.211957,91.7561
+Kiwi Sandia Sparkling Water,Blackberry Cucumber Sparkling Water,1,103,0.00103,0.324921,85.7312
+Kiwi Sandia Sparkling Water,Curate Melon Pomelo Sparking Water,2,69,0.00069,0.217666,93.8214
+Kiwi Sandia Sparkling Water,Sparkling Lemon Water,3,37,0.00037,0.116719,10.7575
+Kiwi Sandia Sparkling Water,Peach Pear Flavored Sparkling Water,4,35,0.00035,0.11041,16.7288
+Kiwi Sandia Sparkling Water,Curate Cherry Lime Sparkling Water,5,34,0.00034,0.107256,37.2415
+Kiwi Sandia Sparkling Water,Passionfruit Sparkling Water,6,31,0.00031,0.097792,37.3251
+Kiwi Sandia Sparkling Water,Grapefruit Sparkling Water,7,26,0.00026,0.082019,16.4697
+Kiwi Sandia Sparkling Water,Pineapple Strawberry Sparkling Water,8,22,0.00022,0.069401,87.8489
+"Kombucha, Organic Raw, Citrus",Organic Raw Kombucha Gingerade,1,56,0.00056,0.408759,59.4991
+"Kombucha, Organic Raw, Citrus",Trilogy Kombucha Drink,2,31,0.00031,0.226277,38.4825
+"Kombucha, Organic Raw, Citrus",Enlightened Organic Raw Kombucha,3,22,0.00022,0.160584,70.4316
+Large Grade AA Organic Eggs,Small Hass Avocado,1,30,0.0003,0.222222,13.4762
+Large Yellow Flesh Nectarine,Black Plum,1,42,0.00042,0.082677,26.0811
+Large Yellow Flesh Nectarine,Bing Cherries,2,31,0.00031,0.061024,12.8471
+Large Yellow Flesh Nectarine,Red Plums,3,25,0.00025,0.049213,17.2676
+Large Yellow Flesh Nectarine,White Peach,4,24,0.00024,0.047244,19.3623
+Leaf Spinach,Hass Avocados,1,27,0.00027,0.192857,11.6109
+Lemon Cake Ice Cream,Birthday Cake Light Ice Cream,1,26,0.00026,0.262626,156.3252
+Lemon Cake Ice Cream,Vanilla Bean Light Ice Cream,2,21,0.00021,0.212121,163.1702
+Lemon Cayenne Agave Cold Pressed Juice Beverage,Pineapple Apple Mint Organic Cold Pressed Juicd,1,26,0.00026,0.265306,276.3605
+Lemon Cayenne Agave Cold Pressed Juice Beverage,"Juice Beverage, Cold Pressed, Kale Apple Ginger Romaine Spinach Cucumber Celery Parsley Lemon",2,25,0.00025,0.255102,98.495
+Lemon Cayenne Agave Cold Pressed Juice Beverage,Beet Apple Carrot Lemon Ginger Organic Cold Pressed Juice Beverage,3,23,0.00023,0.234694,171.3094
+Lemon Cayenne Agave Cold Pressed Juice Beverage,Lime Ginger Lemon Agave,4,20,0.0002,0.204082,304.5995
+Lemon Fruit & Nut Food Bar,Blueberry Muffin Bar,1,40,0.0004,0.300752,153.4448
+Lemon Fruit & Nut Food Bar,Apple Pie Fruit & Nut Food Bar,2,39,0.00039,0.293233,110.238
+Lemon Fruit & Nut Food Bar,Cherry Pie Fruit & Nut Bar,3,37,0.00037,0.278195,149.5675
+Lemon Fruit & Nut Food Bar,Coconut Cream Pie,4,26,0.00026,0.195489,128.611
+Lemon Fruit & Nut Food Bar,Banana Bread Fruit & Nut Bar,5,22,0.00022,0.165414,266.796
+Lemon Fruit & Nut Food Bar,Peanut Butter Chocolate Chip Fruit & Nut Food Bar,6,20,0.0002,0.150376,64.2632
+Lemon Grass,Organic Ginger Root,1,26,0.00026,0.270833,15.8012
+Lemon Lime Thirst Quencher,Fruit Punch Sports Drink,1,22,0.00022,0.231579,128.655
+Lemon Sparkling Water,Grapefruit Sparkling Water,1,108,0.00108,0.333333,66.9344
+Lemon Sparkling Water,Coconut Sparkling Water,2,32,0.00032,0.098765,77.1605
+Lemon Sparkling Water,Natural Lemon Flavored Sparkling Water,3,29,0.00029,0.089506,172.1273
+Lemon Sparkling Water,Passionfruit Sparkling Water,4,28,0.00028,0.08642,32.9846
+Lemon Sparkling Water,Orange Sparkling Water,5,26,0.00026,0.080247,17.0376
+Lemon Sparkling Water,Natural Pure Sparkling Water,6,23,0.00023,0.070988,61.7284
+Lemon Sparkling Water,Cran-Raspberry Flavored Sparkling Water,7,22,0.00022,0.067901,51.0536
+Lemon Yogurt,Blueberry Yoghurt,1,60,0.0006,0.198675,59.4837
+Lemon Yogurt,Raspberry Yoghurt,2,59,0.00059,0.195364,64.4766
+Lemon Yogurt,Strawberry Rhubarb Yoghurt,3,55,0.00055,0.182119,59.3222
+Lemon Yogurt,Coconut Yoghurt,4,47,0.00047,0.155629,81.4812
+Lemon Yogurt,Honey Yoghurt,5,41,0.00041,0.135762,46.4937
+Lemon Yogurt,Tart Cherry Yoghurt,6,38,0.00038,0.125828,70.2949
+Lemon Yogurt,Peach Yoghurt,7,31,0.00031,0.102649,84.1385
+Lemon Yogurt,Mango Yoghurt,8,27,0.00027,0.089404,78.4245
+Lemon-Lime Fridge Pack Soda,Coke Classic,1,26,0.00026,0.412698,120.3202
+Lemonade,Raspberry Lemonade,1,24,0.00024,0.036254,22.5179
+Light Brown Sugar,Organic Unbleached All-Purpose Flour,1,26,0.00026,0.057778,19.5857
+Light Brown Sugar,Cane Sugar,2,20,0.0002,0.044444,16.28
+Lime Ginger Lemon Agave,Lemon Cayenne Agave Cold Pressed Juice Beverage,1,20,0.0002,0.298507,304.5995
+Lime Slim Can,Slim Can Pink Grapefruit Natural Mineral Water,1,22,0.00022,0.261905,145.5026
+Lime Sparkling Water,Sparkling Water Grapefruit,1,451,0.00451,0.287811,11.5773
+Lime Sparkling Water,Sparkling Lemon Water,2,312,0.00312,0.199107,18.3508
+Lime Sparkling Water,Peach Pear Flavored Sparkling Water,3,147,0.00147,0.09381,14.2136
+Lime Sparkling Water,Sparkling Water Berry,4,144,0.00144,0.091895,15.9818
+Lime Sparkling Water,Orange Sparkling Water,5,78,0.00078,0.049777,10.5683
+Lime Sparkling Water,Cran Raspberry Sparkling Water,6,67,0.00067,0.042757,12.5755
+Lime Sparkling Water,All Natural Apricot Sparkling Water,7,36,0.00036,0.022974,11.3172
+Low Fat Strawberry Yogurt Tubes,Yogurt Tubes Blueberry,1,26,0.00026,0.136842,160.9907
+Low Fat Vanilla Yogurt,Organic Reduced Fat Milk,1,33,0.00033,0.123596,10.5909
+Low-Fat Mango on the Bottom Greek Yogurt,Peach on the Bottom Nonfat Greek Yogurt,1,43,0.00043,0.352459,124.5438
+Low-Fat Mango on the Bottom Greek Yogurt,Raspberry on the Bottom Nonfat Greek Yogurt,2,34,0.00034,0.278689,168.9021
+Low-Fat Mango on the Bottom Greek Yogurt,Low-Fat Strawberry Banana on the Bottom Greek Yogurt,3,32,0.00032,0.262295,188.7015
+Low-Fat Mango on the Bottom Greek Yogurt,Pineapple on the Bottom Greek Yogurt,4,29,0.00029,0.237705,224.2499
+Low-Fat Mango on the Bottom Greek Yogurt,Strawberry on the Bottom Nonfat Greek Yogurt,5,29,0.00029,0.237705,98.6327
+Low-Fat Mango on the Bottom Greek Yogurt,Blueberry on the Bottom Nonfat Greek Yogurt,6,27,0.00027,0.221311,107.9568
+Low-Fat Mango on the Bottom Greek Yogurt,Non Fat Black Cherry on the Bottom Greek Yogurt,7,26,0.00026,0.213115,159.0409
+Low-Fat Strawberry Banana on the Bottom Greek Yogurt,Peach on the Bottom Nonfat Greek Yogurt,1,35,0.00035,0.251799,88.9748
+Low-Fat Strawberry Banana on the Bottom Greek Yogurt,Low-Fat Mango on the Bottom Greek Yogurt,2,32,0.00032,0.230216,188.7015
+Low-Fat Strawberry Banana on the Bottom Greek Yogurt,Raspberry on the Bottom Nonfat Greek Yogurt,3,31,0.00031,0.223022,135.1646
+Low-Fat Strawberry Banana on the Bottom Greek Yogurt,Blueberry on the Bottom Nonfat Greek Yogurt,4,31,0.00031,0.223022,108.791
+Low-Fat Strawberry Banana on the Bottom Greek Yogurt,Strawberry on the Bottom Nonfat Greek Yogurt,5,29,0.00029,0.208633,86.5697
+Low-Fat Strawberry Banana on the Bottom Greek Yogurt,Pineapple on the Bottom Greek Yogurt,6,20,0.0002,0.143885,135.7405
+Lowfat Blueberry Yogurt,"Yogurt, Lowfat, Strawberry",1,49,0.00049,0.362963,131.5083
+Lowfat Blueberry Yogurt,Organic Raspberry Lowfat Yogurt,2,41,0.00041,0.303704,186.3213
+Lowfat Blueberry Yogurt,Organic Peach Lowfat Yogurt,3,38,0.00038,0.281481,208.5048
+Lowfat Key Lime Yogurt,Organic Lemon Lowfat Yogurt,1,29,0.00029,0.245763,189.0482
+Lowfat Key Lime Yogurt,"Yogurt, Lowfat, Strawberry",2,29,0.00029,0.245763,89.0445
+Lowfat Vanilla Yogurt,"Yogurt, Lowfat, Strawberry",1,36,0.00036,0.140078,50.7528
+Lowfat Vanilla Yogurt,Organic Peach Lowfat Yogurt,2,27,0.00027,0.105058,77.821
+Lowfat Vanilla Yogurt,Organic Lowfat Yogurt Banana Vanilla,3,23,0.00023,0.089494,58.4929
+Macaroni & Cheese,Pesto Tortellini  Bowls,1,34,0.00034,0.055556,19.1571
+Macaroni & Cheese,Broccoli & Cheddar Bake Meal Bowl,2,24,0.00024,0.039216,16.6168
+Macaroni Shells & White Cheddar Cheese,Shells & Real Aged Cheddar Macaroni & Cheese,1,44,0.00044,0.157143,60.6729
+Mandarins Bag,2% Reduced Fat Milk,1,22,0.00022,0.127907,10.4074
+Mango Chunks,Pineapple Chunks,1,100,0.001,0.175131,22.8631
+Mango Chunks,Organic Whole Strawberries,2,65,0.00065,0.113835,10.4245
+Mango Chunks,Berry Medley,3,49,0.00049,0.085814,19.459
+Mango Chunks,Whole Strawberries,4,41,0.00041,0.071804,23.7761
+Mango Chunks,Frozen Peaches,5,35,0.00035,0.061296,33.8652
+Mango Grapefruit Water,Unsweetened Watermelon Water,1,20,0.0002,0.465116,360.5553
+Mango Sparkling Water,Sparkling Water Grapefruit,1,23,0.00023,0.291139,11.7112
+Mango Yoghurt,Blueberry Yoghurt,1,43,0.00043,0.377193,112.932
+Mango Yoghurt,Peach Yoghurt,2,42,0.00042,0.368421,301.9845
+Mango Yoghurt,Raspberry Yoghurt,3,40,0.0004,0.350877,115.8011
+Mango Yoghurt,Strawberry Rhubarb Yoghurt,4,33,0.00033,0.289474,94.2911
+Mango Yoghurt,Coconut Yoghurt,5,27,0.00027,0.236842,124.0011
+Mango Yoghurt,Lemon Yogurt,6,27,0.00027,0.236842,78.4245
+Mango Yoghurt,Honey Yoghurt,7,24,0.00024,0.210526,72.0981
+Maple Pumpkin Seeds with Sea Salt Chewy with a Crunch Granola Bars,Oats & Honey Gluten Free Granola,1,32,0.00032,0.285714,102.7749
+Maple Pumpkin Seeds with Sea Salt Chewy with a Crunch Granola Bars,Gluten Free Dark Chocolate Chunk Chewy with a Crunch Granola Bars,2,29,0.00029,0.258929,74.6192
+Marinara Pasta Sauce,Shredded Mozzarella,1,37,0.00037,0.100271,14.1426
+Marinara Pasta Sauce,Spaghetti,2,24,0.00024,0.065041,13.2196
+Mediterranean Mint Gelato,Sea Salt Caramel Gelato,1,21,0.00021,0.088983,40.8179
+Mediterranee Strawberry Yogurt,Coconut Yogurt,1,23,0.00023,0.294872,313.6934
+Medium Salsa Roja,Thin & Light Tortilla Chips,1,21,0.00021,0.108808,44.0519
+Medium Scarlet Raspberries,Organic Blackberries,1,32,0.00032,0.203822,10.232
+Mexican Finely Shredded Cheese,Organic Sticks Low Moisture Part Skim Mozzarella String Cheese,1,20,0.0002,0.124224,10.9738
+"Mighty 4 Essential Tots Spinach, Kiwi, Barley & Greek Yogurt Nutrition Blend","Mighty 4 Kale, Strawberry, Amaranth & Greek Yogurt Tots Snack",1,20,0.0002,0.454545,528.5412
+"Mighty 4 Kale, Strawberry, Amaranth & Greek Yogurt Tots Snack","Mighty 4 Sweet Potato, Blueberry, Millet & Greek Yogurt Tots Snack",1,45,0.00045,0.523256,568.7563
+"Mighty 4 Kale, Strawberry, Amaranth & Greek Yogurt Tots Snack",Mighty 4 Purple Carrot Blackberry Quinoa & Greek Yogurt Tots Snack,2,27,0.00027,0.313953,448.505
+"Mighty 4 Kale, Strawberry, Amaranth & Greek Yogurt Tots Snack","Mighty 4 Essential Tots Spinach, Kiwi, Barley & Greek Yogurt Nutrition Blend",3,20,0.0002,0.232558,528.5412
+Mighty 4 Purple Carrot Blackberry Quinoa & Greek Yogurt Tots Snack,"Mighty 4 Sweet Potato, Blueberry, Millet & Greek Yogurt Tots Snack",1,37,0.00037,0.528571,574.5342
+Mighty 4 Purple Carrot Blackberry Quinoa & Greek Yogurt Tots Snack,"Mighty 4 Kale, Strawberry, Amaranth & Greek Yogurt Tots Snack",2,27,0.00027,0.385714,448.505
+"Mighty 4 Sweet Potato, Blueberry, Millet & Greek Yogurt Tots Snack","Mighty 4 Kale, Strawberry, Amaranth & Greek Yogurt Tots Snack",1,45,0.00045,0.48913,568.7563
+"Mighty 4 Sweet Potato, Blueberry, Millet & Greek Yogurt Tots Snack",Mighty 4 Purple Carrot Blackberry Quinoa & Greek Yogurt Tots Snack,2,37,0.00037,0.402174,574.5342
+Mild Salsa Roja,Thin & Light Tortilla Chips,1,26,0.00026,0.152941,61.9195
+Milk Chocolate Almonds,Clementines,1,47,0.00047,0.278107,27.7829
+Milk Chocolate Almonds,Soda,2,35,0.00035,0.207101,18.3437
+Milk Chocolate Almonds,Extra Fancy Unsalted Mixed Nuts,3,34,0.00034,0.201183,60.7805
+Milk Chocolate Almonds,Trail Mix,4,26,0.00026,0.153846,40.7
+Milk Chocolate Almonds,Apples,5,24,0.00024,0.142012,36.9822
+"Milk, Organic, Vitamin D",Organic Large Grade AA Omega-3 Eggs,1,37,0.00037,0.054653,17.8022
+"Milk, Organic, Vitamin D","Organic Milk Reduced Fat, 2% Milkfat",2,31,0.00031,0.04579,11.2784
+Mineral Water,Soda,1,32,0.00032,0.178771,15.8345
+Mineral Water,Clementines,2,22,0.00022,0.122905,12.2782
+Mineral Water,0% Greek Strained Yogurt,3,21,0.00021,0.117318,30.8733
+Mini Seedless Watermelon Pack,Baby Cucumbers,1,23,0.00023,0.138554,28.3923
+Mint Chip,Birthday Cake Light Ice Cream,1,42,0.00042,0.213198,126.9036
+Mint Chip,Chocolate Ice Cream,2,21,0.00021,0.106599,25.0821
+Mint Chip,Vanilla Bean Light Ice Cream,3,20,0.0002,0.101523,78.0945
+Mixed Berries Whole Milk Icelandic Style Skyr Yogurt,Strawberry Rhubarb Yogurt,1,95,0.00095,0.35316,147.1499
+Mixed Berries Whole Milk Icelandic Style Skyr Yogurt,Vanilla Skyr Style Yogurt,2,83,0.00083,0.30855,103.5403
+Mixed Berries Whole Milk Icelandic Style Skyr Yogurt,Non Fat Raspberry Yogurt,3,42,0.00042,0.156134,28.5437
+Mixed Berries Whole Milk Icelandic Style Skyr Yogurt,Icelandic Style Skyr Blueberry Non-fat Yogurt,4,42,0.00042,0.156134,24.0206
+Mixed Berries Whole Milk Icelandic Style Skyr Yogurt,Vanilla Skyr Nonfat Yogurt,5,31,0.00031,0.115242,18.2923
+Mixed Berries Whole Milk Icelandic Style Skyr Yogurt,Strained Whole-Milk Yogurt Blueberry,6,23,0.00023,0.085502,213.7546
+Mixed Berries Whole Milk Icelandic Style Skyr Yogurt,"Yogurt, Strained Low-Fat, Coconut",7,23,0.00023,0.085502,20.6526
+Mixed Berries Whole Milk Icelandic Style Skyr Yogurt,Nonfat Icelandic Style Strawberry Yogurt,8,22,0.00022,0.081784,22.7179
+Mixed Berries Whole Milk Icelandic Style Skyr Yogurt,Non Fat Acai & Mixed Berries Yogurt,9,20,0.0002,0.074349,26.5534
+Mixed Berry Yogurt,Original Strawberry Low Fat Yogurt,1,20,0.0002,0.363636,225.8611
+Mixed Fruit Fruit Snacks,Soda,1,46,0.00046,0.146497,12.9758
+Mixed Fruit Fruit Snacks,Clementines,2,36,0.00036,0.11465,11.4535
+Mixed Fruit Fruit Snacks,Trail Mix,3,34,0.00034,0.10828,28.6456
+Mixed Fruit Fruit Snacks,Original Rice Krispies Treats,4,30,0.0003,0.095541,65.8906
+Mixed Fruit Fruit Snacks,Apples,5,24,0.00024,0.076433,19.9045
+Mixed Fruit Fruit Snacks,Crunchy Oats 'n Honey Granola Bars,6,23,0.00023,0.073248,30.1434
+Mixed Fruit Fruit Snacks,Cheez-It Baked Snack Crackers,7,20,0.0002,0.063694,60.6612
+Mixed Fruit Fruit Snacks,Roasted Pine Nut Hummus,8,20,0.0002,0.063694,17.0306
+Monterey Jack Cheese,Sharp Cheddar Cheese,1,24,0.00024,0.114286,12.1065
+Moroccan Mint Green Tea,Organic Peach Oo La Long Tea,1,20,0.0002,0.21978,246.9441
+Mozzarella String Cheese,Clementines,1,60,0.0006,0.182927,18.2744
+Mozzarella String Cheese,Soda,2,42,0.00042,0.128049,11.3418
+Mozzarella String Cheese,0% Greek Strained Yogurt,3,31,0.00031,0.094512,24.8716
+Mozzarella String Cheese,Sparkling Mineral Water,4,27,0.00027,0.082317,14.8587
+Mozzarella String Cheese,Trail Mix,5,24,0.00024,0.073171,19.3573
+Mozzarella String Cheese,Extra Fancy Unsalted Mixed Nuts,6,21,0.00021,0.064024,19.3427
+Natural Artesian Water,Natural Artisan Water,1,24,0.00024,0.056075,14.9533
+Natural Artisan Water,Natural Artesian Water,1,24,0.00024,0.064,14.9533
+Natural Lemon Flavored Sparkling Water,Lemon Sparkling Water,1,29,0.00029,0.557692,172.1273
+Natural Lemon Flavored Sparkling Water,Grapefruit Sparkling Water,2,24,0.00024,0.461538,92.6784
+Natural Pure Sparkling Water,Grapefruit Sparkling Water,1,26,0.00026,0.226087,45.399
+Natural Pure Sparkling Water,Lemon Sparkling Water,2,23,0.00023,0.2,61.7284
+New Orleans Iced Coffee,Cold Brew Coffee,1,20,0.0002,0.096154,34.3407
+No Boil Lasagna,Whole Milk Ricotta Cheese,1,30,0.0003,0.333333,92.3361
+No Boil Lasagna,Shredded Mozzarella,2,26,0.00026,0.288889,40.746
+No Salt Added Black Beans,Organic Whole Kernel Sweet Corn No Salt Added,1,63,0.00063,0.069922,16.337
+No Salt Added Black Beans,Organic No Salt Added Diced Tomatoes,2,38,0.00038,0.042175,11.6186
+No Salt Added Black Beans,Dark Red Kidney Beans No Salt Added,3,32,0.00032,0.035516,38.6044
+No Salt Added Black Beans,Pinto Beans No Salt Added,4,26,0.00026,0.028857,23.0855
+Non Fat Acai & Mixed Berries Yogurt,Icelandic Style Skyr Blueberry Non-fat Yogurt,1,122,0.00122,0.435714,67.033
+Non Fat Acai & Mixed Berries Yogurt,Non Fat Raspberry Yogurt,2,95,0.00095,0.339286,62.0266
+Non Fat Acai & Mixed Berries Yogurt,Vanilla Skyr Nonfat Yogurt,3,82,0.00082,0.292857,46.4853
+Non Fat Acai & Mixed Berries Yogurt,Nonfat Icelandic Style Strawberry Yogurt,4,72,0.00072,0.257143,71.4286
+Non Fat Acai & Mixed Berries Yogurt,"Yogurt, Strained Low-Fat, Coconut",5,55,0.00055,0.196429,47.4465
+Non Fat Acai & Mixed Berries Yogurt,Icelandic Style Fat Free Plain Yogurt,6,21,0.00021,0.075,27.1739
+Non Fat Acai & Mixed Berries Yogurt,Mixed Berries Whole Milk Icelandic Style Skyr Yogurt,7,20,0.0002,0.071429,26.5534
+Non Fat Black Cherry on the Bottom Greek Yogurt,Peach on the Bottom Nonfat Greek Yogurt,1,59,0.00059,0.440299,155.5825
+Non Fat Black Cherry on the Bottom Greek Yogurt,Blueberry on the Bottom Nonfat Greek Yogurt,2,47,0.00047,0.350746,171.0957
+Non Fat Black Cherry on the Bottom Greek Yogurt,Strawberry on the Bottom Nonfat Greek Yogurt,3,43,0.00043,0.320896,133.1517
+Non Fat Black Cherry on the Bottom Greek Yogurt,Raspberry on the Bottom Nonfat Greek Yogurt,4,30,0.0003,0.223881,135.6852
+Non Fat Black Cherry on the Bottom Greek Yogurt,Pineapple on the Bottom Greek Yogurt,5,28,0.00028,0.208955,197.1276
+Non Fat Black Cherry on the Bottom Greek Yogurt,Low-Fat Mango on the Bottom Greek Yogurt,6,26,0.00026,0.19403,159.0409
+Non Fat Raspberry Yogurt,Icelandic Style Skyr Blueberry Non-fat Yogurt,1,237,0.00237,0.433272,66.6573
+Non Fat Raspberry Yogurt,Vanilla Skyr Nonfat Yogurt,2,178,0.00178,0.325411,51.6526
+Non Fat Raspberry Yogurt,Nonfat Icelandic Style Strawberry Yogurt,3,135,0.00135,0.246801,68.5558
+Non Fat Raspberry Yogurt,Non Fat Acai & Mixed Berries Yogurt,4,95,0.00095,0.173675,62.0266
+Non Fat Raspberry Yogurt,"Yogurt, Strained Low-Fat, Coconut",5,93,0.00093,0.170018,41.0672
+Non Fat Raspberry Yogurt,Mixed Berries Whole Milk Icelandic Style Skyr Yogurt,6,42,0.00042,0.076782,28.5437
+Non Fat Raspberry Yogurt,Icelandic Style Fat Free Plain Yogurt,7,36,0.00036,0.065814,23.8455
+Non Fat Raspberry Yogurt,Strawberry Rhubarb Yogurt,8,32,0.00032,0.058501,24.3754
+Non Fat Raspberry Yogurt,Strained Non Fat Orange & Ginger Yogurt,9,27,0.00027,0.04936,59.4701
+Non Fat Raspberry Yogurt,Vanilla Skyr Style Yogurt,10,24,0.00024,0.043876,14.7234
+Non-Fat Blueberry on the Bottom Greek Yogurt,Non-Fat Greek Yogurt With Strawberries on the Bottom,1,47,0.00047,0.465347,298.2991
+Non-Fat Greek Yogurt With Strawberries on the Bottom,Non-Fat Blueberry on the Bottom Greek Yogurt,1,47,0.00047,0.301282,298.2991
+Non-Fat Greek Yogurt With Strawberries on the Bottom,2% Reduced Fat Milk,2,21,0.00021,0.134615,10.9532
+Nonfat Icelandic Style Strawberry Yogurt,Icelandic Style Skyr Blueberry Non-fat Yogurt,1,156,0.00156,0.433333,66.6667
+Nonfat Icelandic Style Strawberry Yogurt,Non Fat Raspberry Yogurt,2,135,0.00135,0.375,68.5558
+Nonfat Icelandic Style Strawberry Yogurt,Vanilla Skyr Nonfat Yogurt,3,133,0.00133,0.369444,58.642
+Nonfat Icelandic Style Strawberry Yogurt,Non Fat Acai & Mixed Berries Yogurt,4,72,0.00072,0.2,71.4286
+Nonfat Icelandic Style Strawberry Yogurt,"Yogurt, Strained Low-Fat, Coconut",5,65,0.00065,0.180556,43.6125
+Nonfat Icelandic Style Strawberry Yogurt,Strained Non Fat Orange & Ginger Yogurt,6,30,0.0003,0.083333,100.4016
+Nonfat Icelandic Style Strawberry Yogurt,Icelandic Style Fat Free Plain Yogurt,7,27,0.00027,0.075,27.1739
+Nonfat Icelandic Style Strawberry Yogurt,Strawberry Rhubarb Yogurt,8,25,0.00025,0.069444,28.9352
+Nonfat Icelandic Style Strawberry Yogurt,Mixed Berries Whole Milk Icelandic Style Skyr Yogurt,9,22,0.00022,0.061111,22.7179
+Nutri Grain Bars Multi Pack,Soda,1,28,0.00028,0.231405,20.4965
+Nutri Grain Bars Multi Pack,Crunchy Oats 'n Honey Granola Bars,2,20,0.0002,0.165289,68.0203
+Nutty for 'Nana Low-Fat Greek Yogurt,Flip™ Low-Fat Key Lime Crumble Greek Yogurt,1,20,0.0002,0.322581,295.9455
+Oatmeal Raisin Walnut Energy Bar,Crunchy Peanut Butter Energy Bar,1,20,0.0002,0.3125,189.3939
+Oats & Honey Gluten Free Granola,Gluten Free Dark Chocolate Chunk Chewy with a Crunch Granola Bars,1,64,0.00064,0.230216,66.3446
+Oats & Honey Gluten Free Granola,Gluten Free Peanut Butter Dark Chocolate Chewy With a Crunch Granola Bars,2,37,0.00037,0.133094,62.4852
+Oats & Honey Gluten Free Granola,Maple Pumpkin Seeds with Sea Salt Chewy with a Crunch Granola Bars,3,32,0.00032,0.115108,102.7749
+Oh My Yog! Gingered Pear Trilayer Yogurt,Oh My Yog! Pacific Coast Strawberry Trilayer Yogurt,1,23,0.00023,0.403509,510.7706
+Oh My Yog! Gingered Pear Trilayer Yogurt,Oh My Yog! Madagascar Vanilla Trilayer Yogyurt,2,21,0.00021,0.368421,472.3347
+Oh My Yog! Madagascar Vanilla Trilayer Yogyurt,Oh My Yog! Pacific Coast Strawberry Trilayer Yogurt,1,33,0.00033,0.423077,535.5404
+Oh My Yog! Madagascar Vanilla Trilayer Yogyurt,Oh My Yog! Organic Wild Quebec Blueberry Cream Top Yogurt & Fruit,2,22,0.00022,0.282051,575.6149
+Oh My Yog! Madagascar Vanilla Trilayer Yogyurt,Oh My Yog! Gingered Pear Trilayer Yogurt,3,21,0.00021,0.269231,472.3347
+Oh My Yog! Organic Wild Quebec Blueberry Cream Top Yogurt & Fruit,Oh My Yog! Pacific Coast Strawberry Trilayer Yogurt,1,32,0.00032,0.653061,826.6598
+Oh My Yog! Organic Wild Quebec Blueberry Cream Top Yogurt & Fruit,Oh My Yog! Madagascar Vanilla Trilayer Yogyurt,2,22,0.00022,0.44898,575.6149
+Oh My Yog! Pacific Coast Strawberry Trilayer Yogurt,Oh My Yog! Madagascar Vanilla Trilayer Yogyurt,1,33,0.00033,0.417722,535.5404
+Oh My Yog! Pacific Coast Strawberry Trilayer Yogurt,Oh My Yog! Organic Wild Quebec Blueberry Cream Top Yogurt & Fruit,2,32,0.00032,0.405063,826.6598
+Oh My Yog! Pacific Coast Strawberry Trilayer Yogurt,Oh My Yog! Gingered Pear Trilayer Yogurt,3,23,0.00023,0.291139,510.7706
+Onion Powder,Garlic Powder,1,30,0.0003,0.27027,128.7001
+Orange & Lemon Flavor Variety Pack Sparkling Fruit Beverage,Soda,1,40,0.0004,0.300752,26.6388
+Orange Bell Pepper,Yellow Bell Pepper,1,243,0.00243,0.19301,22.6272
+Orange Mango Sparkling Water,Pink Grapefruit,1,23,0.00023,0.403509,640.4901
+Orange Sparkling Water,Sparkling Lemon Water,1,84,0.00084,0.178344,16.4372
+Orange Sparkling Water,Lime Sparkling Water,2,78,0.00078,0.165605,10.5683
+Orange Sparkling Water,Passionfruit Sparkling Water,3,38,0.00038,0.080679,30.7937
+Orange Sparkling Water,Peach Pear Flavored Sparkling Water,4,36,0.00036,0.076433,11.5808
+Orange Sparkling Water,Cran Raspberry Sparkling Water,5,34,0.00034,0.072187,21.2314
+Orange Sparkling Water,Grapefruit Sparkling Water,6,32,0.00032,0.067941,13.6427
+Orange Sparkling Water,Sparkling Water Berry,7,30,0.0003,0.063694,11.0773
+Orange Sparkling Water,Lemon Sparkling Water,8,26,0.00026,0.055202,17.0376
+Orange Sparkling Water,Blackberry Cucumber Sparkling Water,9,23,0.00023,0.048832,12.8845
+Oranges,Apples,1,20,0.0002,0.183486,47.7829
+Organic  Whole Milk,Organic Large Grade AA Brown Eggs,1,30,0.0003,0.091463,10.4054
+Organic  Whole Milk,Organic Plain Whole Milk Yogurt,2,24,0.00024,0.073171,16.2241
+Organic & Raw Strawberry Serenity Kombucha,Organic Raw Kombucha Gingerade,1,38,0.00038,0.168142,24.4748
+Organic & Raw Strawberry Serenity Kombucha,Synergy Organic Kombucha Gingerberry,2,34,0.00034,0.150442,46.148
+Organic & Raw Strawberry Serenity Kombucha,Trilogy Kombucha Drink,3,31,0.00031,0.137168,23.3279
+Organic & Raw Strawberry Serenity Kombucha,Synergy Organic & Raw Cosmic Cranberry,4,28,0.00028,0.123894,63.8628
+Organic 2% Chocolate Milk,Soda,1,21,0.00021,0.194444,17.2227
+Organic 2% Reduced Fat Milk,Grade A Large Brown Eggs,1,32,0.00032,0.045977,21.2857
+Organic 2% Reduced Fat Milk,Vitamin D Whole Milk,2,26,0.00026,0.037356,13.6337
+Organic 4 Months Butternut Squash Carrots Apples + Prunes Baby Food,Stage 1 Apples Sweet Potatoes Pumpkin & Blueberries Organic Pureed Baby Food,1,53,0.00053,0.535354,275.9554
+Organic 4 Months Butternut Squash Carrots Apples + Prunes Baby Food,"Organic Pears, Peas and Broccoli Puree Stage 1",2,36,0.00036,0.363636,234.6041
+Organic 4 Months Butternut Squash Carrots Apples + Prunes Baby Food,"Organic Apples, Carrots and Parsnips Puree",3,33,0.00033,0.333333,358.4229
+Organic 4 Months Butternut Squash Carrots Apples + Prunes Baby Food,Stage 1 Apples & Strawberries Organic Pureed Baby Food,4,25,0.00025,0.252525,221.5134
+Organic Animal Crackers,Soda,1,20,0.0002,0.20202,17.8937
+Organic Apple & Butternut Squash Baby Food,"Sweeet Potato, Apple, Carrot & Cinnamon Organic Superfoods",1,26,0.00026,0.356164,304.414
+Organic Apple & Butternut Squash Baby Food,Organic Stage 4 Green Bean Pear & Pea Baby Food,2,25,0.00025,0.342466,300.4086
+Organic AppleApple,"YoKids Squeezers Organic Low-Fat Yogurt, Strawberry",1,36,0.00036,0.065934,10.4824
+Organic AppleApple,Aged White Cheddar Baked Rice & Corn Puffs Gluten Free Lunch Packs,2,32,0.00032,0.058608,14.5429
+Organic AppleApple,Organic Strawberry Smoothie,3,23,0.00023,0.042125,10.7461
+"Organic Apples, Carrots and Parsnips Puree",Stage 1 Apples Sweet Potatoes Pumpkin & Blueberries Organic Pureed Baby Food,1,47,0.00047,0.505376,260.5033
+"Organic Apples, Carrots and Parsnips Puree",Organic 4 Months Butternut Squash Carrots Apples + Prunes Baby Food,2,33,0.00033,0.354839,358.4229
+"Organic Apples, Carrots and Parsnips Puree","Organic Pears, Peas and Broccoli Puree Stage 1",3,30,0.0003,0.322581,208.1165
+"Organic Apples, Carrots and Parsnips Puree",Stage 1 Apples & Strawberries Organic Pureed Baby Food,4,26,0.00026,0.27957,245.2367
+Organic Atage 3 Nibbly Fingers Mangoes Carrots,Apples + Strawberries Organic Nibbly Fingers,1,29,0.00029,0.325843,271.5356
+Organic Baby Food Banana Beet & Blueberry,"Happy Baby Spinach, Mango, and Pear Baby Food",1,24,0.00024,0.352941,236.8733
+Organic Bagged Carrots,Organic Celery Hearts,1,21,0.00021,0.081712,10.5571
+Organic Basil,Fresh Mozzarella Ball,1,31,0.00031,0.036643,10.8092
+Organic Beans & Rice Cheddar Cheese Burrito,Black Bean Vegetables Burrito,1,20,0.0002,0.067797,72.1241
+Organic Beef Broth,Organic Tomato Paste,1,24,0.00024,0.100418,17.2837
+Organic Beef Hot Dogs,Potato Hot Dog Buns,1,27,0.00027,0.04918,46.3965
+Organic Bell Pepper,Organic Red Bell Pepper,1,177,0.00177,0.230169,12.6606
+Organic Bell Pepper,Organic Orange Bell Pepper,2,91,0.00091,0.118336,31.3057
+Organic Berry Blend,Frozen Organic Wild Blueberries,1,32,0.00032,0.156863,16.2384
+Organic Black Beans,Organic Pinto Beans,1,67,0.00067,0.05259,14.4083
+Organic Black Beans,Organic Cannellini Beans,2,41,0.00041,0.032182,11.5763
+Organic Black Plum,Organic Nectarine,1,22,0.00022,0.13253,33.8087
+Organic Black Plum,Organic Yellow Peaches,2,20,0.0002,0.120482,17.3856
+Organic Blackberries,Medium Scarlet Raspberries,1,32,0.00032,0.016064,10.232
+Organic Blended Raspberry Whole Milk Greek Yogurt,Greek Whole Milk Blended Blueberry Yogurt,1,45,0.00045,0.5,500.0
+Organic Blended Raspberry Whole Milk Greek Yogurt,Organic Greek Whole Milk Blended Strawberry Yogurt,2,44,0.00044,0.488889,381.9444
+Organic Blended Raspberry Whole Milk Greek Yogurt,Whole Milk Greek Blended Vanilla Bean Yogurt,3,23,0.00023,0.255556,150.3268
+Organic Blueberries Clamshell,Raspberries,1,22,0.00022,0.392857,20.4826
+Organic Broccoli Florets,Organic Chopped Spinach,1,48,0.00048,0.046693,11.9114
+Organic Broccoli Florets,Organic Cut Green Beans,2,25,0.00025,0.024319,10.3047
+Organic Brown Rice,Organic Jasmine Rice,1,35,0.00035,0.077778,37.7562
+Organic Bunny Fruit Snacks Berry Patch,Organic Summer Strawberry Bunny Fruit Snacks,1,69,0.00069,0.148707,35.833
+Organic Bunny Fruit Snacks Berry Patch,Organic Bunny Fruit Tropical Treat Fruit Snacks,2,32,0.00032,0.068966,50.3398
+Organic Bunny Fruit Snacks Berry Patch,Crackers Cheddar Bunnies Snack Packs,3,22,0.00022,0.047414,11.425
+Organic Bunny Fruit Snacks Berry Patch,Aged White Cheddar Baked Rice & Corn Puffs Gluten Free Lunch Packs,4,21,0.00021,0.045259,11.2304
+Organic Bunny Fruit Tropical Treat Fruit Snacks,Organic Summer Strawberry Bunny Fruit Snacks,1,36,0.00036,0.262774,63.319
+Organic Bunny Fruit Tropical Treat Fruit Snacks,Organic Bunny Fruit Snacks Berry Patch,2,32,0.00032,0.233577,50.3398
+Organic Cannellini Beans,Organic Black Beans,1,41,0.00041,0.147482,11.5763
+Organic Cannellini Beans,Organic Garbanzo Beans,2,31,0.00031,0.111511,11.5078
+Organic Cannellini Beans,Organic Diced Tomatoes,3,25,0.00025,0.089928,12.2685
+Organic Celery Hearts,Organic Bagged Carrots,1,21,0.00021,0.027132,10.5571
+Organic Celery Hearts,Gold Potato,2,20,0.0002,0.02584,10.2134
+Organic Cheese Frozen Pizza,Cheese Pizza Snacks,1,22,0.00022,0.045455,16.7729
+Organic Chopped Spinach,Organic Broccoli Florets,1,48,0.00048,0.122449,11.9114
+Organic Cinnamon Crunch Cereal,Organic Honey Nut O's Cereal,1,23,0.00023,0.079585,42.1083
+Organic Cinnamon Crunch Cereal,Cinnamon Rolls with Icing,2,22,0.00022,0.076125,18.5218
+Organic Coconut Milk,Authentic Red Curry Paste,1,25,0.00025,0.026511,20.5513
+Organic Coconut Water,Clementines,1,32,0.00032,0.214765,21.4551
+Organic Coconut Water,Soda,2,32,0.00032,0.214765,19.0226
+Organic Coconut Yogurt,Organic Mango Yogurt,1,26,0.00026,0.329114,483.9911
+Organic Cream Cheese Bar,Organic Shredded Mozzarella,1,23,0.00023,0.062842,10.7238
+Organic Creamy Peanut Butter,Organic Strawberry Fruit Spread,1,28,0.00028,0.047218,13.0797
+Organic Crimini Mushrooms,Hass Avocados,1,32,0.00032,0.233577,14.0624
+Organic Crimini Mushrooms,Rainbow Bell Peppers,2,22,0.00022,0.160584,40.4494
+Organic Cut Green Beans,Organic Broccoli Florets,1,25,0.00025,0.105932,10.3047
+Organic Cut Green Beans,Frozen Broccoli Florets,2,20,0.0002,0.084746,15.9297
+Organic Dark Chocolate Peanut Butter Cups,Organic Milk Chocolate Peanut Butter Cups,1,30,0.0003,0.073171,42.2952
+Organic Dark Sweet Cherries,Frozen Organic Wild Blueberries,1,37,0.00037,0.150407,15.57
+Organic Dark Sweet Cherries,Organic Whole Strawberries,2,34,0.00034,0.138211,12.6567
+Organic Dark Sweet Cherries,Organic Sliced Peaches,3,29,0.00029,0.117886,33.8753
+Organic Dark Sweet Cherries,Organic Frozen Mango Chunks,4,24,0.00024,0.097561,27.482
+Organic Diced Tomatoes,Organic Tomato Paste,1,55,0.00055,0.075034,12.9146
+Organic Diced Tomatoes,Organic Tomato Sauce,2,41,0.00041,0.055935,11.7757
+Organic Diced Tomatoes,Organic Cannellini Beans,3,25,0.00025,0.034106,12.2685
+Organic Dill,Organic Italian Parsley Bunch,1,104,0.00104,0.20155,10.6135
+Organic Dill,Organic Mint,2,41,0.00041,0.079457,12.7951
+Organic Dill,Organic Leek,3,33,0.00033,0.063953,10.249
+Organic Fiber & Protein Pear Blueberry & Spinach Baby Food,"Fiber & Protein Organic Pears, Raspberries, Butternut Squash & Carrots Snack",1,34,0.00034,0.357895,497.076
+Organic Fiber & Protein Pear Blueberry & Spinach Baby Food,Pear Kiwi & Kale Baby Food,2,28,0.00028,0.294737,446.571
+Organic Fiber & Protein Pear Blueberry & Spinach Baby Food,Organic Stage 4 Spinach Mango & Pear Baby Food,3,22,0.00022,0.231579,175.4386
+Organic Frozen Mango Chunks,Organic Whole Strawberries,1,100,0.001,0.28169,25.7958
+Organic Frozen Mango Chunks,Frozen Organic Wild Blueberries,2,67,0.00067,0.188732,19.5375
+Organic Frozen Mango Chunks,Organic Sliced Peaches,3,56,0.00056,0.157746,45.3294
+Organic Frozen Mango Chunks,Pineapple Chunks,4,50,0.0005,0.140845,18.3871
+Organic Frozen Mango Chunks,Organic Dark Sweet Cherries,5,24,0.00024,0.067606,27.482
+Organic Frozen Peas,Organic Mixed Vegetables,1,25,0.00025,0.0387,11.4836
+Organic Fruit Yogurt Smoothie Mixed Berry,Organic Strawberry Banana Fruit Yogurt Smoothie,1,24,0.00024,0.436364,340.9091
+Organic Fruit Yogurt Smoothie Mixed Berry,Apple Blueberry Fruit Yogurt Smoothie,2,22,0.00022,0.4,975.6098
+Organic Fruit Yogurt Smoothie Peach Banana,Organic Strawberry Banana Fruit Yogurt Smoothie,1,22,0.00022,0.594595,464.527
+Organic Fuji Apples,Clementines,1,49,0.00049,0.262032,26.177
+Organic Fuji Apples,Hass Avocados,2,38,0.00038,0.203209,12.2341
+Organic Garbanzo Beans,Organic Tahini,1,33,0.00033,0.034056,17.9241
+Organic Garbanzo Beans,Organic Cannellini Beans,2,31,0.00031,0.031992,11.5078
+Organic Garbanzo Beans,Organic Red Lentils,3,25,0.00025,0.0258,10.3199
+Organic Garbanzo Beans,Organic Green Lentils,4,24,0.00024,0.024768,10.4948
+Organic Ginger Root,Turmeric Root,1,45,0.00045,0.026254,25.4897
+Organic Ginger Root,Toasted Sesame Seed Oil,2,27,0.00027,0.015753,12.807
+Organic Ginger Root,Lemon Grass,3,26,0.00026,0.015169,15.8012
+Organic Greek Lowfat Yogurt With Blueberries,Organic Greek Lowfat Yogurt With Strawberries,1,68,0.00068,0.43038,203.0093
+Organic Greek Lowfat Yogurt With Blueberries,Organic Greek Nonfat Yogurt With Mixed Berries,2,51,0.00051,0.322785,116.5288
+Organic Greek Lowfat Yogurt With Blueberries,Organic Nonfat Greek Yogurt With Peaches,3,47,0.00047,0.297468,124.9867
+Organic Greek Lowfat Yogurt With Blueberries,Organic Greek Lowfat Yogurt With Cherries,4,38,0.00038,0.240506,192.4051
+Organic Greek Lowfat Yogurt With Blueberries,Organic Nonfat Greek Yogurt With Raspberries,5,27,0.00027,0.170886,155.351
+Organic Greek Lowfat Yogurt With Cherries,Organic Greek Lowfat Yogurt With Strawberries,1,40,0.0004,0.32,150.9434
+Organic Greek Lowfat Yogurt With Cherries,Organic Greek Lowfat Yogurt With Blueberries,2,38,0.00038,0.304,192.4051
+Organic Greek Lowfat Yogurt With Cherries,Organic Nonfat Greek Yogurt With Peaches,3,32,0.00032,0.256,107.563
+Organic Greek Lowfat Yogurt With Cherries,Organic Greek Nonfat Yogurt With Mixed Berries,4,30,0.0003,0.24,86.6426
+Organic Greek Lowfat Yogurt With Strawberries,Organic Greek Nonfat Yogurt With Mixed Berries,1,69,0.00069,0.325472,117.4988
+Organic Greek Lowfat Yogurt With Strawberries,Organic Greek Lowfat Yogurt With Blueberries,2,68,0.00068,0.320755,203.0093
+Organic Greek Lowfat Yogurt With Strawberries,Organic Nonfat Greek Yogurt With Peaches,3,55,0.00055,0.259434,109.0059
+Organic Greek Lowfat Yogurt With Strawberries,Organic Greek Lowfat Yogurt With Cherries,4,40,0.0004,0.188679,150.9434
+Organic Greek Lowfat Yogurt With Strawberries,Organic Nonfat Greek Yogurt With Raspberries,5,33,0.00033,0.15566,141.5094
+Organic Greek Nonfat Yogurt With Mixed Berries,Organic Nonfat Greek Yogurt With Peaches,1,98,0.00098,0.353791,148.6515
+Organic Greek Nonfat Yogurt With Mixed Berries,Organic Greek Lowfat Yogurt With Strawberries,2,69,0.00069,0.249097,117.4988
+Organic Greek Nonfat Yogurt With Mixed Berries,Organic Nonfat Greek Yogurt With Raspberries,3,59,0.00059,0.212996,193.6331
+Organic Greek Nonfat Yogurt With Mixed Berries,Organic Greek Lowfat Yogurt With Blueberries,4,51,0.00051,0.184116,116.5288
+Organic Greek Nonfat Yogurt With Mixed Berries,Organic Greek Lowfat Yogurt With Cherries,5,30,0.0003,0.108303,86.6426
+Organic Greek Whole Milk Blended Strawberry Yogurt,Greek Whole Milk Blended Blueberry Yogurt,1,48,0.00048,0.375,375.0
+Organic Greek Whole Milk Blended Strawberry Yogurt,Organic Blended Raspberry Whole Milk Greek Yogurt,2,44,0.00044,0.34375,381.9444
+Organic Greek Whole Milk Blended Strawberry Yogurt,Whole Milk Greek Blended Vanilla Bean Yogurt,3,31,0.00031,0.242188,142.4632
+Organic Greek Whole Milk Blended Vanilla Bean Yogurt,Organic Plain Greek Whole Milk Yogurt,1,20,0.0002,0.069204,17.5645
+Organic Green Beans,Baby Cucumbers,1,23,0.00023,0.099138,20.3151
+Organic Green Cabbage,Organic Red Cabbage,1,49,0.00049,0.073244,14.6781
+Organic Green Lentils,Organic Garbanzo Beans,1,24,0.00024,0.101695,10.4948
+Organic Guacamole,Organic Tortilla Chips,1,22,0.00022,0.207547,42.9704
+Organic Honey Nut O's Cereal,Organic Cinnamon Crunch Cereal,1,23,0.00023,0.121693,42.1083
+Organic Italian Parsley Bunch,Organic Dill,1,104,0.00104,0.054766,10.6135
+Organic Jasmine Rice,Organic Brown Rice,1,35,0.00035,0.169903,37.7562
+Organic Ketchup,Organic Yellow Mustard,1,24,0.00024,0.048193,23.8578
+Organic Large Brown Grade AA Cage Free Eggs,"Organic Milk Reduced Fat, 2% Milkfat",1,55,0.00055,0.053606,13.2035
+Organic Large Brown Grade AA Cage Free Eggs,Cheerios Cereal,2,27,0.00027,0.026316,10.1605
+Organic Large Grade AA Brown Eggs,Organic  Whole Milk,1,30,0.0003,0.03413,10.4054
+Organic Large Grade AA Brown Eggs,Sonoma Traditional Flour Tortillas 10 Count,2,23,0.00023,0.026166,10.5936
+Organic Large Grade AA Omega-3 Eggs,"Milk, Organic, Vitamin D",1,37,0.00037,0.120521,17.8022
+Organic Large White Flesh Peach,Organic Yellow Peaches,1,24,0.00024,0.150943,21.7812
+Organic Leek,Organic Dill,1,33,0.00033,0.052885,10.249
+Organic Lemon Lowfat Yogurt,Lowfat Key Lime Yogurt,1,29,0.00029,0.223077,189.0482
+Organic Lemon Lowfat Yogurt,Organic Lowfat Yogurt Banana Vanilla,2,22,0.00022,0.169231,110.6083
+Organic Low Fat Milk,Clementines,1,41,0.00041,0.144876,14.4732
+Organic Low Fat Milk,Baby Cucumbers,2,26,0.00026,0.091873,18.8264
+Organic Low Fat Milk,Apples,3,25,0.00025,0.088339,23.005
+Organic Low Fat Milk,Packaged Grape Tomatoes,4,23,0.00023,0.081272,17.7063
+Organic Low Fat Milk,Rainbow Bell Peppers,5,22,0.00022,0.077739,19.5815
+Organic Low Fat Milk,Seedless Cucumbers,6,20,0.0002,0.070671,15.6699
+Organic Lowfat Black Cherry Yogurt,"Yogurt, Lowfat, Strawberry",1,24,0.00024,0.363636,131.7523
+Organic Lowfat Black Cherry Yogurt,Organic Peach Lowfat Yogurt,2,20,0.0002,0.30303,224.4669
+Organic Lowfat Yogurt Banana Vanilla,"Yogurt, Lowfat, Strawberry",1,25,0.00025,0.163399,59.2024
+Organic Lowfat Yogurt Banana Vanilla,Lowfat Vanilla Yogurt,2,23,0.00023,0.150327,58.4929
+Organic Lowfat Yogurt Banana Vanilla,Organic Lemon Lowfat Yogurt,3,22,0.00022,0.143791,110.6083
+Organic Lowfat Yogurt Banana Vanilla,Organic Raspberry Lowfat Yogurt,4,20,0.0002,0.130719,80.1957
+Organic Macaroni Shells & Real Aged Cheddar,Organic Shells And White Cheddar,1,30,0.0003,0.080645,39.5319
+Organic Mango Chunks,Organic Whole Strawberries,1,33,0.00033,0.135802,12.4361
+Organic Mango Yogurt,Organic Coconut Yogurt,1,26,0.00026,0.382353,483.9911
+Organic Medium Salsa,Organic Tortilla Chips,1,38,0.00038,0.078029,16.155
+Organic Mexican Blend Finely Shredded Cheese,Grade A Large Brown Eggs,1,20,0.0002,0.032733,15.1543
+Organic Milk Chocolate Peanut Butter Cups,Organic Dark Chocolate Peanut Butter Cups,1,30,0.0003,0.17341,42.2952
+"Organic Milk Reduced Fat, 2% Milkfat",Organic Large Brown Grade AA Cage Free Eggs,1,55,0.00055,0.135468,13.2035
+"Organic Milk Reduced Fat, 2% Milkfat","Milk, Organic, Vitamin D",2,31,0.00031,0.076355,11.2784
+Organic Mint,Organic Dill,1,41,0.00041,0.066023,12.7951
+Organic Mixed Berry Yogurt & Fruit Snack,Organic Strawberry Yogurt & Fruit Snack,1,46,0.00046,0.254144,181.5312
+Organic Mixed Berry Yogurt & Fruit Snack,Banana & Mango Organic Yogurt & Fruit Snacks ,2,42,0.00042,0.232044,249.5099
+Organic Mixed Vegetables,Organic Frozen Peas,1,25,0.00025,0.074184,11.4836
+Organic Multigrain Bread,Hass Avocados,1,20,0.0002,0.190476,11.4676
+Organic Nectarine,Organic Yellow Peaches,1,73,0.00073,0.186224,26.8722
+Organic Nectarine,Bing Cherries,2,23,0.00023,0.058673,12.3523
+Organic Nectarine,Organic Black Plum,3,22,0.00022,0.056122,33.8087
+Organic No Salt Added Diced Tomatoes,No Salt Added Black Beans,1,38,0.00038,0.104683,11.6186
+Organic No Salt Added Diced Tomatoes,Organic Tomato Paste,2,35,0.00035,0.096419,16.5953
+Organic No Salt Added Diced Tomatoes,Tomato Sauce,3,26,0.00026,0.071625,17.3427
+Organic Nonfat Greek Yogurt With Lemon,Organic Nonfat Greek Yogurt With Peaches,1,21,0.00021,0.287671,120.8703
+Organic Nonfat Greek Yogurt With Peaches,Organic Greek Nonfat Yogurt With Mixed Berries,1,98,0.00098,0.411765,148.6515
+Organic Nonfat Greek Yogurt With Peaches,Organic Greek Lowfat Yogurt With Strawberries,2,55,0.00055,0.231092,109.0059
+Organic Nonfat Greek Yogurt With Peaches,Organic Nonfat Greek Yogurt With Raspberries,3,49,0.00049,0.205882,187.1658
+Organic Nonfat Greek Yogurt With Peaches,Organic Greek Lowfat Yogurt With Blueberries,4,47,0.00047,0.197479,124.9867
+Organic Nonfat Greek Yogurt With Peaches,Organic Greek Lowfat Yogurt With Cherries,5,32,0.00032,0.134454,107.563
+Organic Nonfat Greek Yogurt With Peaches,Organic Nonfat Greek Yogurt With Lemon,6,21,0.00021,0.088235,120.8703
+Organic Nonfat Greek Yogurt With Raspberries,Organic Greek Nonfat Yogurt With Mixed Berries,1,59,0.00059,0.536364,193.6331
+Organic Nonfat Greek Yogurt With Raspberries,Organic Nonfat Greek Yogurt With Peaches,2,49,0.00049,0.445455,187.1658
+Organic Nonfat Greek Yogurt With Raspberries,Organic Greek Lowfat Yogurt With Strawberries,3,33,0.00033,0.3,141.5094
+Organic Nonfat Greek Yogurt With Raspberries,Organic Greek Lowfat Yogurt With Blueberries,4,27,0.00027,0.245455,155.351
+Organic Orange Bell Pepper,Organic Bell Pepper,1,91,0.00091,0.240741,31.3057
+Organic Orange Bell Pepper,Organic Red Bell Pepper,2,73,0.00073,0.193122,10.6228
+Organic Peach Lowfat Yogurt,"Yogurt, Lowfat, Strawberry",1,48,0.00048,0.355556,128.8245
+Organic Peach Lowfat Yogurt,Lowfat Blueberry Yogurt,2,38,0.00038,0.281481,208.5048
+Organic Peach Lowfat Yogurt,Organic Raspberry Lowfat Yogurt,3,34,0.00034,0.251852,154.5103
+Organic Peach Lowfat Yogurt,Lowfat Vanilla Yogurt,4,27,0.00027,0.2,77.821
+Organic Peach Lowfat Yogurt,Organic Lowfat Black Cherry Yogurt,5,20,0.0002,0.148148,224.4669
+Organic Peach Oo La Long Tea,Moroccan Mint Green Tea,1,20,0.0002,0.224719,246.9441
+Organic Pear Mango Fruit Yogurt Smoothie,Organic Strawberry Banana Fruit Yogurt Smoothie,1,22,0.00022,0.564103,440.7051
+"Organic Pears, Peas and Broccoli Puree Stage 1",Stage 1 Apples Sweet Potatoes Pumpkin & Blueberries Organic Pureed Baby Food,1,54,0.00054,0.348387,179.581
+"Organic Pears, Peas and Broccoli Puree Stage 1",Organic 4 Months Butternut Squash Carrots Apples + Prunes Baby Food,2,36,0.00036,0.232258,234.6041
+"Organic Pears, Peas and Broccoli Puree Stage 1","Organic Apples, Carrots and Parsnips Puree",3,30,0.0003,0.193548,208.1165
+"Organic Pears, Peas and Broccoli Puree Stage 1",Stage 1 Apples & Strawberries Organic Pureed Baby Food,4,28,0.00028,0.180645,158.4607
+"Organic Pears, Peas and Broccoli Puree Stage 1",Organic Stage 2 Peaches & Bananas Baby Food,5,22,0.00022,0.141935,129.0323
+Organic Pinto Beans,Organic Black Beans,1,67,0.00067,0.183562,14.4083
+Organic Plain Greek Whole Milk Yogurt,Organic Greek Whole Milk Blended Vanilla Bean Yogurt,1,20,0.0002,0.050761,17.5645
+Organic Plain Whole Milk Yogurt,Organic  Whole Milk,1,24,0.00024,0.053215,16.2241
+Organic Powdered Sugar,Organic Unbleached All-Purpose Flour,1,20,0.0002,0.196078,66.4673
+Organic Premium Tomato Paste,Organic Tomato Sauce,1,23,0.00023,0.179688,37.8289
+Organic Raspberry Lowfat Yogurt,"Yogurt, Lowfat, Strawberry",1,69,0.00069,0.423313,153.3742
+Organic Raspberry Lowfat Yogurt,Lowfat Blueberry Yogurt,2,41,0.00041,0.251534,186.3213
+Organic Raspberry Lowfat Yogurt,Organic Peach Lowfat Yogurt,3,34,0.00034,0.208589,154.5103
+Organic Raspberry Lowfat Yogurt,Organic Lowfat Yogurt Banana Vanilla,4,20,0.0002,0.122699,80.1957
+Organic Raw Kombucha Gingerade,Trilogy Kombucha Drink,1,110,0.0011,0.160116,27.2307
+Organic Raw Kombucha Gingerade,Synergy Organic Kombucha Gingerberry,2,83,0.00083,0.120815,37.0599
+Organic Raw Kombucha Gingerade,Enlightened Organic Raw Kombucha,3,61,0.00061,0.088792,38.9438
+Organic Raw Kombucha Gingerade,"Kombucha, Organic Raw, Citrus",4,56,0.00056,0.081514,59.4991
+Organic Raw Kombucha Gingerade,Organic Raw Multigreen Kobmbucha,5,54,0.00054,0.078603,40.5168
+Organic Raw Kombucha Gingerade,Organic & Raw Strawberry Serenity Kombucha,6,38,0.00038,0.055313,24.4748
+Organic Raw Kombucha Gingerade,Synergy Organic & Raw Cosmic Cranberry,7,33,0.00033,0.048035,24.7603
+Organic Raw Kombucha Gingerade,Hibiscus Organic Raw Kombucha,8,20,0.0002,0.029112,59.4124
+Organic Raw Multigreen Kobmbucha,Organic Raw Kombucha Gingerade,1,54,0.00054,0.278351,40.5168
+Organic Raw Multigreen Kobmbucha,Trilogy Kombucha Drink,2,33,0.00033,0.170103,28.9291
+Organic Raw Multigreen Kobmbucha,Enlightened Organic Raw Kombucha,3,26,0.00026,0.134021,58.781
+Organic Raw Multigreen Kobmbucha,Synergy Organic Kombucha Gingerberry,4,20,0.0002,0.103093,31.6236
+Organic Red Bell Pepper,Organic Bell Pepper,1,177,0.00177,0.09736,12.6606
+Organic Red Bell Pepper,Organic Orange Bell Pepper,2,73,0.00073,0.040154,10.6228
+Organic Red Cabbage,Organic Green Cabbage,1,49,0.00049,0.098196,14.6781
+Organic Red Chard Greens,Collard Greens,1,25,0.00025,0.064267,17.7534
+Organic Red Lentils,Organic Garbanzo Beans,1,25,0.00025,0.1,10.3199
+Organic Reduced Fat Milk,Low Fat Vanilla Yogurt,1,33,0.00033,0.028278,10.5909
+Organic Reduced Fat Omega-3 Milk,Whole Organic Omega 3 Milk,1,28,0.00028,0.16568,55.5975
+Organic Roasted Sliced Chicken Breast,Organic Roasted Turkey Breast,1,35,0.00035,0.091864,10.4628
+Organic Roasted Sliced Chicken Breast,Organic Uncured Sliced Black Forest Ham,2,22,0.00022,0.057743,14.2224
+Organic Roasted Turkey Breast,Organic Roasted Sliced Chicken Breast,1,35,0.00035,0.039863,10.4628
+Organic Rosemary,Organic Thyme,1,38,0.00038,0.123779,21.2313
+Organic Rosemary,Thyme,2,21,0.00021,0.068404,39.0879
+Organic Sage,Organic Thyme,1,38,0.00038,0.236025,40.4845
+Organic Shells And White Cheddar,Organic Macaroni Shells & Real Aged Cheddar,1,30,0.0003,0.147059,39.5319
+Organic Shredded Mozzarella,Whole Milk Ricotta Cheese,1,32,0.00032,0.054608,15.1267
+Organic Shredded Mozzarella,Organic Cream Cheese Bar,2,23,0.00023,0.039249,10.7238
+Organic Simply Naked Pita Chips,Roasted Pine Nut Hummus,1,45,0.00045,0.170455,45.5761
+Organic Simply Naked Pita Chips,Clementines,2,41,0.00041,0.155303,15.5148
+Organic Simply Naked Pita Chips,Soda,3,35,0.00035,0.132576,11.7428
+Organic Simply Naked Pita Chips,Organic Tortilla Chips,4,34,0.00034,0.128788,26.6642
+Organic Simply Naked Pita Chips,Trail Mix,5,25,0.00025,0.094697,25.0521
+Organic Simply Naked Pita Chips,0% Greek Strained Yogurt,6,24,0.00024,0.090909,23.9234
+Organic Simply Naked Pita Chips,Cheez-It Cheddar Cracker,7,21,0.00021,0.079545,53.7469
+Organic Simply Naked Pita Chips,Extra Fancy Unsalted Mixed Nuts,8,21,0.00021,0.079545,24.0319
+Organic Skim Milk with DHA Omega-3,Organic Whole Milk with DHA Omega-3,1,20,0.0002,0.11976,27.2803
+Organic Sliced Peaches,Organic Whole Strawberries,1,95,0.00095,0.272989,24.9989
+Organic Sliced Peaches,Frozen Organic Wild Blueberries,2,64,0.00064,0.183908,19.0381
+Organic Sliced Peaches,Organic Frozen Mango Chunks,3,56,0.00056,0.16092,45.3294
+Organic Sliced Peaches,Pineapple Chunks,4,44,0.00044,0.126437,16.5061
+Organic Sliced Peaches,Organic Dark Sweet Cherries,5,29,0.00029,0.083333,33.8753
+Organic Spring Mix,Gourmet Tomato Medley,1,27,0.00027,0.026163,10.7666
+Organic Stage 2 Broccoli Pears & Peas Baby Food,"Happy Baby Spinach, Mango, and Pear Baby Food",1,30,0.0003,0.340909,228.798
+Organic Stage 2 Carrots Baby Food,Sweet Potatoes Stage 2,1,29,0.00029,0.349398,521.4889
+Organic Stage 2 Carrots Baby Food,Organic Stage 2 Winter Squash Baby Food Puree,2,22,0.00022,0.26506,631.0958
+Organic Stage 2 Peaches & Bananas Baby Food,Stage 1 Apples & Strawberries Organic Pureed Baby Food,1,35,0.00035,0.318182,279.1069
+Organic Stage 2 Peaches & Bananas Baby Food,Stage 1 Apples Sweet Potatoes Pumpkin & Blueberries Organic Pureed Baby Food,2,30,0.0003,0.272727,140.5811
+Organic Stage 2 Peaches & Bananas Baby Food,"Organic Pears, Peas and Broccoli Puree Stage 1",3,22,0.00022,0.2,129.0323
+Organic Stage 2 Winter Squash Baby Food Puree,Organic Stage 2 Carrots Baby Food,1,22,0.00022,0.52381,631.0958
+Organic Stage 3 Pear Carrot Apricot Baby Food,Baby Food Stage 2 Blueberry Pear & Purple Carrot,1,26,0.00026,0.265306,85.8596
+Organic Stage 4 Green Bean Pear & Pea Baby Food,Organic Stage 4 Spinach Mango & Pear Baby Food,1,42,0.00042,0.368421,279.1069
+Organic Stage 4 Green Bean Pear & Pea Baby Food,"Sweeet Potato, Apple, Carrot & Cinnamon Organic Superfoods",2,33,0.00033,0.289474,247.4134
+Organic Stage 4 Green Bean Pear & Pea Baby Food,Organic Apple & Butternut Squash Baby Food,3,25,0.00025,0.219298,300.4086
+Organic Stage 4 Spinach Mango & Pear Baby Food,Organic Stage 4 Green Bean Pear & Pea Baby Food,1,42,0.00042,0.318182,279.1069
+Organic Stage 4 Spinach Mango & Pear Baby Food,"Sweeet Potato, Apple, Carrot & Cinnamon Organic Superfoods",2,28,0.00028,0.212121,181.3002
+Organic Stage 4 Spinach Mango & Pear Baby Food,Organic Fiber & Protein Pear Blueberry & Spinach Baby Food,3,22,0.00022,0.166667,175.4386
+Organic Sticks Low Moisture Part Skim Mozzarella String Cheese,Mexican Finely Shredded Cheese,1,20,0.0002,0.017668,10.9738
+Organic Strawana Probugs Kefir,Goo Berry Pie Probugs Kefir,1,43,0.00043,0.219388,114.2645
+Organic Strawana Probugs Kefir,ProBugs Whole Milk Kefir Orange Creamy Crawler,2,25,0.00025,0.127551,159.4388
+Organic Strawana Probugs Kefir,"Kefir Cultured Milk Smoothie, Whole Milk, Sublime Slime Lime",3,20,0.0002,0.102041,154.6073
+Organic Strawberry Banana Fruit Yogurt Smoothie,Organic Fruit Yogurt Smoothie Mixed Berry,1,24,0.00024,0.1875,340.9091
+Organic Strawberry Banana Fruit Yogurt Smoothie,Organic Fruit Yogurt Smoothie Peach Banana,2,22,0.00022,0.171875,464.527
+Organic Strawberry Banana Fruit Yogurt Smoothie,Organic Pear Mango Fruit Yogurt Smoothie,3,22,0.00022,0.171875,440.7051
+Organic Strawberry Banana Fruit Yogurt Smoothie,Apple Blueberry Fruit Yogurt Smoothie,4,20,0.0002,0.15625,381.0976
+Organic Strawberry Fruit Spread,Organic Creamy Peanut Butter,1,28,0.00028,0.077562,13.0797
+Organic Strawberry Smoothie,Wild Berry Smoothie,1,28,0.00028,0.071429,27.4725
+Organic Strawberry Smoothie,Organic AppleApple,2,23,0.00023,0.058673,10.7461
+Organic Strawberry Yogurt & Fruit Snack,Organic Mixed Berry Yogurt & Fruit Snack,1,46,0.00046,0.328571,181.5312
+Organic Strawberry Yogurt & Fruit Snack,Banana & Mango Organic Yogurt & Fruit Snacks ,2,35,0.00035,0.25,268.8172
+Organic Summer Strawberry Bunny Fruit Snacks,Organic Bunny Fruit Snacks Berry Patch,1,69,0.00069,0.166265,35.833
+Organic Summer Strawberry Bunny Fruit Snacks,Organic Bunny Fruit Tropical Treat Fruit Snacks,2,36,0.00036,0.086747,63.319
+Organic Summer Strawberry Bunny Fruit Snacks,Crackers Cheddar Bunnies Snack Packs,3,27,0.00027,0.06506,15.6772
+Organic Sunny Days Apple Snack Bars,Sunny Days Strawberry Snack Bars,1,20,0.0002,0.25974,288.6003
+Organic Super Fruit Punch Juice Drink,Goodness Grapeness Organic Juice Drink,1,26,0.00026,0.134715,85.2627
+Organic Super Fruit Punch Juice Drink,Berry Berry Good Lemonade Organic Juice Drink,2,20,0.0002,0.103627,77.3335
+Organic Tahini,Organic Garbanzo Beans,1,33,0.00033,0.173684,17.9241
+Organic Thyme,Organic Sage,1,38,0.00038,0.06518,40.4845
+Organic Thyme,Organic Rosemary,2,38,0.00038,0.06518,21.2313
+Organic Tomato Basil Pasta Sauce,Spaghetti,1,29,0.00029,0.052632,10.6975
+Organic Tomato Paste,Organic Diced Tomatoes,1,55,0.00055,0.094664,12.9146
+Organic Tomato Paste,Organic No Salt Added Diced Tomatoes,2,35,0.00035,0.060241,16.5953
+Organic Tomato Paste,Tomato Sauce,3,35,0.00035,0.060241,14.5862
+Organic Tomato Paste,Organic Beef Broth,4,24,0.00024,0.041308,17.2837
+Organic Tomato Sauce,Organic Diced Tomatoes,1,41,0.00041,0.086316,11.7757
+Organic Tomato Sauce,Organic Premium Tomato Paste,2,23,0.00023,0.048421,37.8289
+Organic Tortilla Chips,Clementines,1,60,0.0006,0.124224,12.41
+Organic Tortilla Chips,Organic Medium Salsa,2,38,0.00038,0.078675,16.155
+Organic Tortilla Chips,Organic Simply Naked Pita Chips,3,34,0.00034,0.070393,26.6642
+Organic Tortilla Chips,Chunky Guacamole,4,25,0.00025,0.05176,63.901
+Organic Tortilla Chips,Roasted Pine Nut Hummus,5,24,0.00024,0.049689,13.2859
+Organic Tortilla Chips,Organic Guacamole,6,22,0.00022,0.045549,42.9704
+Organic Tortilla Chips,Sweet Kale Salad Mix,7,21,0.00021,0.043478,11.2931
+Organic Unbleached All-Purpose Flour,Light Brown Sugar,1,26,0.00026,0.088136,19.5857
+Organic Unbleached All-Purpose Flour,Organic Unsalted Butter,2,26,0.00026,0.088136,12.6632
+Organic Unbleached All-Purpose Flour,Organic Powdered Sugar,3,20,0.0002,0.067797,66.4673
+Organic Uncured Sliced Black Forest Ham,Organic Roasted Sliced Chicken Breast,1,22,0.00022,0.054187,14.2224
+Organic Unsalted Butter,Organic Unbleached All-Purpose Flour,1,26,0.00026,0.037356,12.6632
+Organic Vanilla Extract,Baking Powder,1,21,0.00021,0.067524,52.3443
+Organic Whole Kernel Sweet Corn No Salt Added,No Salt Added Black Beans,1,63,0.00063,0.147196,16.337
+Organic Whole Milk Strawberry Beet Berry Yogurt Pouch,Yotoddler Organic Pear Spinach Mango Yogurt,1,84,0.00084,0.422111,228.1679
+Organic Whole Milk Strawberry Beet Berry Yogurt Pouch,Blueberry Whole Milk Yogurt Pouch,2,65,0.00065,0.326633,206.7299
+Organic Whole Milk Strawberry Beet Berry Yogurt Pouch,Yo Baby Organic Vanilla Yogurt,3,28,0.00028,0.140704,121.2961
+Organic Whole Milk with DHA Omega-3,2% Reduced Fat DHA Omega-3 Reduced Fat Milk,1,26,0.00026,0.059226,12.7641
+Organic Whole Milk with DHA Omega-3,Organic Skim Milk with DHA Omega-3,2,20,0.0002,0.045558,27.2803
+Organic Whole Strawberries,Frozen Organic Wild Blueberries,1,229,0.00229,0.209707,21.7088
+Organic Whole Strawberries,Organic Frozen Mango Chunks,2,100,0.001,0.091575,25.7958
+Organic Whole Strawberries,Pineapple Chunks,3,99,0.00099,0.090659,11.8354
+Organic Whole Strawberries,Organic Sliced Peaches,4,95,0.00095,0.086996,24.9989
+Organic Whole Strawberries,Mango Chunks,5,65,0.00065,0.059524,10.4245
+Organic Whole Strawberries,Organic Dark Sweet Cherries,6,34,0.00034,0.031136,12.6567
+Organic Whole Strawberries,Organic Mango Chunks,7,33,0.00033,0.03022,12.4361
+Organic Whole Strawberries,Frozen Peaches,8,29,0.00029,0.026557,14.6723
+Organic Yellow Mustard,Organic Ketchup,1,24,0.00024,0.118812,23.8578
+Organic Yellow Peaches,Organic Nectarine,1,73,0.00073,0.105339,26.8722
+Organic Yellow Peaches,Organic Large White Flesh Peach,2,24,0.00024,0.034632,21.7812
+Organic Yellow Peaches,Organic Black Plum,3,20,0.0002,0.02886,17.3856
+Organic Yellow Squash,Organic Zucchini,1,180,0.0018,0.477454,13.7753
+Organic Yellow Squash,Globe Eggplant,2,26,0.00026,0.068966,12.7008
+Organic Yellow Zucchini,Organic Zucchini,1,36,0.00036,0.553846,15.9794
+Organic YoKids Smoothie Strawberry Banana Lowfat Yogurt,Organic YoKids Very Berry Smoothies,1,29,0.00029,0.118852,43.857
+Organic YoKids Very Berry Smoothies,Organic YoKids Smoothie Strawberry Banana Lowfat Yogurt,1,29,0.00029,0.107011,43.857
+Organic Zucchini,Organic Yellow Squash,1,180,0.0018,0.051933,13.7753
+Organic Zucchini,Yellow Straightneck Squash,2,71,0.00071,0.020485,10.6138
+Organic Zucchini,Organic Yellow Zucchini,3,36,0.00036,0.010387,15.9794
+Original Beef Jerky,Soda,1,33,0.00033,0.160976,14.2582
+Original Beef Jerky,Clementines,2,32,0.00032,0.156098,15.5942
+Original Beef Jerky,Trail Mix,3,25,0.00025,0.121951,32.2622
+Original Beef Jerky,0% Greek Strained Yogurt,4,22,0.00022,0.107317,28.2413
+Original Kombucha,Pink Lady Apple Kombucha,1,21,0.00021,0.333333,193.7984
+Original Mountain Blueberry Low Fat Yogurt,Original Strawberry Low Fat Yogurt,1,24,0.00024,0.369231,229.3359
+Original Orange Juice,Apple Juice,1,27,0.00027,0.034483,12.631
+Original Potato Chips,French Onion Dip,1,22,0.00022,0.167939,151.2963
+Original Rice Krispies Treats,Mixed Fruit Fruit Snacks,1,30,0.0003,0.206897,65.8906
+Original Rice Krispies Treats,Chocolate Chip Cookies,2,24,0.00024,0.165517,38.4031
+Original Rice Krispies Treats,Clementines,3,22,0.00022,0.151724,15.1573
+Original Rice Krispies Treats,Soda,4,22,0.00022,0.151724,13.4388
+Original Rice Krispies Treats,Crunchy Oats 'n Honey Granola Bars,5,20,0.0002,0.137931,56.7617
+Original Rice Krispies Treats,Trail Mix,6,20,0.0002,0.137931,36.4897
+Original Rice Pilaf Mix,Garlic Couscous,1,20,0.0002,0.06734,31.6151
+Original Strawberry Banana Yogurt,Original Strawberry Low Fat Yogurt,1,30,0.0003,0.365854,227.2383
+Original Strawberry Low Fat Yogurt,Harvest Peach Yogurt,1,43,0.00043,0.267081,275.341
+Original Strawberry Low Fat Yogurt,Original Strawberry Banana Yogurt,2,30,0.0003,0.186335,227.2383
+Original Strawberry Low Fat Yogurt,Original Mountain Blueberry Low Fat Yogurt,3,24,0.00024,0.149068,229.3359
+Original Strawberry Low Fat Yogurt,Mixed Berry Yogurt,4,20,0.0002,0.124224,225.8611
+Original Taco Seasoning Mix,Roma Tomato,1,20,0.0002,0.16129,11.8683
+Original Whipped Cream Cheese,Deluxe Plain Bagels,1,22,0.00022,0.063037,43.7759
+Original Whipped Cream Cheese,Plain Pre-Sliced Bagels,2,22,0.00022,0.063037,20.4666
+Packaged Grape Tomatoes,Hass Avocados,1,116,0.00116,0.252723,15.2151
+Packaged Grape Tomatoes,Baby Cucumbers,2,108,0.00108,0.235294,48.216
+Packaged Grape Tomatoes,Raspberries,3,91,0.00091,0.198257,10.3367
+Packaged Grape Tomatoes,Seedless Cucumbers,4,81,0.00081,0.176471,39.1287
+Packaged Grape Tomatoes,Rainbow Bell Peppers,5,74,0.00074,0.16122,40.6096
+Packaged Grape Tomatoes,Clementines,6,62,0.00062,0.135076,13.4941
+Packaged Grape Tomatoes,Blackberries,7,46,0.00046,0.100218,14.4615
+Packaged Grape Tomatoes,Sweet Kale Salad Mix,8,43,0.00043,0.093682,24.333
+Packaged Grape Tomatoes,Fresh Asparagus,9,34,0.00034,0.074074,35.7846
+Packaged Grape Tomatoes,Apples,10,33,0.00033,0.071895,18.7228
+Packaged Grape Tomatoes,Green Seedless Grapes,11,30,0.0003,0.065359,16.3399
+Packaged Grape Tomatoes,Roasted Pine Nut Hummus,12,28,0.00028,0.061002,16.3107
+Packaged Grape Tomatoes,Fat Free Skim Milk,13,24,0.00024,0.052288,19.2943
+Packaged Grape Tomatoes,Broccoli Florettes,14,23,0.00023,0.050109,21.4141
+Packaged Grape Tomatoes,Organic Low Fat Milk,15,23,0.00023,0.050109,17.7063
+Packaged Grape Tomatoes,Celery Sticks,16,20,0.0002,0.043573,19.4522
+Packaged Grape Tomatoes,Cauliflower Florets,17,20,0.0002,0.043573,16.6946
+Parmesan Couscous Mix,Garlic Couscous,1,20,0.0002,0.166667,78.2473
+Passionfruit Sparkling Water,Grapefruit Sparkling Water,1,39,0.00039,0.148855,29.8906
+Passionfruit Sparkling Water,Orange Sparkling Water,2,38,0.00038,0.145038,30.7937
+Passionfruit Sparkling Water,Peach-Pear Sparkling Water,3,32,0.00032,0.122137,125.9149
+Passionfruit Sparkling Water,Kiwi Sandia Sparkling Water,4,31,0.00031,0.118321,37.3251
+Passionfruit Sparkling Water,Blackberry Cucumber Sparkling Water,5,31,0.00031,0.118321,31.2192
+Passionfruit Sparkling Water,Lemon Sparkling Water,6,28,0.00028,0.10687,32.9846
+Passionfruit Sparkling Water,Curate Cherry Lime Sparkling Water,7,20,0.0002,0.076336,26.5055
+Peach Pear Flavored Sparkling Water,Sparkling Water Grapefruit,1,203,0.00203,0.307576,12.3723
+Peach Pear Flavored Sparkling Water,Lime Sparkling Water,2,147,0.00147,0.222727,14.2136
+Peach Pear Flavored Sparkling Water,Sparkling Lemon Water,3,125,0.00125,0.189394,17.4557
+Peach Pear Flavored Sparkling Water,Sparkling Water Berry,4,117,0.00117,0.177273,30.83
+Peach Pear Flavored Sparkling Water,Pure Sparkling Water,5,75,0.00075,0.113636,11.703
+Peach Pear Flavored Sparkling Water,Blackberry Cucumber Sparkling Water,6,48,0.00048,0.072727,19.1893
+Peach Pear Flavored Sparkling Water,Cran Raspberry Sparkling Water,7,36,0.00036,0.054545,16.0428
+Peach Pear Flavored Sparkling Water,Orange Sparkling Water,8,36,0.00036,0.054545,11.5808
+Peach Pear Flavored Sparkling Water,Kiwi Sandia Sparkling Water,9,35,0.00035,0.05303,16.7288
+Peach Pear Flavored Sparkling Water,Curate Melon Pomelo Sparking Water,10,33,0.00033,0.05,21.5517
+Peach Pear Flavored Sparkling Water,All Natural Apricot Sparkling Water,11,28,0.00028,0.042424,20.8986
+Peach Pear Flavored Sparkling Water,Coconut Flavored Sparkling Water,12,24,0.00024,0.036364,31.348
+Peach Pear Flavored Sparkling Water,Tangerine,13,23,0.00023,0.034848,22.3388
+Peach Yoghurt,Mango Yoghurt,1,42,0.00042,0.344262,301.9845
+Peach Yoghurt,Blueberry Yoghurt,2,42,0.00042,0.344262,103.0725
+Peach Yoghurt,Raspberry Yoghurt,3,39,0.00039,0.319672,105.5024
+Peach Yoghurt,Strawberry Rhubarb Yoghurt,4,38,0.00038,0.311475,101.4578
+Peach Yoghurt,Lemon Yogurt,5,31,0.00031,0.254098,84.1385
+Peach Yoghurt,Tart Cherry Yoghurt,6,26,0.00026,0.213115,119.0585
+Peach Yoghurt,Coconut Yoghurt,7,24,0.00024,0.196721,102.9955
+Peach Yoghurt,Honey Yoghurt,8,22,0.00022,0.180328,61.7561
+Peach on the Bottom Nonfat Greek Yogurt,Strawberry on the Bottom Nonfat Greek Yogurt,1,87,0.00087,0.30742,127.5604
+Peach on the Bottom Nonfat Greek Yogurt,Blueberry on the Bottom Nonfat Greek Yogurt,2,77,0.00077,0.272085,132.7243
+Peach on the Bottom Nonfat Greek Yogurt,Non Fat Black Cherry on the Bottom Greek Yogurt,3,59,0.00059,0.208481,155.5825
+Peach on the Bottom Nonfat Greek Yogurt,Raspberry on the Bottom Nonfat Greek Yogurt,4,52,0.00052,0.183746,111.361
+Peach on the Bottom Nonfat Greek Yogurt,Low-Fat Mango on the Bottom Greek Yogurt,5,43,0.00043,0.151943,124.5438
+Peach on the Bottom Nonfat Greek Yogurt,Pineapple on the Bottom Greek Yogurt,6,36,0.00036,0.127208,120.008
+Peach on the Bottom Nonfat Greek Yogurt,Low-Fat Strawberry Banana on the Bottom Greek Yogurt,7,35,0.00035,0.123675,88.9748
+Peach on the Bottom Nonfat Greek Yogurt,Pomegranate on the Bottom Non-Fat Greek Yogurt,8,21,0.00021,0.074205,121.6475
+"Peach,  Apricot & Banana Stage 2 Baby Food",Baby Food Stage 2 Blueberry Pear & Purple Carrot,1,57,0.00057,0.367742,119.0103
+"Peach,  Apricot & Banana Stage 2 Baby Food",Baby Food Stage 2 Pumpkin Banana,2,43,0.00043,0.277419,187.4455
+"Peach,  Apricot & Banana Stage 2 Baby Food",Pear & Mango Stage 2 Baby Food,3,40,0.0004,0.258065,206.4516
+"Peach,  Apricot & Banana Stage 2 Baby Food",Spinach Peas & Pear Stage 2 Baby Food,4,35,0.00035,0.225806,91.4196
+"Peach,  Apricot & Banana Stage 2 Baby Food",Apple and Carrot Stage 2 Baby Food,5,29,0.00029,0.187097,154.6254
+"Peach,  Apricot & Banana Stage 2 Baby Food",Broccoli & Apple Stage 2 Baby Food,6,28,0.00028,0.180645,72.8408
+Peach-Pear Sparkling Water,Grapefruit Sparkling Water,1,39,0.00039,0.402062,80.7353
+Peach-Pear Sparkling Water,Passionfruit Sparkling Water,2,32,0.00032,0.329897,125.9149
+Peanut Butter & Jelly Fruit & Nut Food Bar,Blueberry Muffin Bar,1,23,0.00023,0.267442,136.4499
+Peanut Butter & Jelly Fruit & Nut Food Bar,Apple Pie Fruit & Nut Food Bar,2,22,0.00022,0.255814,96.1707
+Peanut Butter & Jelly Fruit & Nut Food Bar,Peanut Butter Chocolate Chip Fruit & Nut Food Bar,3,21,0.00021,0.244186,104.353
+Peanut Butter Bar,Almond Butter,1,34,0.00034,0.22973,244.3933
+Peanut Butter Chocolate Chip Fruit & Nut Food Bar,Peanut Butter Cookie,1,38,0.00038,0.162393,107.5451
+Peanut Butter Chocolate Chip Fruit & Nut Food Bar,Apple Pie Fruit & Nut Food Bar,2,29,0.00029,0.123932,46.5908
+Peanut Butter Chocolate Chip Fruit & Nut Food Bar,Blueberry Muffin Bar,3,25,0.00025,0.106838,54.509
+Peanut Butter Chocolate Chip Fruit & Nut Food Bar,Cherry Pie Fruit & Nut Bar,4,22,0.00022,0.094017,50.5468
+Peanut Butter Chocolate Chip Fruit & Nut Food Bar,Peanut Butter & Jelly Fruit & Nut Food Bar,5,21,0.00021,0.089744,104.353
+Peanut Butter Chocolate Chip Fruit & Nut Food Bar,Lemon Fruit & Nut Food Bar,6,20,0.0002,0.08547,64.2632
+Peanut Butter Chocolate Chip Macrobar,Peanut Butter Protein Replenishment Macrobar,1,21,0.00021,0.196262,446.0493
+Peanut Butter Cookie,Peanut Butter Chocolate Chip Fruit & Nut Food Bar,1,38,0.00038,0.251656,107.5451
+Peanut Butter Cookie,Blueberry Muffin Bar,2,29,0.00029,0.192053,97.9862
+Peanut Butter Cookie,Coconut Cream Pie,3,26,0.00026,0.172185,113.2799
+Peanut Butter Cookie,Apple Pie Fruit & Nut Food Bar,4,25,0.00025,0.165563,62.2417
+Peanut Butter Cookie,Cherry Pie Fruit & Nut Bar,5,21,0.00021,0.139073,74.7703
+Peanut Butter Egg White Protein Bar,Chocolate Sea Salt,1,32,0.00032,0.405063,271.8546
+Peanut Butter Egg White Protein Bar,Coconut  Chocolate Bar,2,27,0.00027,0.341772,328.6271
+Peanut Butter Protein Replenishment Macrobar,Peanut Butter Chocolate Chip Macrobar,1,21,0.00021,0.477273,446.0493
+Pear & Mango Stage 2 Baby Food,"Peach,  Apricot & Banana Stage 2 Baby Food",1,40,0.0004,0.32,206.4516
+Pear & Mango Stage 2 Baby Food,Baby Food Stage 2 Blueberry Pear & Purple Carrot,2,35,0.00035,0.28,90.6149
+Pear & Mango Stage 2 Baby Food,Apple and Carrot Stage 2 Baby Food,3,30,0.0003,0.24,198.3471
+Pear & Mango Stage 2 Baby Food,Baby Food Stage 2 Pumpkin Banana,4,30,0.0003,0.24,162.1622
+Pear & Mango Stage 2 Baby Food,Spinach Peas & Pear Stage 2 Baby Food,5,25,0.00025,0.2,80.9717
+Pear & Mango Stage 2 Baby Food,Broccoli & Apple Stage 2 Baby Food,6,24,0.00024,0.192,77.4194
+Pear Kiwi & Kale Baby Food,Organic Fiber & Protein Pear Blueberry & Spinach Baby Food,1,28,0.00028,0.424242,446.571
+Pear Kiwi & Kale Baby Food,"Fiber & Protein Organic Pears, Raspberries, Butternut Squash & Carrots Snack",2,22,0.00022,0.333333,462.963
+Pears,Clementines,1,22,0.00022,0.349206,34.8857
+"Pears, Kale & Spinach Organic Baby Food","Apples, Kale & Avocados Organic Baby Food",1,32,0.00032,0.457143,502.3548
+"Pears, Kale & Spinach Organic Baby Food","Apples, Pumpkin & Carrots Organic Baby Food",2,25,0.00025,0.357143,714.2857
+"Pears, Kale & Spinach Organic Baby Food","Apples, Guavas & Beets Organic Baby Food",3,21,0.00021,0.3,517.2414
+Penne Rigate,Spaghetti,1,24,0.00024,0.083333,16.9377
+Penne Rigate #41 Pasta,Fusilli No. 34,1,20,0.0002,0.093897,42.1061
+Pesto Tortellini  Bowls,Broccoli & Cheddar Bake Meal Bowl,1,37,0.00037,0.127586,54.062
+Pesto Tortellini  Bowls,Macaroni & Cheese,2,34,0.00034,0.117241,19.1571
+Pesto Tortellini  Bowls,Cheese Ravioli with Sauce Bowls,3,23,0.00023,0.07931,68.371
+Petite Brussels Sprouts,Frozen Broccoli Florets,1,24,0.00024,0.16,30.0752
+Philadelphia Cream Cheese Spread,Presliced Everything Bagels,1,20,0.0002,0.127389,49.3754
+Pineapple Apple Mint Organic Cold Pressed Juicd,Lemon Cayenne Agave Cold Pressed Juice Beverage,1,26,0.00026,0.270833,276.3605
+Pineapple Apple Mint Organic Cold Pressed Juicd,"Juice Beverage, Cold Pressed, Kale Apple Ginger Romaine Spinach Cucumber Celery Parsley Lemon",2,22,0.00022,0.229167,88.4813
+Pineapple Chunks,Mango Chunks,1,100,0.001,0.130548,22.8631
+Pineapple Chunks,Organic Whole Strawberries,2,99,0.00099,0.129243,11.8354
+Pineapple Chunks,Organic Frozen Mango Chunks,3,50,0.0005,0.065274,18.3871
+Pineapple Chunks,Organic Sliced Peaches,4,44,0.00044,0.057441,16.5061
+Pineapple Chunks,Frozen Peaches,5,33,0.00033,0.043081,23.8016
+Pineapple Chunks,Whole Strawberries,6,28,0.00028,0.036554,12.1038
+Pineapple Strawberry Sparkling Water,Curate Cherry Lime Sparkling Water,1,29,0.00029,0.367089,127.4613
+Pineapple Strawberry Sparkling Water,Kiwi Sandia Sparkling Water,2,22,0.00022,0.278481,87.8489
+Pineapple Yogurt 2%,Total 2% Lowfat Greek Strained Yogurt with Peach,1,25,0.00025,0.352113,55.5383
+Pineapple Yogurt 2%,Total 2% Greek Strained Yogurt with Cherry 5.3 oz,2,21,0.00021,0.295775,50.9956
+Pineapple on the Bottom Greek Yogurt,Peach on the Bottom Nonfat Greek Yogurt,1,36,0.00036,0.339623,120.008
+Pineapple on the Bottom Greek Yogurt,Low-Fat Mango on the Bottom Greek Yogurt,2,29,0.00029,0.273585,224.2499
+Pineapple on the Bottom Greek Yogurt,Non Fat Black Cherry on the Bottom Greek Yogurt,3,28,0.00028,0.264151,197.1276
+Pineapple on the Bottom Greek Yogurt,Low-Fat Strawberry Banana on the Bottom Greek Yogurt,4,20,0.0002,0.188679,135.7405
+Pineapple on the Bottom Greek Yogurt,Strawberry on the Bottom Nonfat Greek Yogurt,5,20,0.0002,0.188679,78.2901
+Pink Grapefruit,Orange Mango Sparkling Water,1,23,0.00023,0.365079,640.4901
+Pink Lady Apple Kombucha,Original Kombucha,1,21,0.00021,0.122093,193.7984
+Pink Lady Apples,Clementines,1,51,0.00051,0.337748,33.7411
+Pink Lady Apples,Raspberries,2,30,0.0003,0.198675,10.3585
+Pinot Noir,Sauvignon Blanc,1,20,0.0002,0.140845,54.3803
+Pinto Beans No Salt Added,No Salt Added Black Beans,1,26,0.00026,0.208,23.0855
+Pita Chips Simply Naked,Roasted Red Pepper Hummus,1,22,0.00022,0.059299,10.2417
+Pizza Sauce,Shredded Mozzarella,1,21,0.00021,0.132911,18.7463
+Plain Almond Milk Yogurt,Vanilla Almond Milk Yogurt,1,26,0.00026,0.203125,111.6071
+Plain Almond Milk Yogurt,Almond Milk Strawberry Yogurt,2,23,0.00023,0.179688,85.9749
+Plain Bagelettes,Whipped Cream Cheese,1,30,0.0003,0.188679,18.8303
+Plain Pre-Sliced Bagels,Presliced Everything Bagels,1,27,0.00027,0.087662,33.9777
+Plain Pre-Sliced Bagels,Original Whipped Cream Cheese,2,22,0.00022,0.071429,20.4666
+Plastic Spoons,Compostable Forks,1,20,0.0002,0.277778,555.5556
+Plus Cranberry Almond + Antioxidants with Macadamia Nuts Bar,Fruit & Nut Bar Blueberry Vanilla & Cashew,1,21,0.00021,0.233333,370.3704
+Poblano Pepper,Jalapeno Peppers,1,42,0.00042,0.213198,15.8748
+Pomegranate on the Bottom Non-Fat Greek Yogurt,Peach on the Bottom Nonfat Greek Yogurt,1,21,0.00021,0.344262,121.6475
+Popcorn,Soda,1,42,0.00042,0.221053,19.5795
+Popcorn,Clementines,2,37,0.00037,0.194737,19.4542
+Popcorn,Trail Mix,3,23,0.00023,0.121053,32.0245
+Potato Hot Dog Buns,Organic Beef Hot Dogs,1,27,0.00027,0.254717,46.3965
+Presliced Everything Bagels,Plain Pre-Sliced Bagels,1,27,0.00027,0.104651,33.9777
+Presliced Everything Bagels,Cinnamon Raisin Swirl Pre-Sliced Bagels,2,23,0.00023,0.089147,76.1943
+Presliced Everything Bagels,Philadelphia Cream Cheese Spread,3,20,0.0002,0.077519,49.3754
+ProBugs Whole Milk Kefir Orange Creamy Crawler,Organic Strawana Probugs Kefir,1,25,0.00025,0.3125,159.4388
+ProBugs Whole Milk Kefir Orange Creamy Crawler,Goo Berry Pie Probugs Kefir,2,20,0.0002,0.25,130.2083
+Pub Mix,Trail Mix,1,38,0.00038,0.260274,68.8555
+Pub Mix,Soda,2,31,0.00031,0.212329,18.8068
+Pub Mix,Clementines,3,29,0.00029,0.19863,19.8432
+Pub Mix,0% Greek Strained Yogurt,4,22,0.00022,0.150685,39.6539
+Pub Mix,Cheez-It Cheddar Cracker,5,20,0.0002,0.136986,92.5583
+Pub Mix,Crunchy Oats 'n Honey Granola Bars,6,20,0.0002,0.136986,56.373
+Pub Mix,Extra Fancy Unsalted Mixed Nuts,7,20,0.0002,0.136986,41.3856
+Pumpkin & Spinach Stage 2 Baby Food,Squash & Sweet Peas Stage 2,1,21,0.00021,0.304348,390.1895
+Pure Sparkling Water,Sparkling Lemon Water,1,152,0.00152,0.15654,14.4276
+Pure Sparkling Water,Peach Pear Flavored Sparkling Water,2,75,0.00075,0.07724,11.703
+Pure Sparkling Water,Sparkling Water Berry,3,69,0.00069,0.071061,12.3584
+Pure Sparkling Water,Cran Raspberry Sparkling Water,4,34,0.00034,0.035015,10.2987
+Rainbow Bell Peppers,Seedless Cucumbers,1,74,0.00074,0.186398,41.3299
+Rainbow Bell Peppers,Packaged Grape Tomatoes,2,74,0.00074,0.186398,40.6096
+Rainbow Bell Peppers,Hass Avocados,3,74,0.00074,0.186398,11.222
+Rainbow Bell Peppers,Baby Cucumbers,4,67,0.00067,0.168766,34.5831
+Rainbow Bell Peppers,Fresh Asparagus,5,38,0.00038,0.095718,46.2405
+Rainbow Bell Peppers,Romaine Hearts,6,37,0.00037,0.093199,11.0034
+Rainbow Bell Peppers,Broccoli Florettes,7,31,0.00031,0.078086,33.3699
+Rainbow Bell Peppers,Sinfully Sweet Campari Tomatoes,8,31,0.00031,0.078086,15.6484
+Rainbow Bell Peppers,Sweet Kale Salad Mix,9,30,0.0003,0.075567,19.6277
+Rainbow Bell Peppers,Organic Crimini Mushrooms,10,22,0.00022,0.055416,40.4494
+Rainbow Bell Peppers,Organic Low Fat Milk,11,22,0.00022,0.055416,19.5815
+Raspberries,Blackberries,1,172,0.00172,0.089677,12.9404
+Raspberries,Packaged Grape Tomatoes,2,91,0.00091,0.047445,10.3367
+Raspberries,Golden Pineapple,3,32,0.00032,0.016684,10.6268
+Raspberries,Pink Lady Apples,4,30,0.0003,0.015641,10.3585
+Raspberries,Organic Blueberries Clamshell,5,22,0.00022,0.01147,20.4826
+Raspberry Essence Water,Unsweetened Blackberry Water,1,43,0.00043,0.651515,658.0961
+Raspberry Essence Water,Unsweetened Watermelon Water,2,29,0.00029,0.439394,340.6155
+Raspberry Lemonade,Lemonade,1,24,0.00024,0.149068,22.5179
+Raspberry On The Bottom Cream Top Yogurt,Cream Top Strawberry on the Bottom Yogurt,1,21,0.00021,0.552632,497.8663
+Raspberry Preserves,Strawberry Preserves,1,26,0.00026,0.072022,15.0674
+Raspberry Yoghurt,Blueberry Yoghurt,1,114,0.00114,0.376238,112.646
+Raspberry Yoghurt,Strawberry Rhubarb Yoghurt,2,73,0.00073,0.240924,78.4769
+Raspberry Yoghurt,Lemon Yogurt,3,59,0.00059,0.194719,64.4766
+Raspberry Yoghurt,Honey Yoghurt,4,46,0.00046,0.151815,51.9915
+Raspberry Yoghurt,Mango Yoghurt,5,40,0.0004,0.132013,115.8011
+Raspberry Yoghurt,Peach Yoghurt,6,39,0.00039,0.128713,105.5024
+Raspberry Yoghurt,Coconut Yoghurt,7,34,0.00034,0.112211,58.7493
+Raspberry Yoghurt,Tart Cherry Yoghurt,8,32,0.00032,0.105611,59.0003
+Raspberry on the Bottom Nonfat Greek Yogurt,Blueberry on the Bottom Nonfat Greek Yogurt,1,55,0.00055,0.333333,162.6016
+Raspberry on the Bottom Nonfat Greek Yogurt,Peach on the Bottom Nonfat Greek Yogurt,2,52,0.00052,0.315152,111.361
+Raspberry on the Bottom Nonfat Greek Yogurt,Strawberry on the Bottom Nonfat Greek Yogurt,3,49,0.00049,0.29697,123.2239
+Raspberry on the Bottom Nonfat Greek Yogurt,Low-Fat Mango on the Bottom Greek Yogurt,4,34,0.00034,0.206061,168.9021
+Raspberry on the Bottom Nonfat Greek Yogurt,Low-Fat Strawberry Banana on the Bottom Greek Yogurt,5,31,0.00031,0.187879,135.1646
+Raspberry on the Bottom Nonfat Greek Yogurt,Non Fat Black Cherry on the Bottom Greek Yogurt,6,30,0.0003,0.181818,135.6852
+Red Delicious Apples,Clementines,1,21,0.00021,0.272727,27.2455
+Red Plums,Black Plum,1,33,0.00033,0.115789,36.5266
+Red Plums,Large Yellow Flesh Nectarine,2,25,0.00025,0.087719,17.2676
+Reduced Fat 2% Milk,Clementines,1,53,0.00053,0.105368,10.5263
+Reduced Fat 2% Milk,Apples,2,31,0.00031,0.06163,16.0495
+Reduced Fat 2% Milk,Cherrios Honey Nut,3,26,0.00026,0.05169,21.5374
+Reduced Fat 2% Milk,0% Greek Strained Yogurt,4,24,0.00024,0.047714,12.5562
+Roasted Pine Nut Hummus,Organic Simply Naked Pita Chips,1,45,0.00045,0.120321,45.5761
+Roasted Pine Nut Hummus,Clementines,2,39,0.00039,0.104278,10.4174
+Roasted Pine Nut Hummus,Baby Cucumbers,3,30,0.0003,0.080214,16.4373
+Roasted Pine Nut Hummus,Packaged Grape Tomatoes,4,28,0.00028,0.074866,16.3107
+Roasted Pine Nut Hummus,Organic Tortilla Chips,5,24,0.00024,0.064171,13.2859
+Roasted Pine Nut Hummus,Mixed Fruit Fruit Snacks,6,20,0.0002,0.053476,17.0306
+Roasted Pine Nut Hummus,Trail Mix,7,20,0.0002,0.053476,14.1471
+Roasted Red Pepper Hummus,Pita Chips Simply Naked,1,22,0.00022,0.037997,10.2417
+Roasted Turkey Breast,Green Tea With Ginseng and Honey,1,20,0.0002,0.036969,10.2406
+Roma Tomato,Hass Avocado Bag,1,22,0.00022,0.016188,10.2458
+Roma Tomato,Original Taco Seasoning Mix,2,20,0.0002,0.014717,11.8683
+Romaine Hearts,Seedless Cucumbers,1,46,0.00046,0.054309,12.042
+Romaine Hearts,Rainbow Bell Peppers,2,37,0.00037,0.043684,11.0034
+Rosemary & Olive Oil Quinoa Blend,Garlic Couscous,1,23,0.00023,0.212963,99.9826
+Salsa Con Queso Medium,Scoops! Tortilla Chips,1,20,0.0002,0.173913,61.4534
+Sauvignon Blanc,Cabernet Sauvignon,1,31,0.00031,0.119691,58.6721
+Sauvignon Blanc,Chardonnay,2,23,0.00023,0.088803,40.1824
+Sauvignon Blanc,Pinot Noir,3,20,0.0002,0.07722,54.3803
+Scoops! Tortilla Chips,Salsa Con Queso Medium,1,20,0.0002,0.070671,61.4534
+Sea Salt & Vinegar Potato Chips,Backyard Barbeque Potato Chips,1,36,0.00036,0.079121,32.6946
+Sea Salt & Vinegar Potato Chips,Jalapeno Potato Chips,2,30,0.0003,0.065934,33.8123
+Sea Salt Caramel Gelato,Mediterranean Mint Gelato,1,21,0.00021,0.09633,40.8179
+Seedless Cucumbers,Hass Avocados,1,85,0.00085,0.18847,11.3468
+Seedless Cucumbers,Packaged Grape Tomatoes,2,81,0.00081,0.179601,39.1287
+Seedless Cucumbers,Rainbow Bell Peppers,3,74,0.00074,0.16408,41.3299
+Seedless Cucumbers,Romaine Hearts,4,46,0.00046,0.101996,12.042
+Seedless Cucumbers,Fresh Asparagus,5,35,0.00035,0.077605,37.4905
+Seedless Cucumbers,Blackberries,6,35,0.00035,0.077605,11.1985
+Seedless Cucumbers,Sweet Kale Salad Mix,7,30,0.0003,0.066519,17.2776
+Seedless Cucumbers,Sinfully Sweet Campari Tomatoes,8,30,0.0003,0.066519,13.3304
+Seedless Cucumbers,Broccoli Florettes,9,23,0.00023,0.050998,21.7939
+Seedless Cucumbers,Organic Low Fat Milk,10,20,0.0002,0.044346,15.6699
+Seedless Cucumbers,Apples,11,20,0.0002,0.044346,11.5484
+Serrano Chile Peppers,Bunched Cilantro,1,47,0.00047,0.152597,10.1935
+Shallot,Garlic,1,82,0.00082,0.134647,11.2299
+Sharp Cheddar Cheese,Monterey Jack Cheese,1,24,0.00024,0.025424,12.1065
+Shells & Real Aged Cheddar Macaroni & Cheese,Macaroni Shells & White Cheddar Cheese,1,44,0.00044,0.169884,60.6729
+Shells & Real Aged Cheddar Macaroni & Cheese,Bunny Pasta with Yummy Cheese Macaroni & Cheese,2,21,0.00021,0.081081,28.7522
+Shredded Mexican Blend Cheese,Hass Avocados,1,20,0.0002,0.17094,10.2914
+Shredded Mozzarella,Whole Milk Ricotta Cheese,1,49,0.00049,0.069111,19.1444
+Shredded Mozzarella,Marinara Pasta Sauce,2,37,0.00037,0.052186,14.1426
+Shredded Mozzarella,Uncured Pepperoni,3,28,0.00028,0.039492,15.0161
+Shredded Mozzarella,No Boil Lasagna,4,26,0.00026,0.036671,40.746
+Shredded Mozzarella,Pizza Sauce,5,21,0.00021,0.029619,18.7463
+Sinfully Sweet Campari Tomatoes,Baby Cucumbers,1,52,0.00052,0.104208,21.3542
+Sinfully Sweet Campari Tomatoes,Rainbow Bell Peppers,2,31,0.00031,0.062124,15.6484
+Sinfully Sweet Campari Tomatoes,Seedless Cucumbers,3,30,0.0003,0.06012,13.3304
+Sinfully Sweet Campari Tomatoes,Fresh Asparagus,4,23,0.00023,0.046092,22.2668
+Slim Can Pink Grapefruit Natural Mineral Water,Lime Slim Can,1,22,0.00022,0.122222,145.5026
+Slim Can Pink Grapefruit Natural Mineral Water,Sparkling Natural Spring Water,2,22,0.00022,0.122222,56.3236
+Small Hass Avocado,Large Grade AA Organic Eggs,1,30,0.0003,0.018193,13.4762
+Small Hass Avocado,Fresh Spinach,2,21,0.00021,0.012735,15.1607
+Soda,Zero Calorie Cola,1,130,0.0013,0.115146,44.287
+Soda,Trail Mix,2,87,0.00087,0.077059,20.3861
+Soda,0% Greek Strained Yogurt,3,66,0.00066,0.058459,15.3839
+Soda,Extra Fancy Unsalted Mixed Nuts,4,63,0.00063,0.055802,16.8585
+Soda,Apples,5,49,0.00049,0.043401,11.3024
+Soda,Mixed Fruit Fruit Snacks,6,46,0.00046,0.040744,12.9758
+Soda,Popcorn,7,42,0.00042,0.037201,19.5795
+Soda,Mozzarella String Cheese,8,42,0.00042,0.037201,11.3418
+Soda,Orange & Lemon Flavor Variety Pack Sparkling Fruit Beverage,9,40,0.0004,0.03543,26.6388
+Soda,Crunchy Oats 'n Honey Granola Bars,10,39,0.00039,0.034544,14.2156
+Soda,Milk Chocolate Almonds,11,35,0.00035,0.031001,18.3437
+Soda,Organic Simply Naked Pita Chips,12,35,0.00035,0.031001,11.7428
+Soda,Original Beef Jerky,13,33,0.00033,0.029229,14.2582
+Soda,Organic Coconut Water,14,32,0.00032,0.028344,19.0226
+Soda,Drinking Water,15,32,0.00032,0.028344,16.4789
+Soda,Mineral Water,16,32,0.00032,0.028344,15.8345
+Soda,Cheez-It Baked Snack Crackers,17,31,0.00031,0.027458,26.1504
+Soda,Pub Mix,18,31,0.00031,0.027458,18.8068
+Soda,Energy Drink,19,30,0.0003,0.026572,13.22
+Soda,Nutri Grain Bars Multi Pack,20,28,0.00028,0.024801,20.4965
+Soda,Almonds,21,27,0.00027,0.023915,15.2325
+Soda,Sweet & Salty Nut Granola Bars Peanut,22,26,0.00026,0.023029,19.6831
+Soda,Cinnamon Brown Sugar Breakfast Biscuits,23,26,0.00026,0.023029,18.2772
+Soda,Dried Mangos,24,25,0.00025,0.022143,18.608
+Soda,with Crispy Almonds Cereal,25,24,0.00024,0.021258,16.8712
+Soda,Diet,26,22,0.00022,0.019486,17.0932
+Soda,Original Rice Krispies Treats,27,22,0.00022,0.019486,13.4388
+Soda,Cheez-It Cheddar Cracker,28,22,0.00022,0.019486,13.1664
+Soda,Organic 2% Chocolate Milk,29,21,0.00021,0.018601,17.2227
+Soda,Dry Roasted Almonds,30,20,0.0002,0.017715,18.0763
+Soda,Organic Animal Crackers,31,20,0.0002,0.017715,17.8937
+Soda,English Muffins,32,20,0.0002,0.017715,13.22
+Sonoma Traditional Flour Tortillas 10 Count,Organic Large Grade AA Brown Eggs,1,23,0.00023,0.093117,10.5936
+Spaghetti,Organic Tomato Basil Pasta Sauce,1,29,0.00029,0.058943,10.6975
+Spaghetti,Penne Rigate,2,24,0.00024,0.04878,16.9377
+Spaghetti,Marinara Pasta Sauce,3,24,0.00024,0.04878,13.2196
+Sparkling Blackberry Juice,Sparkling Pomegranate,1,30,0.0003,0.175439,141.4827
+Sparkling Blackberry Juice,Sparkling Clementine Juice,2,23,0.00023,0.134503,68.9759
+Sparkling Clementine Juice,Sparkling Grapefruit,1,30,0.0003,0.153846,136.147
+Sparkling Clementine Juice,Sparkling Pomegranate,2,29,0.00029,0.148718,119.9338
+Sparkling Clementine Juice,Sparkling Blackberry Juice,3,23,0.00023,0.117949,68.9759
+Sparkling Grapefruit,Sparkling Clementine Juice,1,30,0.0003,0.265487,136.147
+Sparkling Grapefruit,Sparkling Pomegranate,2,20,0.0002,0.176991,142.7348
+Sparkling Lemon Water,Sparkling Water Grapefruit,1,324,0.00324,0.298618,12.012
+Sparkling Lemon Water,Lime Sparkling Water,2,312,0.00312,0.287558,18.3508
+Sparkling Lemon Water,Pure Sparkling Water,3,152,0.00152,0.140092,14.4276
+Sparkling Lemon Water,Peach Pear Flavored Sparkling Water,4,125,0.00125,0.115207,17.4557
+Sparkling Lemon Water,Sparkling Water Berry,5,123,0.00123,0.113364,19.7155
+Sparkling Lemon Water,Orange Sparkling Water,6,84,0.00084,0.077419,16.4372
+Sparkling Lemon Water,Cran Raspberry Sparkling Water,7,44,0.00044,0.040553,11.9274
+Sparkling Lemon Water,Kiwi Sandia Sparkling Water,8,37,0.00037,0.034101,10.7575
+Sparkling Lemon Water,Tangerine,9,35,0.00035,0.032258,20.6782
+Sparkling Lemon Water,All Natural Apricot Sparkling Water,10,26,0.00026,0.023963,11.8045
+Sparkling Lemon Water,Curate Melon Pomelo Sparking Water,11,26,0.00026,0.023963,10.3289
+Sparkling Mineral Water,Mozzarella String Cheese,1,27,0.00027,0.048736,14.8587
+Sparkling Mineral Water,Extra Fancy Unsalted Mixed Nuts,2,25,0.00025,0.045126,13.6333
+Sparkling Mineral Water,Trail Mix,3,25,0.00025,0.045126,11.9382
+Sparkling Mineral Water,Zero Calorie Cola,4,22,0.00022,0.039711,15.2735
+Sparkling Mineral Water,0% Greek Strained Yogurt,5,22,0.00022,0.039711,10.4503
+Sparkling Natural Spring Water,Slim Can Pink Grapefruit Natural Mineral Water,1,22,0.00022,0.101382,56.3236
+Sparkling Orange Juice & Prickly Pear Beverage,Arancita Rossa,1,20,0.0002,0.285714,124.2236
+Sparkling Pomegranate,Sparkling Blackberry Juice,1,30,0.0003,0.241935,141.4827
+Sparkling Pomegranate,Sparkling Clementine Juice,2,29,0.00029,0.233871,119.9338
+Sparkling Pomegranate,Sparkling Grapefruit,3,20,0.0002,0.16129,142.7348
+Sparkling Water,Trail Mix,1,21,0.00021,0.052897,13.9938
+Sparkling Water,Baby Cucumbers,2,20,0.0002,0.050378,10.3233
+Sparkling Water Berry,Sparkling Water Grapefruit,1,188,0.00188,0.326957,13.1519
+Sparkling Water Berry,Lime Sparkling Water,2,144,0.00144,0.250435,15.9818
+Sparkling Water Berry,Sparkling Lemon Water,3,123,0.00123,0.213913,19.7155
+Sparkling Water Berry,Peach Pear Flavored Sparkling Water,4,117,0.00117,0.203478,30.83
+Sparkling Water Berry,Pure Sparkling Water,5,69,0.00069,0.12,12.3584
+Sparkling Water Berry,Cran Raspberry Sparkling Water,6,43,0.00043,0.074783,21.9949
+Sparkling Water Berry,Blackberry Cucumber Sparkling Water,7,31,0.00031,0.053913,14.2251
+Sparkling Water Berry,Orange Sparkling Water,8,30,0.0003,0.052174,11.0773
+Sparkling Water Berry,Curate Melon Pomelo Sparking Water,9,24,0.00024,0.041739,17.991
+Sparkling Water Berry,All Natural Apricot Sparkling Water,10,21,0.00021,0.036522,17.991
+Sparkling Water Grapefruit,Lime Sparkling Water,1,451,0.00451,0.181416,11.5773
+Sparkling Water Grapefruit,Sparkling Lemon Water,2,324,0.00324,0.13033,12.012
+Sparkling Water Grapefruit,Peach Pear Flavored Sparkling Water,3,203,0.00203,0.081657,12.3723
+Sparkling Water Grapefruit,Sparkling Water Berry,4,188,0.00188,0.075623,13.1519
+Sparkling Water Grapefruit,Cran Raspberry Sparkling Water,5,87,0.00087,0.034996,10.2929
+Sparkling Water Grapefruit,All Natural Apricot Sparkling Water,6,68,0.00068,0.027353,13.4745
+Sparkling Water Grapefruit,Tangerine,7,40,0.0004,0.01609,10.3142
+Sparkling Water Grapefruit,Mango Sparkling Water,8,23,0.00023,0.009252,11.7112
+Spinach Peas & Pear Stage 2 Baby Food,Baby Food Stage 2 Blueberry Pear & Purple Carrot,1,79,0.00079,0.319838,103.5075
+Spinach Peas & Pear Stage 2 Baby Food,Broccoli & Apple Stage 2 Baby Food,2,68,0.00068,0.275304,111.0095
+Spinach Peas & Pear Stage 2 Baby Food,Baby Food Stage 2 Pumpkin Banana,3,46,0.00046,0.186235,125.8343
+Spinach Peas & Pear Stage 2 Baby Food,"Peach,  Apricot & Banana Stage 2 Baby Food",4,35,0.00035,0.1417,91.4196
+Spinach Peas & Pear Stage 2 Baby Food,Stage 2 Sweet Potato Corn & Apple Baby Food,5,29,0.00029,0.117409,115.1068
+Spinach Peas & Pear Stage 2 Baby Food,Apple and Carrot Stage 2 Baby Food,6,28,0.00028,0.11336,93.6862
+Spinach Peas & Pear Stage 2 Baby Food,Pear & Mango Stage 2 Baby Food,7,25,0.00025,0.101215,80.9717
+Spinach Peas & Pear Stage 2 Baby Food,"Happy Baby Spinach, Mango, and Pear Baby Food",8,21,0.00021,0.08502,57.0606
+Squash & Sweet Peas Stage 2,Pumpkin & Spinach Stage 2 Baby Food,1,21,0.00021,0.269231,390.1895
+Stage 1 Apples & Strawberries Organic Pureed Baby Food,Stage 1 Apples Sweet Potatoes Pumpkin & Blueberries Organic Pureed Baby Food,1,40,0.0004,0.350877,180.8645
+Stage 1 Apples & Strawberries Organic Pureed Baby Food,Organic Stage 2 Peaches & Bananas Baby Food,2,35,0.00035,0.307018,279.1069
+Stage 1 Apples & Strawberries Organic Pureed Baby Food,"Organic Pears, Peas and Broccoli Puree Stage 1",3,28,0.00028,0.245614,158.4607
+Stage 1 Apples & Strawberries Organic Pureed Baby Food,"Organic Apples, Carrots and Parsnips Puree",4,26,0.00026,0.22807,245.2367
+Stage 1 Apples & Strawberries Organic Pureed Baby Food,Organic 4 Months Butternut Squash Carrots Apples + Prunes Baby Food,5,25,0.00025,0.219298,221.5134
+Stage 1 Apples Sweet Potatoes Pumpkin & Blueberries Organic Pureed Baby Food,"Organic Pears, Peas and Broccoli Puree Stage 1",1,54,0.00054,0.278351,179.581
+Stage 1 Apples Sweet Potatoes Pumpkin & Blueberries Organic Pureed Baby Food,Organic 4 Months Butternut Squash Carrots Apples + Prunes Baby Food,2,53,0.00053,0.273196,275.9554
+Stage 1 Apples Sweet Potatoes Pumpkin & Blueberries Organic Pureed Baby Food,"Organic Apples, Carrots and Parsnips Puree",3,47,0.00047,0.242268,260.5033
+Stage 1 Apples Sweet Potatoes Pumpkin & Blueberries Organic Pureed Baby Food,Stage 1 Apples & Strawberries Organic Pureed Baby Food,4,40,0.0004,0.206186,180.8645
+Stage 1 Apples Sweet Potatoes Pumpkin & Blueberries Organic Pureed Baby Food,Organic Stage 2 Peaches & Bananas Baby Food,5,30,0.0003,0.154639,140.5811
+Stage 1 Apples Sweet Potatoes Pumpkin & Blueberries Organic Pureed Baby Food,Baby Food Stage 2 Blueberry Pear & Purple Carrot,6,23,0.00023,0.118557,38.3679
+Stage 2 Pear Pumpkin Baby Food,"Apples, Kale & Avocados Organic Baby Food",1,20,0.0002,0.555556,610.5006
+Stage 2 Sweet Potato Corn & Apple Baby Food,Baby Food Stage 2 Blueberry Pear & Purple Carrot,1,40,0.0004,0.392157,126.9116
+Stage 2 Sweet Potato Corn & Apple Baby Food,Baby Food Stage 2 Pumpkin Banana,2,35,0.00035,0.343137,231.8495
+Stage 2 Sweet Potato Corn & Apple Baby Food,Broccoli & Apple Stage 2 Baby Food,3,30,0.0003,0.294118,118.5958
+Stage 2 Sweet Potato Corn & Apple Baby Food,Spinach Peas & Pear Stage 2 Baby Food,4,29,0.00029,0.284314,115.1068
+Stage 2 Sweet Potato Corn & Apple Baby Food,Apple and Carrot Stage 2 Baby Food,5,20,0.0002,0.196078,162.0483
+Strained Non Fat Orange & Ginger Yogurt,Nonfat Icelandic Style Strawberry Yogurt,1,30,0.0003,0.361446,100.4016
+Strained Non Fat Orange & Ginger Yogurt,Vanilla Skyr Nonfat Yogurt,2,29,0.00029,0.349398,55.4599
+Strained Non Fat Orange & Ginger Yogurt,Icelandic Style Skyr Blueberry Non-fat Yogurt,3,28,0.00028,0.337349,51.8999
+Strained Non Fat Orange & Ginger Yogurt,Non Fat Raspberry Yogurt,4,27,0.00027,0.325301,59.4701
+Strained Non Fat Orange & Ginger Yogurt,"Yogurt, Strained Low-Fat, Coconut",5,22,0.00022,0.26506,64.0242
+Strained Whole-Milk Yogurt Blueberry,Mixed Berries Whole Milk Icelandic Style Skyr Yogurt,1,23,0.00023,0.575,213.7546
+Strawberry Ice Cream,Chocolate Ice Cream,1,33,0.00033,0.185393,43.6219
+Strawberry Preserves,Raspberry Preserves,1,26,0.00026,0.054393,15.0674
+Strawberry Rhubarb Yoghurt,Blueberry Yoghurt,1,97,0.00097,0.315961,94.5991
+Strawberry Rhubarb Yoghurt,Raspberry Yoghurt,2,73,0.00073,0.237785,78.4769
+Strawberry Rhubarb Yoghurt,Lemon Yogurt,3,55,0.00055,0.179153,59.3222
+Strawberry Rhubarb Yoghurt,Honey Yoghurt,4,45,0.00045,0.14658,50.1986
+Strawberry Rhubarb Yoghurt,Peach Yoghurt,5,38,0.00038,0.123779,101.4578
+Strawberry Rhubarb Yoghurt,Mango Yoghurt,6,33,0.00033,0.107492,94.2911
+Strawberry Rhubarb Yoghurt,Coconut Yoghurt,7,31,0.00031,0.100977,52.8676
+Strawberry Rhubarb Yoghurt,Tart Cherry Yoghurt,8,21,0.00021,0.068404,38.2145
+Strawberry Rhubarb Yogurt,Mixed Berries Whole Milk Icelandic Style Skyr Yogurt,1,95,0.00095,0.395833,147.1499
+Strawberry Rhubarb Yogurt,Vanilla Skyr Style Yogurt,2,52,0.00052,0.216667,72.7069
+Strawberry Rhubarb Yogurt,Non Fat Raspberry Yogurt,3,32,0.00032,0.133333,24.3754
+Strawberry Rhubarb Yogurt,Icelandic Style Skyr Blueberry Non-fat Yogurt,4,29,0.00029,0.120833,18.5897
+Strawberry Rhubarb Yogurt,Nonfat Icelandic Style Strawberry Yogurt,5,25,0.00025,0.104167,28.9352
+Strawberry Rhubarb Yogurt,Vanilla Skyr Nonfat Yogurt,6,25,0.00025,0.104167,16.5344
+Strawberry Rhubarb Yogurt,"Yogurt, Strained Low-Fat, Coconut",7,22,0.00022,0.091667,22.1417
+Strawberry on the Bottom Nonfat Greek Yogurt,Peach on the Bottom Nonfat Greek Yogurt,1,87,0.00087,0.360996,127.5604
+Strawberry on the Bottom Nonfat Greek Yogurt,Blueberry on the Bottom Nonfat Greek Yogurt,2,82,0.00082,0.340249,165.9751
+Strawberry on the Bottom Nonfat Greek Yogurt,Raspberry on the Bottom Nonfat Greek Yogurt,3,49,0.00049,0.20332,123.2239
+Strawberry on the Bottom Nonfat Greek Yogurt,Non Fat Black Cherry on the Bottom Greek Yogurt,4,43,0.00043,0.178423,133.1517
+Strawberry on the Bottom Nonfat Greek Yogurt,Low-Fat Mango on the Bottom Greek Yogurt,5,29,0.00029,0.120332,98.6327
+Strawberry on the Bottom Nonfat Greek Yogurt,Low-Fat Strawberry Banana on the Bottom Greek Yogurt,6,29,0.00029,0.120332,86.5697
+Strawberry on the Bottom Nonfat Greek Yogurt,Pineapple on the Bottom Greek Yogurt,7,20,0.0002,0.082988,78.2901
+Sunny Days Strawberry Snack Bars,Organic Sunny Days Apple Snack Bars,1,20,0.0002,0.222222,288.6003
+Sustainably Soft Bath Tissue,100% Recycled Paper Towels,1,91,0.00091,0.151414,16.9937
+"Sweeet Potato, Apple, Carrot & Cinnamon Organic Superfoods",Organic Stage 4 Green Bean Pear & Pea Baby Food,1,33,0.00033,0.282051,247.4134
+"Sweeet Potato, Apple, Carrot & Cinnamon Organic Superfoods",Organic Stage 4 Spinach Mango & Pear Baby Food,2,28,0.00028,0.239316,181.3002
+"Sweeet Potato, Apple, Carrot & Cinnamon Organic Superfoods",Organic Apple & Butternut Squash Baby Food,3,26,0.00026,0.222222,304.414
+Sweet & Salty Nut Granola Bars Peanut,Crunchy Oats 'n Honey Granola Bars,1,29,0.00029,0.247863,102.0013
+Sweet & Salty Nut Granola Bars Peanut,Clementines,2,29,0.00029,0.247863,24.7616
+Sweet & Salty Nut Granola Bars Peanut,Soda,3,26,0.00026,0.222222,19.6831
+Sweet Kale Salad Mix,Packaged Grape Tomatoes,1,43,0.00043,0.111688,24.333
+Sweet Kale Salad Mix,Baby Cucumbers,2,42,0.00042,0.109091,22.3547
+Sweet Kale Salad Mix,Rainbow Bell Peppers,3,30,0.0003,0.077922,19.6277
+Sweet Kale Salad Mix,Seedless Cucumbers,4,30,0.0003,0.077922,17.2776
+Sweet Kale Salad Mix,Fresh Asparagus,5,24,0.00024,0.062338,30.1148
+Sweet Kale Salad Mix,Broccoli Florettes,6,21,0.00021,0.054545,23.31
+Sweet Kale Salad Mix,Organic Tortilla Chips,7,21,0.00021,0.054545,11.2931
+Sweet Kale Salad Mix,Gourmet Tomato Medley,8,20,0.0002,0.051948,21.3778
+Sweet Potato & Chicken Dinner,Vegetable Turkey Dinner Stage 2,1,23,0.00023,0.5,833.3333
+Sweet Potatoes Stage 2,Organic Stage 2 Carrots Baby Food,1,29,0.00029,0.432836,521.4889
+Synergy Organic & Raw Cosmic Cranberry,Trilogy Kombucha Drink,1,42,0.00042,0.216495,36.8189
+Synergy Organic & Raw Cosmic Cranberry,Organic Raw Kombucha Gingerade,2,33,0.00033,0.170103,24.7603
+Synergy Organic & Raw Cosmic Cranberry,Organic & Raw Strawberry Serenity Kombucha,3,28,0.00028,0.14433,63.8628
+Synergy Organic & Raw Cosmic Cranberry,Synergy Organic Kombucha Gingerberry,4,26,0.00026,0.134021,41.1106
+Synergy Organic Kombucha Gingerberry,Trilogy Kombucha Drink,1,101,0.00101,0.309816,52.6898
+Synergy Organic Kombucha Gingerberry,Organic Raw Kombucha Gingerade,2,83,0.00083,0.254601,37.0599
+Synergy Organic Kombucha Gingerberry,Organic & Raw Strawberry Serenity Kombucha,3,34,0.00034,0.104294,46.148
+Synergy Organic Kombucha Gingerberry,Synergy Organic & Raw Cosmic Cranberry,4,26,0.00026,0.079755,41.1106
+Synergy Organic Kombucha Gingerberry,Enlightened Organic Raw Kombucha,5,21,0.00021,0.064417,28.2531
+Synergy Organic Kombucha Gingerberry,Organic Raw Multigreen Kobmbucha,6,20,0.0002,0.06135,31.6236
+Tangerine,Sparkling Water Grapefruit,1,40,0.0004,0.25641,10.3142
+Tangerine,Sparkling Lemon Water,2,35,0.00035,0.224359,20.6782
+Tangerine,Peach Pear Flavored Sparkling Water,3,23,0.00023,0.147436,22.3388
+Tart Cherry Yoghurt,Lemon Yogurt,1,38,0.00038,0.212291,70.2949
+Tart Cherry Yoghurt,Raspberry Yoghurt,2,32,0.00032,0.178771,59.0003
+Tart Cherry Yoghurt,Blueberry Yoghurt,3,29,0.00029,0.162011,48.5063
+Tart Cherry Yoghurt,Yoghurt Blueberry,4,27,0.00027,0.150838,90.3221
+Tart Cherry Yoghurt,Peach Yoghurt,5,26,0.00026,0.145251,119.0585
+Tart Cherry Yoghurt,Coconut Yoghurt,6,21,0.00021,0.117318,61.4233
+Tart Cherry Yoghurt,Strawberry Rhubarb Yoghurt,7,21,0.00021,0.117318,38.2145
+Teriyaki Chicken Bowl,Fire Grilled Steak Bowl,1,23,0.00023,0.27381,265.8345
+Thin & Light Tortilla Chips,Mild Salsa Roja,1,26,0.00026,0.105263,61.9195
+Thin & Light Tortilla Chips,Medium Salsa Roja,2,21,0.00021,0.08502,44.0519
+Thin Crust Pepperoni Pizza,Four Cheese Thin Crust Pizza,1,26,0.00026,0.075802,36.2688
+Thyme,Organic Rosemary,1,21,0.00021,0.12,39.0879
+Toasted Sesame Seed Oil,Organic Ginger Root,1,27,0.00027,0.219512,12.807
+Tomatillo,Jalapeno Peppers,1,22,0.00022,0.229167,17.0638
+Tomato Paste,Diced Tomatoes,1,21,0.00021,0.060345,12.9218
+Tomato Sauce,Organic Tomato Paste,1,35,0.00035,0.084746,14.5862
+Tomato Sauce,Organic No Salt Added Diced Tomatoes,2,26,0.00026,0.062954,17.3427
+Tomato Sauce,Diced Tomatoes,3,26,0.00026,0.062954,13.4805
+Total 0% Blueberry Acai Greek Yogurt,Total 2% with Strawberry Lowfat Greek Strained Yogurt,1,46,0.00046,0.256983,27.0509
+Total 0% Blueberry Acai Greek Yogurt,Total 0% Raspberry Yogurt,2,44,0.00044,0.24581,59.5182
+Total 0% Blueberry Acai Greek Yogurt,Total 2% Lowfat Greek Strained Yogurt with Peach,3,41,0.00041,0.22905,36.1278
+Total 0% Blueberry Acai Greek Yogurt,Cherry Pomegranate Greek Yogurt,4,40,0.0004,0.223464,101.5744
+Total 0% Blueberry Acai Greek Yogurt,Total 0% with Honey Nonfat Greek Strained Yogurt,5,29,0.00029,0.162011,40.3013
+Total 0% Blueberry Acai Greek Yogurt,Fat Free Strawberry Yogurt,6,28,0.00028,0.156425,47.1158
+Total 0% Blueberry Acai Greek Yogurt,Total 2% Lowfat Greek Strained Yogurt With Blueberry,7,28,0.00028,0.156425,24.2519
+Total 0% Blueberry Acai Greek Yogurt,Total 2% All Natural Greek Strained Yogurt with Honey,8,28,0.00028,0.156425,20.2885
+Total 0% Blueberry Acai Greek Yogurt,Total 2% Greek Strained Yogurt with Cherry 5.3 oz,9,21,0.00021,0.117318,20.2273
+Total 0% Blueberry Acai Greek Yogurt,Total 0% Nonfat Greek Yogurt,10,21,0.00021,0.117318,13.5472
+Total 0% Blueberry Acai Greek Yogurt,Blackberry Yogurt,11,20,0.0002,0.111732,98.8777
+Total 0% Nonfat Greek Yogurt,Total 0% with Honey Nonfat Greek Strained Yogurt,1,42,0.00042,0.048499,12.0644
+Total 0% Nonfat Greek Yogurt,Total 0% Raspberry Yogurt,2,41,0.00041,0.047344,11.4635
+Total 0% Nonfat Greek Yogurt,Fat Free Strawberry Yogurt,3,36,0.00036,0.04157,12.5212
+Total 0% Nonfat Greek Yogurt,Fat Free Blueberry Yogurt,4,32,0.00032,0.036952,14.8998
+Total 0% Nonfat Greek Yogurt,Cherry Pomegranate Greek Yogurt,5,28,0.00028,0.032333,14.6966
+Total 0% Nonfat Greek Yogurt,Total 0% Peach Yogurt,6,22,0.00022,0.025404,20.0033
+Total 0% Nonfat Greek Yogurt,Total 0% Blueberry Acai Greek Yogurt,7,21,0.00021,0.024249,13.5472
+Total 0% Peach Yogurt,Fat Free Strawberry Yogurt,1,50,0.0005,0.393701,118.5846
+Total 0% Peach Yogurt,Total 0% Raspberry Yogurt,2,38,0.00038,0.299213,72.4486
+Total 0% Peach Yogurt,Cherry Pomegranate Greek Yogurt,3,32,0.00032,0.251969,114.5311
+Total 0% Peach Yogurt,Total 0% with Honey Nonfat Greek Strained Yogurt,4,31,0.00031,0.244094,60.72
+Total 0% Peach Yogurt,Fat Free Blueberry Yogurt,5,29,0.00029,0.228346,92.0752
+Total 0% Peach Yogurt,Total 0% Nonfat Greek Yogurt,6,22,0.00022,0.173228,20.0033
+Total 0% Peach Yogurt,Total 2% with Strawberry Lowfat Greek Strained Yogurt,7,21,0.00021,0.165354,17.4057
+Total 0% Raspberry Yogurt,Fat Free Strawberry Yogurt,1,102,0.00102,0.246973,74.3896
+Total 0% Raspberry Yogurt,Fat Free Blueberry Yogurt,2,93,0.00093,0.225182,90.799
+Total 0% Raspberry Yogurt,Total 2% Lowfat Greek Strained Yogurt With Blueberry,3,81,0.00081,0.196126,30.4071
+Total 0% Raspberry Yogurt,Total 2% Greek Strained Yogurt with Cherry 5.3 oz,4,77,0.00077,0.186441,32.1449
+Total 0% Raspberry Yogurt,Total 0% with Honey Nonfat Greek Strained Yogurt,5,75,0.00075,0.181598,45.1736
+Total 0% Raspberry Yogurt,Total 2% with Strawberry Lowfat Greek Strained Yogurt,6,75,0.00075,0.181598,19.1156
+Total 0% Raspberry Yogurt,Total 2% Lowfat Greek Strained Yogurt with Peach,7,66,0.00066,0.159806,25.206
+Total 0% Raspberry Yogurt,Total 2% All Natural Greek Strained Yogurt with Honey,8,62,0.00062,0.150121,19.471
+Total 0% Raspberry Yogurt,Cherry Pomegranate Greek Yogurt,9,50,0.0005,0.121065,55.0297
+Total 0% Raspberry Yogurt,Total 0% Blueberry Acai Greek Yogurt,10,44,0.00044,0.106538,59.5182
+Total 0% Raspberry Yogurt,Total 0% Nonfat Greek Yogurt,11,41,0.00041,0.099274,11.4635
+Total 0% Raspberry Yogurt,Total 0% Peach Yogurt,12,38,0.00038,0.09201,72.4486
+Total 0% Raspberry Yogurt,Blackberry Yogurt,13,24,0.00024,0.058111,51.426
+Total 0% Raspberry Yogurt,Total 2% Greek Mixed Berries Yogurt,14,21,0.00021,0.050847,62.0091
+Total 0% with Honey Nonfat Greek Strained Yogurt,Total 0% Raspberry Yogurt,1,75,0.00075,0.186567,45.1736
+Total 0% with Honey Nonfat Greek Strained Yogurt,Fat Free Strawberry Yogurt,2,70,0.0007,0.174129,52.4486
+Total 0% with Honey Nonfat Greek Strained Yogurt,Total 2% with Strawberry Lowfat Greek Strained Yogurt,3,57,0.00057,0.141791,14.9254
+Total 0% with Honey Nonfat Greek Strained Yogurt,Fat Free Blueberry Yogurt,4,54,0.00054,0.134328,54.1647
+Total 0% with Honey Nonfat Greek Strained Yogurt,Total 2% Lowfat Greek Strained Yogurt With Blueberry,5,53,0.00053,0.131841,20.4404
+Total 0% with Honey Nonfat Greek Strained Yogurt,Total 2% Greek Strained Yogurt with Cherry 5.3 oz,6,49,0.00049,0.121891,21.0156
+Total 0% with Honey Nonfat Greek Strained Yogurt,Total 2% Lowfat Greek Strained Yogurt with Peach,7,45,0.00045,0.11194,17.6562
+Total 0% with Honey Nonfat Greek Strained Yogurt,Total 0% Nonfat Greek Yogurt,8,42,0.00042,0.104478,12.0644
+Total 0% with Honey Nonfat Greek Strained Yogurt,Cherry Pomegranate Greek Yogurt,9,38,0.00038,0.094527,42.967
+Total 0% with Honey Nonfat Greek Strained Yogurt,Total 2% All Natural Greek Strained Yogurt with Honey,10,36,0.00036,0.089552,11.6151
+Total 0% with Honey Nonfat Greek Strained Yogurt,Total 0% Peach Yogurt,11,31,0.00031,0.077114,60.72
+Total 0% with Honey Nonfat Greek Strained Yogurt,Total 0% Blueberry Acai Greek Yogurt,12,29,0.00029,0.072139,40.3013
+Total 2% All Natural Greek Strained Yogurt with Honey,Total 2% with Strawberry Lowfat Greek Strained Yogurt,1,180,0.0018,0.233463,24.5751
+Total 2% All Natural Greek Strained Yogurt with Honey,Total 2% Lowfat Greek Strained Yogurt with Peach,2,115,0.00115,0.149157,23.5263
+Total 2% All Natural Greek Strained Yogurt with Honey,Total 2% Lowfat Greek Strained Yogurt With Blueberry,3,111,0.00111,0.143969,22.3208
+Total 2% All Natural Greek Strained Yogurt with Honey,Total 2% Greek Strained Yogurt with Cherry 5.3 oz,4,98,0.00098,0.127108,21.9151
+Total 2% All Natural Greek Strained Yogurt with Honey,Total 0% Raspberry Yogurt,5,62,0.00062,0.080415,19.471
+Total 2% All Natural Greek Strained Yogurt with Honey,Fat Free Strawberry Yogurt,6,40,0.0004,0.051881,15.6267
+Total 2% All Natural Greek Strained Yogurt with Honey,Total 0% with Honey Nonfat Greek Strained Yogurt,7,36,0.00036,0.046693,11.6151
+Total 2% All Natural Greek Strained Yogurt with Honey,Fat Free Blueberry Yogurt,8,34,0.00034,0.044099,17.7817
+Total 2% All Natural Greek Strained Yogurt with Honey,Total 0% Blueberry Acai Greek Yogurt,9,28,0.00028,0.036316,20.2885
+Total 2% All Natural Greek Strained Yogurt with Honey,Blackberry Yogurt,10,23,0.00023,0.029831,26.3995
+Total 2% All Natural Greek Strained Yogurt with Honey,Cherry Pomegranate Greek Yogurt,11,20,0.0002,0.02594,11.7911
+Total 2% All Natural Plain Greek Yogurt,Total 2% Lowfat Greek Strained Yogurt With Blueberry,1,36,0.00036,0.07045,10.9225
+Total 2% Greek Mixed Berries Yogurt,Total 2% Lowfat Greek Strained Yogurt With Blueberry,1,27,0.00027,0.329268,51.0493
+Total 2% Greek Mixed Berries Yogurt,Total 2% with Strawberry Lowfat Greek Strained Yogurt,2,26,0.00026,0.317073,33.3761
+Total 2% Greek Mixed Berries Yogurt,Total 2% Lowfat Greek Strained Yogurt with Peach,3,22,0.00022,0.268293,42.3175
+Total 2% Greek Mixed Berries Yogurt,Total 0% Raspberry Yogurt,4,21,0.00021,0.256098,62.0091
+Total 2% Greek Strained Yogurt with Cherry 5.3 oz,Total 2% with Strawberry Lowfat Greek Strained Yogurt,1,173,0.00173,0.298276,31.3975
+Total 2% Greek Strained Yogurt with Cherry 5.3 oz,Total 2% Lowfat Greek Strained Yogurt With Blueberry,2,172,0.00172,0.296552,45.977
+Total 2% Greek Strained Yogurt with Cherry 5.3 oz,Total 2% Lowfat Greek Strained Yogurt with Peach,3,147,0.00147,0.253448,39.9761
+Total 2% Greek Strained Yogurt with Cherry 5.3 oz,Total 2% All Natural Greek Strained Yogurt with Honey,4,98,0.00098,0.168966,21.9151
+Total 2% Greek Strained Yogurt with Cherry 5.3 oz,Total 0% Raspberry Yogurt,5,77,0.00077,0.132759,32.1449
+Total 2% Greek Strained Yogurt with Cherry 5.3 oz,Fat Free Strawberry Yogurt,6,54,0.00054,0.093103,28.0432
+Total 2% Greek Strained Yogurt with Cherry 5.3 oz,Total 0% with Honey Nonfat Greek Strained Yogurt,7,49,0.00049,0.084483,21.0156
+Total 2% Greek Strained Yogurt with Cherry 5.3 oz,Fat Free Blueberry Yogurt,8,47,0.00047,0.081034,32.6752
+Total 2% Greek Strained Yogurt with Cherry 5.3 oz,Cherry Pomegranate Greek Yogurt,9,38,0.00038,0.065517,29.7806
+Total 2% Greek Strained Yogurt with Cherry 5.3 oz,Blackberry Yogurt,10,28,0.00028,0.048276,42.722
+Total 2% Greek Strained Yogurt with Cherry 5.3 oz,Total 2% with Raspberry Pomegranate Lowfat Greek Strained Yogurt,11,24,0.00024,0.041379,49.8546
+Total 2% Greek Strained Yogurt with Cherry 5.3 oz,Total 2% Yogurt Key Lime,12,24,0.00024,0.041379,49.2611
+Total 2% Greek Strained Yogurt with Cherry 5.3 oz,Pineapple Yogurt 2%,13,21,0.00021,0.036207,50.9956
+Total 2% Greek Strained Yogurt with Cherry 5.3 oz,Total 0% Blueberry Acai Greek Yogurt,14,21,0.00021,0.036207,20.2273
+Total 2% Lowfat Greek Strained Yogurt With Blueberry,Total 2% with Strawberry Lowfat Greek Strained Yogurt,1,287,0.00287,0.444961,46.838
+Total 2% Lowfat Greek Strained Yogurt With Blueberry,Total 2% Lowfat Greek Strained Yogurt with Peach,2,188,0.00188,0.291473,45.9736
+Total 2% Lowfat Greek Strained Yogurt With Blueberry,Total 2% Greek Strained Yogurt with Cherry 5.3 oz,3,172,0.00172,0.266667,45.977
+Total 2% Lowfat Greek Strained Yogurt With Blueberry,Total 2% All Natural Greek Strained Yogurt with Honey,4,111,0.00111,0.172093,22.3208
+Total 2% Lowfat Greek Strained Yogurt With Blueberry,Total 0% Raspberry Yogurt,5,81,0.00081,0.125581,30.4071
+Total 2% Lowfat Greek Strained Yogurt With Blueberry,Total 0% with Honey Nonfat Greek Strained Yogurt,6,53,0.00053,0.082171,20.4404
+Total 2% Lowfat Greek Strained Yogurt With Blueberry,Fat Free Strawberry Yogurt,7,48,0.00048,0.074419,22.4152
+Total 2% Lowfat Greek Strained Yogurt With Blueberry,Cherry Pomegranate Greek Yogurt,8,40,0.0004,0.062016,28.1889
+Total 2% Lowfat Greek Strained Yogurt With Blueberry,Blackberry Yogurt,9,39,0.00039,0.060465,53.509
+Total 2% Lowfat Greek Strained Yogurt With Blueberry,Total 2% All Natural Plain Greek Yogurt,10,36,0.00036,0.055814,10.9225
+Total 2% Lowfat Greek Strained Yogurt With Blueberry,Total 0% Blueberry Acai Greek Yogurt,11,28,0.00028,0.043411,24.2519
+Total 2% Lowfat Greek Strained Yogurt With Blueberry,Total 2% Greek Mixed Berries Yogurt,12,27,0.00027,0.04186,51.0493
+Total 2% Lowfat Greek Strained Yogurt With Blueberry,Total 2% Yogurt Key Lime,13,27,0.00027,0.04186,49.8339
+Total 2% Lowfat Greek Strained Yogurt With Blueberry,Total 2% with Raspberry Pomegranate Lowfat Greek Strained Yogurt,14,23,0.00023,0.035659,42.9625
+Total 2% Lowfat Greek Strained Yogurt With Blueberry,Total with Strawberry Yogurt,15,22,0.00022,0.034109,46.0926
+Total 2% Lowfat Greek Strained Yogurt With Blueberry,Fat Free Blueberry Yogurt,16,21,0.00021,0.032558,13.1283
+Total 2% Lowfat Greek Strained Yogurt with Peach,Total 2% with Strawberry Lowfat Greek Strained Yogurt,1,247,0.00247,0.38959,41.0095
+Total 2% Lowfat Greek Strained Yogurt with Peach,Total 2% Lowfat Greek Strained Yogurt With Blueberry,2,188,0.00188,0.29653,45.9736
+Total 2% Lowfat Greek Strained Yogurt with Peach,Total 2% Greek Strained Yogurt with Cherry 5.3 oz,3,147,0.00147,0.231861,39.9761
+Total 2% Lowfat Greek Strained Yogurt with Peach,Total 2% All Natural Greek Strained Yogurt with Honey,4,115,0.00115,0.181388,23.5263
+Total 2% Lowfat Greek Strained Yogurt with Peach,Total 0% Raspberry Yogurt,5,66,0.00066,0.104101,25.206
+Total 2% Lowfat Greek Strained Yogurt with Peach,Total 0% with Honey Nonfat Greek Strained Yogurt,6,45,0.00045,0.070978,17.6562
+Total 2% Lowfat Greek Strained Yogurt with Peach,Fat Free Strawberry Yogurt,7,44,0.00044,0.069401,20.9038
+Total 2% Lowfat Greek Strained Yogurt with Peach,Total 0% Blueberry Acai Greek Yogurt,8,41,0.00041,0.064669,36.1278
+Total 2% Lowfat Greek Strained Yogurt with Peach,Blackberry Yogurt,9,39,0.00039,0.061514,54.4373
+Total 2% Lowfat Greek Strained Yogurt with Peach,Cherry Pomegranate Greek Yogurt,10,37,0.00037,0.05836,26.5271
+Total 2% Lowfat Greek Strained Yogurt with Peach,Fat Free Blueberry Yogurt,11,31,0.00031,0.048896,19.7161
+Total 2% Lowfat Greek Strained Yogurt with Peach,Total 2% with Raspberry Pomegranate Lowfat Greek Strained Yogurt,12,27,0.00027,0.042587,51.3093
+Total 2% Lowfat Greek Strained Yogurt with Peach,Total 2% Yogurt Key Lime,13,27,0.00027,0.042587,50.6985
+Total 2% Lowfat Greek Strained Yogurt with Peach,Pineapple Yogurt 2%,14,25,0.00025,0.039432,55.5383
+Total 2% Lowfat Greek Strained Yogurt with Peach,Total 2% Greek Mixed Berries Yogurt,15,22,0.00022,0.0347,42.3175
+Total 2% Lowfat Greek Strained Yogurt with Peach,Total with Strawberry Yogurt,16,21,0.00021,0.033123,44.7608
+Total 2% Yogurt Key Lime,Total 2% Lowfat Greek Strained Yogurt with Peach,1,27,0.00027,0.321429,50.6985
+Total 2% Yogurt Key Lime,Total 2% Lowfat Greek Strained Yogurt With Blueberry,2,27,0.00027,0.321429,49.8339
+Total 2% Yogurt Key Lime,Total 2% with Strawberry Lowfat Greek Strained Yogurt,3,25,0.00025,0.297619,31.3283
+Total 2% Yogurt Key Lime,Total 2% Greek Strained Yogurt with Cherry 5.3 oz,4,24,0.00024,0.285714,49.2611
+Total 2% with Raspberry Pomegranate Lowfat Greek Strained Yogurt,Blackberry Yogurt,1,30,0.0003,0.361446,319.8635
+Total 2% with Raspberry Pomegranate Lowfat Greek Strained Yogurt,Total 2% with Strawberry Lowfat Greek Strained Yogurt,2,28,0.00028,0.337349,35.5105
+Total 2% with Raspberry Pomegranate Lowfat Greek Strained Yogurt,Total 2% Lowfat Greek Strained Yogurt with Peach,3,27,0.00027,0.325301,51.3093
+Total 2% with Raspberry Pomegranate Lowfat Greek Strained Yogurt,Total 2% Greek Strained Yogurt with Cherry 5.3 oz,4,24,0.00024,0.289157,49.8546
+Total 2% with Raspberry Pomegranate Lowfat Greek Strained Yogurt,Total 2% Lowfat Greek Strained Yogurt With Blueberry,5,23,0.00023,0.277108,42.9625
+Total 2% with Strawberry Lowfat Greek Strained Yogurt,Total 2% Lowfat Greek Strained Yogurt With Blueberry,1,287,0.00287,0.302105,46.838
+Total 2% with Strawberry Lowfat Greek Strained Yogurt,Total 2% Lowfat Greek Strained Yogurt with Peach,2,247,0.00247,0.26,41.0095
+Total 2% with Strawberry Lowfat Greek Strained Yogurt,Total 2% All Natural Greek Strained Yogurt with Honey,3,180,0.0018,0.189474,24.5751
+Total 2% with Strawberry Lowfat Greek Strained Yogurt,Total 2% Greek Strained Yogurt with Cherry 5.3 oz,4,173,0.00173,0.182105,31.3975
+Total 2% with Strawberry Lowfat Greek Strained Yogurt,Total 0% Raspberry Yogurt,5,75,0.00075,0.078947,19.1156
+Total 2% with Strawberry Lowfat Greek Strained Yogurt,Total 0% with Honey Nonfat Greek Strained Yogurt,6,57,0.00057,0.06,14.9254
+Total 2% with Strawberry Lowfat Greek Strained Yogurt,Total 0% Blueberry Acai Greek Yogurt,7,46,0.00046,0.048421,27.0509
+Total 2% with Strawberry Lowfat Greek Strained Yogurt,Blackberry Yogurt,8,42,0.00042,0.044211,39.1244
+Total 2% with Strawberry Lowfat Greek Strained Yogurt,Fat Free Blueberry Yogurt,9,36,0.00036,0.037895,15.2801
+Total 2% with Strawberry Lowfat Greek Strained Yogurt,Cherry Pomegranate Greek Yogurt,10,33,0.00033,0.034737,15.7895
+Total 2% with Strawberry Lowfat Greek Strained Yogurt,Fat Free Strawberry Yogurt,11,33,0.00033,0.034737,10.4629
+Total 2% with Strawberry Lowfat Greek Strained Yogurt,Total 2% with Raspberry Pomegranate Lowfat Greek Strained Yogurt,12,28,0.00028,0.029474,35.5105
+Total 2% with Strawberry Lowfat Greek Strained Yogurt,Total 2% Greek Mixed Berries Yogurt,13,26,0.00026,0.027368,33.3761
+Total 2% with Strawberry Lowfat Greek Strained Yogurt,Total 2% Yogurt Key Lime,14,25,0.00025,0.026316,31.3283
+Total 2% with Strawberry Lowfat Greek Strained Yogurt,Total 0% Peach Yogurt,15,21,0.00021,0.022105,17.4057
+Total with Strawberry Yogurt,Total 2% Lowfat Greek Strained Yogurt With Blueberry,1,22,0.00022,0.297297,46.0926
+Total with Strawberry Yogurt,Total 2% Lowfat Greek Strained Yogurt with Peach,2,21,0.00021,0.283784,44.7608
+Trail Mix,Soda,1,87,0.00087,0.230159,20.3861
+Trail Mix,Clementines,2,76,0.00076,0.201058,20.0857
+Trail Mix,Extra Fancy Unsalted Mixed Nuts,3,47,0.00047,0.124339,37.5645
+Trail Mix,0% Greek Strained Yogurt,4,44,0.00044,0.116402,30.6321
+Trail Mix,Pub Mix,5,38,0.00038,0.100529,68.8555
+Trail Mix,Mixed Fruit Fruit Snacks,6,34,0.00034,0.089947,28.6456
+Trail Mix,Crunchy Oats 'n Honey Granola Bars,7,31,0.00031,0.082011,33.7492
+Trail Mix,Apples,8,31,0.00031,0.082011,21.3569
+Trail Mix,Whole Grain Cheddar Baked Snack Crackers,9,29,0.00029,0.07672,34.0976
+Trail Mix,Milk Chocolate Almonds,10,26,0.00026,0.068783,40.7
+Trail Mix,Cherrios Honey Nut,11,26,0.00026,0.068783,28.6596
+Trail Mix,Almonds,12,25,0.00025,0.066138,42.1258
+Trail Mix,Original Beef Jerky,13,25,0.00025,0.066138,32.2622
+Trail Mix,Zero Calorie Cola,14,25,0.00025,0.066138,25.4375
+Trail Mix,Organic Simply Naked Pita Chips,15,25,0.00025,0.066138,25.0521
+Trail Mix,Sparkling Mineral Water,16,25,0.00025,0.066138,11.9382
+Trail Mix,Cheez-It Cheddar Cracker,17,24,0.00024,0.063492,42.9
+Trail Mix,Mozzarella String Cheese,18,24,0.00024,0.063492,19.3573
+Trail Mix,Dry Roasted Almonds,19,23,0.00023,0.060847,62.0883
+Trail Mix,Popcorn,20,23,0.00023,0.060847,32.0245
+Trail Mix,Dried Mangos,21,22,0.00022,0.058201,48.9085
+Trail Mix,Sparkling Water,22,21,0.00021,0.055556,13.9938
+Trail Mix,with Crispy Almonds Cereal,23,20,0.0002,0.05291,41.9921
+Trail Mix,Original Rice Krispies Treats,24,20,0.0002,0.05291,36.4897
+Trail Mix,Roasted Pine Nut Hummus,25,20,0.0002,0.05291,14.1471
+Trilogy Kombucha Drink,Organic Raw Kombucha Gingerade,1,110,0.0011,0.187075,27.2307
+Trilogy Kombucha Drink,Synergy Organic Kombucha Gingerberry,2,101,0.00101,0.171769,52.6898
+Trilogy Kombucha Drink,Synergy Organic & Raw Cosmic Cranberry,3,42,0.00042,0.071429,36.8189
+Trilogy Kombucha Drink,Organic Raw Multigreen Kobmbucha,4,33,0.00033,0.056122,28.9291
+Trilogy Kombucha Drink,"Kombucha, Organic Raw, Citrus",5,31,0.00031,0.052721,38.4825
+Trilogy Kombucha Drink,Organic & Raw Strawberry Serenity Kombucha,6,31,0.00031,0.052721,23.3279
+Trilogy Kombucha Drink,Enlightened Organic Raw Kombucha,7,29,0.00029,0.04932,21.6315
+Turmeric Root,Organic Ginger Root,1,45,0.00045,0.436893,25.4897
+Unbleached All-Purpose Flour,Unsalted Butter,1,21,0.00021,0.117978,10.1095
+Uncured Pepperoni,Shredded Mozzarella,1,28,0.00028,0.106464,15.0161
+Unsalted Butter,Heavy Cream,1,23,0.00023,0.019709,11.5255
+Unsalted Butter,Unbleached All-Purpose Flour,2,21,0.00021,0.017995,10.1095
+Unsweet Peach Water,Unsweetened Watermelon Water,1,27,0.00027,0.509434,394.91
+Unsweet Peach Water,Unsweetened Blackberry Water,2,23,0.00023,0.433962,438.3457
+Unsweetened Blackberry Water,Raspberry Essence Water,1,43,0.00043,0.434343,658.0961
+Unsweetened Blackberry Water,Unsweetened Watermelon Water,2,39,0.00039,0.393939,305.3794
+Unsweetened Blackberry Water,Unsweet Peach Water,3,23,0.00023,0.232323,438.3457
+Unsweetened Blackberry Water,Unsweetened Pomegranate Essence Water,4,21,0.00021,0.212121,505.0505
+Unsweetened Pomegranate Essence Water,Unsweetened Blackberry Water,1,21,0.00021,0.5,505.0505
+Unsweetened Strawberry Kiwi Water,Unsweetened Watermelon Water,1,27,0.00027,0.509434,394.91
+Unsweetened Watermelon Water,Unsweetened Blackberry Water,1,39,0.00039,0.302326,305.3794
+Unsweetened Watermelon Water,Raspberry Essence Water,2,29,0.00029,0.224806,340.6155
+Unsweetened Watermelon Water,Unsweetened Strawberry Kiwi Water,3,27,0.00027,0.209302,394.91
+Unsweetened Watermelon Water,Unsweet Peach Water,4,27,0.00027,0.209302,394.91
+Unsweetened Watermelon Water,"Water, Unsweet, Crisp Apple",5,20,0.0002,0.155039,378.1433
+Unsweetened Watermelon Water,Mango Grapefruit Water,6,20,0.0002,0.155039,360.5553
+Unsweetened Whole Milk Blueberry Greek Yogurt,Unsweetened Whole Milk Strawberry Yogurt,1,35,0.00035,0.522388,757.0841
+Unsweetened Whole Milk Blueberry Greek Yogurt,Unsweetened Whole Milk Mixed Berry Greek Yogurt,2,28,0.00028,0.41791,720.5353
+Unsweetened Whole Milk Blueberry Greek Yogurt,Unsweetened Whole Milk Peach Greek Yogurt,3,26,0.00026,0.38806,680.8065
+Unsweetened Whole Milk Mixed Berry Greek Yogurt,Unsweetened Whole Milk Strawberry Yogurt,1,33,0.00033,0.568966,824.5877
+Unsweetened Whole Milk Mixed Berry Greek Yogurt,Unsweetened Whole Milk Blueberry Greek Yogurt,2,28,0.00028,0.482759,720.5353
+Unsweetened Whole Milk Mixed Berry Greek Yogurt,Unsweetened Whole Milk Peach Greek Yogurt,3,25,0.00025,0.431034,756.2008
+Unsweetened Whole Milk Peach Greek Yogurt,Unsweetened Whole Milk Strawberry Yogurt,1,30,0.0003,0.526316,762.7765
+Unsweetened Whole Milk Peach Greek Yogurt,Unsweetened Whole Milk Blueberry Greek Yogurt,2,26,0.00026,0.45614,680.8065
+Unsweetened Whole Milk Peach Greek Yogurt,Unsweetened Whole Milk Mixed Berry Greek Yogurt,3,25,0.00025,0.438596,756.2008
+Unsweetened Whole Milk Strawberry Yogurt,Unsweetened Whole Milk Blueberry Greek Yogurt,1,35,0.00035,0.507246,757.0841
+Unsweetened Whole Milk Strawberry Yogurt,Unsweetened Whole Milk Mixed Berry Greek Yogurt,2,33,0.00033,0.478261,824.5877
+Unsweetened Whole Milk Strawberry Yogurt,Unsweetened Whole Milk Peach Greek Yogurt,3,30,0.0003,0.434783,762.7765
+Vanilla Almond Milk Yogurt,Almond Milk Strawberry Yogurt,1,62,0.00062,0.340659,162.9949
+Vanilla Almond Milk Yogurt,Almond Milk Blueberry Yogurt,2,46,0.00046,0.252747,163.0627
+Vanilla Almond Milk Yogurt,Almond Milk Peach Yogurt,3,43,0.00043,0.236264,142.3276
+Vanilla Almond Milk Yogurt,Plain Almond Milk Yogurt,4,26,0.00026,0.142857,111.6071
+Vanilla Bean Light Ice Cream,Chocolate Ice Cream,1,36,0.00036,0.276923,65.1584
+Vanilla Bean Light Ice Cream,Birthday Cake Light Ice Cream,2,22,0.00022,0.169231,100.7326
+Vanilla Bean Light Ice Cream,Lemon Cake Ice Cream,3,21,0.00021,0.161538,163.1702
+Vanilla Bean Light Ice Cream,Mint Chip,4,20,0.0002,0.153846,78.0945
+Vanilla Ice Cream,Chocolate Ice Cream,1,32,0.00032,0.079012,18.5911
+Vanilla Skyr Nonfat Yogurt,Icelandic Style Skyr Blueberry Non-fat Yogurt,1,243,0.00243,0.385714,59.3407
+Vanilla Skyr Nonfat Yogurt,Non Fat Raspberry Yogurt,2,178,0.00178,0.28254,51.6526
+Vanilla Skyr Nonfat Yogurt,Nonfat Icelandic Style Strawberry Yogurt,3,133,0.00133,0.211111,58.642
+Vanilla Skyr Nonfat Yogurt,"Yogurt, Strained Low-Fat, Coconut",4,89,0.00089,0.14127,34.1232
+Vanilla Skyr Nonfat Yogurt,Non Fat Acai & Mixed Berries Yogurt,5,82,0.00082,0.130159,46.4853
+Vanilla Skyr Nonfat Yogurt,Icelandic Style Fat Free Plain Yogurt,6,47,0.00047,0.074603,27.0301
+Vanilla Skyr Nonfat Yogurt,Mixed Berries Whole Milk Icelandic Style Skyr Yogurt,7,31,0.00031,0.049206,18.2923
+Vanilla Skyr Nonfat Yogurt,Strained Non Fat Orange & Ginger Yogurt,8,29,0.00029,0.046032,55.4599
+Vanilla Skyr Nonfat Yogurt,Strawberry Rhubarb Yogurt,9,25,0.00025,0.039683,16.5344
+Vanilla Skyr Style Yogurt,Mixed Berries Whole Milk Icelandic Style Skyr Yogurt,1,83,0.00083,0.278523,103.5403
+Vanilla Skyr Style Yogurt,Strawberry Rhubarb Yogurt,2,52,0.00052,0.174497,72.7069
+Vanilla Skyr Style Yogurt,"Yogurt, Strained Low-Fat, Coconut",3,25,0.00025,0.083893,20.2639
+Vanilla Skyr Style Yogurt,Icelandic Style Skyr Blueberry Non-fat Yogurt,4,25,0.00025,0.083893,12.9066
+Vanilla Skyr Style Yogurt,Non Fat Raspberry Yogurt,5,24,0.00024,0.080537,14.7234
+Vegetable Turkey Dinner Stage 2,Sweet Potato & Chicken Dinner,1,23,0.00023,0.383333,833.3333
+Vitamin D Whole Milk,Organic 2% Reduced Fat Milk,1,26,0.00026,0.094891,13.6337
+Vitamin Water Zero Rise Orange,Vitamin Water Zero Squeezed Lemonade,1,45,0.00045,0.3125,168.9189
+Vitamin Water Zero Rise Orange,Zero Go-Go Mixed Berry Vitamin Water,2,20,0.0002,0.138889,185.1852
+Vitamin Water Zero Rise Orange,VitaminWater Zero™ XXX Acai Blueberry Pomegranate,3,20,0.0002,0.138889,154.321
+Vitamin Water Zero Squeezed Lemonade,Vitamin Water Zero Rise Orange,1,45,0.00045,0.243243,168.9189
+Vitamin Water Zero Squeezed Lemonade,VitaminWater Zero™ XXX Acai Blueberry Pomegranate,2,27,0.00027,0.145946,162.1622
+Vitamin Water Zero Squeezed Lemonade,Zero Go-Go Mixed Berry Vitamin Water,3,21,0.00021,0.113514,151.3514
+VitaminWater Zero™ XXX Acai Blueberry Pomegranate,Vitamin Water Zero Squeezed Lemonade,1,27,0.00027,0.3,162.1622
+VitaminWater Zero™ XXX Acai Blueberry Pomegranate,Vitamin Water Zero Rise Orange,2,20,0.0002,0.222222,154.321
+"Water, Unsweet, Crisp Apple",Unsweetened Watermelon Water,1,20,0.0002,0.487805,378.1433
+Watermelon Chunks,Honeydew Chunks,1,26,0.00026,0.031515,22.0386
+Whipped Cream Cheese,Plain Bagelettes,1,30,0.0003,0.02994,18.8303
+Whipped Cream Cheese,Everything Bagels,2,28,0.00028,0.027944,12.9973
+White Onion,Fresh CA Grown Eggs,1,21,0.00021,0.040619,11.2518
+White Peach,Large Yellow Flesh Nectarine,1,24,0.00024,0.098361,19.3623
+Whole Grain Cheddar Baked Snack Crackers,Trail Mix,1,29,0.00029,0.128889,34.0976
+Whole Grain Cheddar Baked Snack Crackers,Clementines,2,26,0.00026,0.115556,11.544
+Whole Grain Cheddar Baked Snack Crackers,Cheez-It Cheddar Cracker,3,22,0.00022,0.097778,66.0661
+Whole Milk,Fresh CA Grown Eggs,1,54,0.00054,0.049046,13.5862
+Whole Milk Greek Blended Vanilla Bean Yogurt,Organic Greek Whole Milk Blended Strawberry Yogurt,1,31,0.00031,0.182353,142.4632
+Whole Milk Greek Blended Vanilla Bean Yogurt,Greek Whole Milk Blended Blueberry Yogurt,2,28,0.00028,0.164706,164.7059
+Whole Milk Greek Blended Vanilla Bean Yogurt,Organic Blended Raspberry Whole Milk Greek Yogurt,3,23,0.00023,0.135294,150.3268
+Whole Milk Ricotta Cheese,Shredded Mozzarella,1,49,0.00049,0.135734,19.1444
+Whole Milk Ricotta Cheese,Organic Shredded Mozzarella,2,32,0.00032,0.088643,15.1267
+Whole Milk Ricotta Cheese,No Boil Lasagna,3,30,0.0003,0.083102,92.3361
+Whole Organic Omega 3 Milk,Organic Reduced Fat Omega-3 Milk,1,28,0.00028,0.09396,55.5975
+Whole Strawberries,Mango Chunks,1,41,0.00041,0.135762,23.7761
+Whole Strawberries,Pineapple Chunks,2,28,0.00028,0.092715,12.1038
+Wild Berry Smoothie,Organic Strawberry Smoothie,1,28,0.00028,0.107692,27.4725
+World Cuisine Certified Halal Chicken Tikka Masala With Basmati Rice,Chicken Pad Thai With Rice Noodles,1,20,0.0002,0.186916,233.6449
+Yellow Bell Pepper,Orange Bell Pepper,1,243,0.00243,0.284877,22.6272
+Yellow Straightneck Squash,Organic Zucchini,1,71,0.00071,0.367876,10.6138
+Yo Baby Organic Vanilla Yogurt,Blueberry Whole Milk Yogurt Pouch,1,32,0.00032,0.275862,174.5962
+Yo Baby Organic Vanilla Yogurt,Organic Whole Milk Strawberry Beet Berry Yogurt Pouch,2,28,0.00028,0.241379,121.2961
+Yo Baby Organic Vanilla Yogurt,Yotoddler Organic Pear Spinach Mango Yogurt,3,25,0.00025,0.215517,116.4958
+YoBaby Blueberry Apple Yogurt,YoBaby Peach Pear Yogurt,1,24,0.00024,0.095618,34.519
+YoBaby Peach Pear Yogurt,YoBaby Blueberry Apple Yogurt,1,24,0.00024,0.086643,34.519
+YoKids Squeeze Organic Blueberry Blue Yogurt,YoKids Squeeze! Organic Strawberry Flavor Yogurt,1,51,0.00051,0.525773,249.1816
+YoKids Squeeze! Organic Strawberry Flavor Yogurt,YoKids Squeeze Organic Blueberry Blue Yogurt,1,51,0.00051,0.241706,249.1816
+YoKids Squeeze! Organic Strawberry Flavor Yogurt,Yokids Organic Strawberry Banana Lowfat Yogurt Squeeze,2,28,0.00028,0.132701,201.0628
+"YoKids Squeezers Organic Low-Fat Yogurt, Strawberry",Organic AppleApple,1,36,0.00036,0.057234,10.4824
+Yoghurt Blueberry,Tart Cherry Yoghurt,1,27,0.00027,0.161677,90.3221
+Yogurt Tubes Blueberry,Low Fat Strawberry Yogurt Tubes,1,26,0.00026,0.305882,160.9907
+"Yogurt, Lowfat, Strawberry",Organic Raspberry Lowfat Yogurt,1,69,0.00069,0.25,153.3742
+"Yogurt, Lowfat, Strawberry",Lowfat Blueberry Yogurt,2,49,0.00049,0.177536,131.5083
+"Yogurt, Lowfat, Strawberry",Organic Peach Lowfat Yogurt,3,48,0.00048,0.173913,128.8245
+"Yogurt, Lowfat, Strawberry",Lowfat Vanilla Yogurt,4,36,0.00036,0.130435,50.7528
+"Yogurt, Lowfat, Strawberry",Lowfat Key Lime Yogurt,5,29,0.00029,0.105072,89.0445
+"Yogurt, Lowfat, Strawberry",Organic Lowfat Yogurt Banana Vanilla,6,25,0.00025,0.09058,59.2024
+"Yogurt, Lowfat, Strawberry",Organic Lowfat Black Cherry Yogurt,7,24,0.00024,0.086957,131.7523
+"Yogurt, Strained Low-Fat, Coconut",Icelandic Style Skyr Blueberry Non-fat Yogurt,1,107,0.00107,0.258454,39.7622
+"Yogurt, Strained Low-Fat, Coconut",Non Fat Raspberry Yogurt,2,93,0.00093,0.224638,41.0672
+"Yogurt, Strained Low-Fat, Coconut",Vanilla Skyr Nonfat Yogurt,3,89,0.00089,0.214976,34.1232
+"Yogurt, Strained Low-Fat, Coconut",Nonfat Icelandic Style Strawberry Yogurt,4,65,0.00065,0.157005,43.6125
+"Yogurt, Strained Low-Fat, Coconut",Non Fat Acai & Mixed Berries Yogurt,5,55,0.00055,0.13285,47.4465
+"Yogurt, Strained Low-Fat, Coconut",Icelandic Style Fat Free Plain Yogurt,6,29,0.00029,0.070048,25.3798
+"Yogurt, Strained Low-Fat, Coconut",Vanilla Skyr Style Yogurt,7,25,0.00025,0.060386,20.2639
+"Yogurt, Strained Low-Fat, Coconut",Mixed Berries Whole Milk Icelandic Style Skyr Yogurt,8,23,0.00023,0.055556,20.6526
+"Yogurt, Strained Low-Fat, Coconut",Strained Non Fat Orange & Ginger Yogurt,9,22,0.00022,0.05314,64.0242
+"Yogurt, Strained Low-Fat, Coconut",Strawberry Rhubarb Yogurt,10,22,0.00022,0.05314,22.1417
+Yokids Organic Strawberry Banana Lowfat Yogurt Squeeze,YoKids Squeeze! Organic Strawberry Flavor Yogurt,1,28,0.00028,0.424242,201.0628
+Yotoddler Organic Pear Spinach Mango Yogurt,Organic Whole Milk Strawberry Beet Berry Yogurt Pouch,1,84,0.00084,0.454054,228.1679
+Yotoddler Organic Pear Spinach Mango Yogurt,Blueberry Whole Milk Yogurt Pouch,2,57,0.00057,0.308108,195.0051
+Yotoddler Organic Pear Spinach Mango Yogurt,Yo Baby Organic Vanilla Yogurt,3,25,0.00025,0.135135,116.4958
+ZBar Organic Chocolate Brownie Energy Snack,Kids Organic Chocolate Chip ZBars,1,29,0.00029,0.113725,32.5861
+Zero Calorie Cola,Soda,1,130,0.0013,0.5,44.287
+Zero Calorie Cola,Clementines,2,33,0.00033,0.126923,12.6796
+Zero Calorie Cola,Extra Fancy Unsalted Mixed Nuts,3,32,0.00032,0.123077,37.1834
+Zero Calorie Cola,Trail Mix,4,25,0.00025,0.096154,25.4375
+Zero Calorie Cola,Sparkling Mineral Water,5,22,0.00022,0.084615,15.2735
+Zero Calorie Cola,Apples,6,21,0.00021,0.080769,21.0337
+Zero Go-Go Mixed Berry Vitamin Water,Vitamin Water Zero Squeezed Lemonade,1,21,0.00021,0.28,151.3514
+Zero Go-Go Mixed Berry Vitamin Water,Vitamin Water Zero Rise Orange,2,20,0.0002,0.266667,185.1852
+with Crispy Almonds Cereal,Cherrios Honey Nut,1,28,0.00028,0.222222,92.5926
+with Crispy Almonds Cereal,Soda,2,24,0.00024,0.190476,16.8712
+with Crispy Almonds Cereal,0% Greek Strained Yogurt,3,21,0.00021,0.166667,43.8596
+with Crispy Almonds Cereal,Clementines,4,21,0.00021,0.166667,16.65
+with Crispy Almonds Cereal,Trail Mix,5,20,0.0002,0.15873,41.9921

@@ -1,0 +1,4 @@
+segment_id,total_orders,avg_days_between_orders,total_items_purchased,avg_basket_size,avg_reorder_ratio,basket_size_stddev,avg_order_hour,customer_count
+0,32.678,9.772,350.893,11.3,0.652,4.859,13.397,68930
+1,8.167,17.864,34.82,4.675,0.407,1.785,13.329,57676
+2,7.82,18.387,95.772,12.693,0.356,5.029,13.935,79603

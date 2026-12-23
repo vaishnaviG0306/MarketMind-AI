@@ -1,0 +1,211 @@
+department,product_name,purchase_count,product_rank
+alcohol,Sauvignon Blanc,8541,1
+alcohol,Cabernet Sauvignon,6352,2
+alcohol,Chardonnay,6346,3
+alcohol,Beer,6068,4
+alcohol,Vodka,5666,5
+alcohol,India Pale Ale,4402,6
+alcohol,Pinot Noir,4116,7
+alcohol,Pinot Grigio,3351,8
+alcohol,Malbec,2542,9
+alcohol,Chardonnay Wine,2075,10
+babies,Baby Food Stage 2 Blueberry Pear & Purple Carrot,9103,1
+babies,Spinach Peas & Pear Stage 2 Baby Food,8303,2
+babies,Gluten Free SpongeBob Spinach Littles,7342,3
+babies,Broccoli & Apple Stage 2 Baby Food,7054,4
+babies,Free & Clear Unscented Baby Wipes,6540,5
+babies,Kids Sensible Foods Broccoli Littles,5894,6
+babies,Organic Mixed Berry Yogurt & Fruit Snack,5743,7
+babies,Stage 1 Apples Sweet Potatoes Pumpkin & Blueberries Organic Pureed Baby Food,5727,8
+babies,"Peach,  Apricot & Banana Stage 2 Baby Food",5279,9
+babies,"Organic Pears, Peas and Broccoli Puree Stage 1",5148,10
+bakery,100% Whole Wheat Bread,63114,1
+bakery,Organic Bread with 21 Whole Grains,23944,2
+bakery,Ezekiel 4:9 Bread Organic Sprouted Whole Grain,18487,3
+bakery,Sourdough Bread,17056,4
+bakery,Original Nooks & Crannies English Muffins,15642,5
+bakery,Corn Tortillas,15514,6
+bakery,Organic Whole Grain Wheat English Muffins,14109,7
+bakery,Organic Good Seed Bread,13133,8
+bakery,Organic 21 Grain Thin Sliced Bread,12282,9
+bakery,Organic Honey Sweet Whole Wheat Bread,12088,10
+beverages,Sparkling Water Grapefruit,79245,1
+beverages,Spring Water,58312,2
+beverages,Lime Sparkling Water,48512,3
+beverages,Sparkling Natural Mineral Water,44737,4
+beverages,100% Raw Coconut Water,39271,5
+beverages,Soda,37298,6
+beverages,Sparkling Lemon Water,34211,7
+beverages,Italian Sparkling Mineral Water,32069,8
+beverages,Pure Sparkling Water,30009,9
+beverages,Original Orange Juice,25972,10
+breakfast,Honey Nut Cheerios,27959,1
+breakfast,Organic Old Fashioned Rolled Oats,20887,2
+breakfast,Raisin Bran Cereal,16015,3
+breakfast,Cereal,12774,4
+breakfast,Organic Quick Oats,10250,5
+breakfast,Organic Cinnamon Crunch Cereal,8457,6
+breakfast,Cheerios Cereal,8125,7
+breakfast,Cherrios Honey Nut,7773,8
+breakfast,Peanut Butter Cereal,6779,9
+breakfast,Ancient Grain Original Granola,6760,10
+bulk,Dried Mango,10596,1
+bulk,Organic Rolled Oats,6639,2
+bulk,Organic Black Mission Figs,2918,3
+bulk,Apricots,2697,4
+bulk,Rolled Oats,1418,5
+bulk,Organic Quick Rolled Oats,1392,6
+bulk,Pesto Sauce,1309,7
+bulk,Organic Royal Rainbow Quinoa,1289,8
+bulk,Organic Short Brown Sprouted Rice,851,9
+bulk,Organic Turkish Apricots,794,10
+canned goods,Organic Black Beans,39577,1
+canned goods,Organic Garbanzo Beans,31196,2
+canned goods,No Salt Added Black Beans,29174,3
+canned goods,Organic Diced Tomatoes,22834,4
+canned goods,Organic Tomato Paste,18336,5
+canned goods,Organic Low Sodium Chicken Broth,18252,6
+canned goods,Organic AppleApple,16780,7
+canned goods,Diced Tomatoes,14480,8
+canned goods,Black Beans,14259,9
+canned goods,Organic Tomato Sauce,14181,10
+dairy eggs,Organic Whole Milk,142813,1
+dairy eggs,Organic Half & Half,79006,2
+dairy eggs,Half & Half,71641,3
+dairy eggs,Organic Whole String Cheese,61669,4
+dairy eggs,Organic Unsweetened Almond Milk,60071,5
+dairy eggs,Unsweetened Almondmilk,51738,6
+dairy eggs,Organic Reduced Fat 2% Milk,49374,7
+dairy eggs,Grated Parmesan,46932,8
+dairy eggs,Large Alfresco Eggs,42274,9
+dairy eggs,Organic Grade A Free Range Large Brown Eggs,41812,10
+deli,Original Hummus,74172,1
+deli,Uncured Genoa Salami,43261,2
+deli,Organic Extra Firm Tofu,30310,3
+deli,Organic Roasted Turkey Breast,29507,4
+deli,Oven Roasted Turkey Breast,20966,5
+deli,Guacamole,18614,6
+deli,Roasted Turkey Breast,18260,7
+deli,Roasted Red Pepper Hummus,17829,8
+deli,Lemon Hummus,17061,9
+deli,Uncured Slow Cooked Ham,14079,10
+dry goods pasta,Marinara Sauce,20752,1
+dry goods pasta,Organic Tomato Basil Pasta Sauce,17596,2
+dry goods pasta,Spaghetti,16453,3
+dry goods pasta,Basil Pesto,16337,4
+dry goods pasta,Tomato Paste,11782,5
+dry goods pasta,Marinara Pasta Sauce,11577,6
+dry goods pasta,Organic Macaroni Shells & Real Aged Cheddar,11316,7
+dry goods pasta,Penne Rigate,9517,8
+dry goods pasta,Organic Long Grain White Rice,8957,9
+dry goods pasta,All Natural Marinara Sauce,8864,10
+frozen,Blueberries,58269,1
+frozen,Organic Broccoli Florets,34248,2
+frozen,Organic Whole Strawberries,32658,3
+frozen,Frozen Organic Wild Blueberries,30970,4
+frozen,Pineapple Chunks,26027,5
+frozen,Organic Frozen Peas,20981,6
+frozen,Chicken & Maple Breakfast Sausage,19172,7
+frozen,Mango Chunks,18445,8
+frozen,Macaroni & Cheese,18132,9
+frozen,Frozen Broccoli Florets,16145,10
+household,100% Recycled Paper Towels,29047,1
+household,Sustainably Soft Bath Tissue,19052,2
+household,Aluminum Foil,11181,3
+household,Natural Free & Clear Dish Liquid,9452,4
+household,100% Recycled Bathroom Tissue,7546,5
+household,Select-A-Size White Paper Towels,6968,6
+household,Ultra Soft Facial Tissues,6762,7
+household,Lemon Verbena Dish Soap,6721,8
+household,White Giant Paper Towel Rolls,6257,9
+household,Gallon Freezer Bags,5617,10
+international,Organic Sea Salt Roasted Seaweed Snacks,10690,1
+international,Taco Seasoning,9397,2
+international,New Mexico Taco Skillet Sauce For Chicken,4904,3
+international,Sriracha Chili Sauce,4377,4
+international,Original Roasted Seaweed Snacks,4185,5
+international,Coconut Milk,4109,6
+international,Organic Spicy Taco Seasoning,3745,7
+international,Sriracha Hot Chili Sauce,3690,8
+international,Roasted Sesame Seaweed Snacks,3582,9
+international,Sliced Water Chestnuts,3371,10
+meat seafood,Boneless Skinless Chicken Breasts,52369,1
+meat seafood,Ground Turkey Breast,27679,2
+meat seafood,Boneless Skinless Chicken Breast,23533,3
+meat seafood,Uncured Hickory Smoked Sunday Bacon,21610,4
+meat seafood,Air Chilled Organic Boneless Skinless Chicken Breasts,17462,5
+meat seafood,Organic Beef Hot Dogs,17360,6
+meat seafood,Organic Turkey Bacon,15905,7
+meat seafood,Tilapia Filet,15250,8
+meat seafood,Natural Chicken & Sage Breakfast Sausage,15131,9
+meat seafood,Organic Chicken & Apple Sausage,13476,10
+missing,Organic Riced Cauliflower,9189,1
+missing,Peanut Butter Ice Cream Cup,2194,2
+missing,Organic Celery Bunch,1845,3
+missing,Organic Mango Yogurt,1804,4
+missing,Natural Lemon Flavored Sparkling Water,1618,5
+missing,Organic Whole Milk Washington Black Cherry Yogurt,1506,6
+missing,Cookie Dough Ice Cream Chocolate Chip,1506,7
+missing,Soy & Dairy Free Plain Unsweetened Almond Milk Yogurt,1105,8
+missing,Uncured Beef Hot Dog,1072,9
+missing,Organic Nondairy Strawberry Cashew Yogurt,987,10
+other,Roasted Almond Butter,4150,1
+other,Light CocoWhip! Coconut Whipped Topping,1622,2
+other,93/7 Ground Beef,1358,3
+other,Coconut Almond Granola,852,4
+other,Coffee Mate French Vanilla Creamer Packets,816,5
+other,Roasted Unsalted Almonds,626,6
+other,Walnuts,606,7
+other,Creamer,549,8
+other,Pierogi Potato & Cheese,502,9
+other,Cherry Vanilla Granola,473,10
+pantry,Extra Virgin Olive Oil,52323,1
+pantry,Creamy Almond Butter,22340,2
+pantry,Creamy Peanut Butter,21024,3
+pantry,Organic Creamy Peanut Butter,18800,4
+pantry,Organic Ketchup,15914,5
+pantry,Strawberry Preserves,15875,6
+pantry,Organic Medium Salsa,15401,7
+pantry,Mild Salsa,15185,8
+pantry,Light Brown Sugar,13853,9
+pantry,Organic Extra Virgin Olive Oil,13836,10
+personal care,Lavender Hand Soap,6199,1
+personal care,Lemon Verbena Hand Soap,5142,2
+personal care,Cotton Swabs,4455,3
+personal care,Premium Epsom Salt,4377,4
+personal care,Fluoride-Free Antiplaque & Whitening Peppermint Toothpaste,3602,5
+personal care,Vitamin C Super Orange Dietary Supplement,3118,6
+personal care,Organic Ground Flaxseed,2640,7
+personal care,Clean Day Basil Hand Soap,2628,8
+personal care,Natural Anticavity Silly Strawberry Fluoride Toothpaste for Children,2502,9
+personal care,Vanilla Whey Protein Powder,2447,10
+pets,Grain Free Chicken Formula Cat Food,1893,1
+pets,Grain Free Turkey & Salmon Formula Cat Food,1602,2
+pets,Instant Action Cat Litter,1565,3
+pets,Double Duty Advanced Odor Control Clumping Cat Litter,1372,4
+pets,24/7 Performance Cat Litter,1171,5
+pets,Indoor Cat Food,1070,6
+pets,Poultry & Beef Feast Variety Grilled Wet Cat Food,989,7
+pets,Fancy Feast Wet Classic Chicken Feast Cat Food,965,8
+pets,Grain Free Turkey Formula Cat Food,916,9
+pets,24/7 Performance Light Weight Cat Litter,890,10
+produce,Banana,491291,1
+produce,Bag of Organic Bananas,394930,2
+produce,Organic Strawberries,275577,3
+produce,Organic Baby Spinach,251705,4
+produce,Organic Hass Avocado,220877,5
+produce,Organic Avocado,184224,6
+produce,Large Lemon,160792,7
+produce,Strawberries,149445,8
+produce,Limes,146660,9
+produce,Organic Raspberries,142603,10
+snacks,Lightly Salted Baked Snap Pea Crisps,25941,1
+snacks,Original Veggie Straws,17534,2
+snacks,Sea Salt Pita Chips,17333,3
+snacks,Pretzel Crisps Original Deli Style Pretzel Crackers,16584,4
+snacks,Sea Salt & Vinegar Potato Chips,15397,5
+snacks,Chocolate Chip Cookies,14762,6
+snacks,Organic Tortilla Chips,14413,7
+snacks,Baked Aged White Cheddar Rice and Corn Puffs,14237,8
+snacks,Organic Bunny Fruit Snacks Berry Patch,13847,9
+snacks,Sea Salt Potato Chips,13597,10

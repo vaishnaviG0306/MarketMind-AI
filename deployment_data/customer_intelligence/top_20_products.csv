@@ -1,0 +1,21 @@
+product_id,product_name,aisle,department,total_purchases,total_orders,unique_customers,reorder_count,reorder_rate
+24852,Banana,fresh fruits,produce,491291,491291,76125,415166.0,0.8451
+13176,Bag of Organic Bananas,fresh fruits,produce,394930,394930,65655,329275.0,0.8338
+21137,Organic Strawberries,fresh fruits,produce,275577,275577,61129,214448.0,0.7782
+21903,Organic Baby Spinach,packaged vegetables fruits,produce,251705,251705,56766,194939.0,0.7745
+47209,Organic Hass Avocado,fresh fruits,produce,220877,220877,44704,176173.0,0.7976
+47766,Organic Avocado,fresh fruits,produce,184224,184224,43954,140270.0,0.7614
+47626,Large Lemon,fresh fruits,produce,160792,160792,48614,112178.0,0.6977
+16797,Strawberries,fresh fruits,produce,149445,149445,44857,104588.0,0.6998
+26209,Limes,fresh fruits,produce,146660,146660,46658,100002.0,0.6819
+27845,Organic Whole Milk,milk,dairy eggs,142813,142813,24129,118684.0,0.831
+27966,Organic Raspberries,packaged vegetables fruits,produce,142603,142603,32915,109688.0,0.7692
+22935,Organic Yellow Onion,fresh vegetables,produce,117716,117716,35550,82166.0,0.698
+24964,Organic Garlic,fresh vegetables,produce,113936,113936,36232,77704.0,0.682
+45007,Organic Zucchini,fresh vegetables,produce,109412,109412,33981,75431.0,0.6894
+39275,Organic Blueberries,packaged vegetables fruits,produce,105026,105026,38720,66306.0,0.6313
+49683,Cucumber Kirby,fresh vegetables,produce,99728,99728,30706,69022.0,0.6921
+28204,Organic Fuji Apple,fresh fruits,produce,92889,92889,26652,66237.0,0.7131
+5876,Organic Lemon,fresh fruits,produce,91251,91251,28205,63046.0,0.6909
+40706,Organic Grape Tomatoes,packaged vegetables fruits,produce,88078,88078,30121,57957.0,0.658
+8277,Apple Honeycrisp Organic,fresh fruits,produce,87272,87272,23138,64134.0,0.7349

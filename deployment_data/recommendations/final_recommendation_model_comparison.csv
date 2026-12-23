@@ -1,0 +1,7 @@
+method,precision_at_5,recall_at_5,recommendation_coverage
+Association,0.008583,0.039967,0.959088
+Popularity,0.019797,0.090337,1.0
+Hybrid V1,0.008623,0.040012,0.959088
+Hybrid V2,0.016197,0.074667,0.960315
+Personalized V3,0.018991,0.086861,1.0
+Collaborative Filtering V4,0.022974,0.102074,0.996921

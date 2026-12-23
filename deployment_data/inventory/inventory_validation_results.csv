@@ -1,0 +1,14 @@
+check,status,details
+Dataset is not empty,PASS,"30,490 records"
+No duplicate product-store combinations,PASS,0 duplicates
+No missing required values,PASS,0 missing values
+No negative inventory or demand values,PASS,0 invalid values
+Safety stock formula,PASS,0 mismatches
+Reorder point formula,PASS,0 mismatches
+Stockout risk classification,PASS,0 mismatches
+Target stock calculation,PASS,0 mismatches
+Reorder quantity calculation,PASS,0 mismatches
+Reorder quantities respect minimum order multiples,PASS,All reorder quantities checked
+Historical demand source correctly labelled,PASS,M5 historical demand
+Inventory inputs correctly labelled synthetic,PASS,Synthetic current stock
+Supplier inputs correctly labelled synthetic,PASS,Synthetic supplier information

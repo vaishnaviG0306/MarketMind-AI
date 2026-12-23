@@ -1,0 +1,13 @@
+check,status,details
+Dataset is not empty,PASS,"2,622,140 records"
+No duplicate product-store-day records,PASS,0 duplicates
+No missing essential values,PASS,0 missing values
+No negative observed demand,PASS,0 negative values
+Baseline availability matches classification,PASS,0 mismatches
+Near-zero baseline standard deviations excluded,PASS,0 mismatches
+Anomaly score formula,PASS,0 mismatches
+Demand spike threshold,PASS,0 mismatches
+Demand drop threshold,PASS,0 mismatches
+Detected anomalies have valid scores,PASS,0 missing scores
+Historical baseline excludes current observation,PASS,0 mismatches
+Only valid anomaly classifications exist,PASS,0 invalid classifications

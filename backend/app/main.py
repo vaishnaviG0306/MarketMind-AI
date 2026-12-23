@@ -1,3 +1,5 @@
+import os
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -5,7 +7,7 @@ from app.core.config import (
     API_TITLE,
     API_DESCRIPTION,
     API_VERSION,
-    API_PREFIX
+    API_PREFIX,
 )
 
 from app.api.routes import (
@@ -16,23 +18,31 @@ from app.api.routes import (
     inventory,
     anomaly_detection,
     explainability,
-    reports
+    reports,
 )
-
 
 app = FastAPI(
     title=API_TITLE,
     description=API_DESCRIPTION,
-    version=API_VERSION
+    version=API_VERSION,
 )
 
+frontend_origins = [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+]
+
+configured_origins = os.getenv("FRONTEND_URL", "")
+
+frontend_origins.extend(
+    origin.strip().rstrip("/")
+    for origin in configured_origins.split(",")
+    if origin.strip()
+)
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173"
-    ],
+    allow_origins=frontend_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -44,7 +54,7 @@ def root():
     return {
         "message": "Welcome to MarketMind AI API",
         "version": API_VERSION,
-        "documentation": "/docs"
+        "documentation": "/docs",
     }
 
 
@@ -52,7 +62,7 @@ def root():
 def health_check():
     return {
         "status": "healthy",
-        "application": "MarketMind AI API"
+        "application": "MarketMind AI API",
     }
 
 
